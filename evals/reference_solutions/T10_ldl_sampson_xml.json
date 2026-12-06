@@ -1,0 +1,24 @@
+{
+  "findings": [
+    {
+      "resource_id": "612b7e6a-c902-45cb-b45c-d1894458a26b",
+      "dimension": "logical",
+      "certainty": "supported",
+      "evidence": [
+        {
+          "path": "f:code[1]/f:coding[1]/f:code[1]/@value",
+          "value": "39469-2"
+        },
+        {
+          "path": "f:valueQuantity[1]/f:value[1]/@value",
+          "value": "2.8"
+        },
+        {
+          "path": "f:valueQuantity[1]/f:unit[1]/@value",
+          "value": "mmol/L"
+        }
+      ],
+      "explanation": "Using the displayed total cholesterol 5.7, HDL 1.39 and triglycerides 1.7 mmol/L as candidate inputs gives LDL about 3.62 by Sampson or 3.54 by Friedewald, rather than recorded calculated LDL 2.8. This suggests a calculation or input discrepancy; the actual method and calculation inputs need confirmation."
+    }
+  ]
+}

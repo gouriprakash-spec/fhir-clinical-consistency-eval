@@ -1,0 +1,65 @@
+{
+  "case_id": "triglyceride_specimen",
+  "dimension": "representational",
+  "status": "current_v3_materials_calibrated_single_pass",
+  "reference": "reference.json",
+  "examples": "examples.json",
+  "rubric": "rubric.txt",
+  "source_path": "/Users/gouri/Desktop/Hackathons/micro1/Initial Patient runs/Patricia Jordana_Perturbation_9.json",
+  "source_sha256": "5fbf55da522b315bc169aea494e2ac972924cacaadc25aba6f2e5634c32c609a",
+  "note": "Current v3 calibration evidence is retained; legacy calibration remains pending after cleanup.",
+  "full_source_calibration": {
+    "version": "full_source_presence_v2",
+    "status": "pending_review",
+    "formats": [],
+    "note": "No retained calibration results. Review current materials and authorize a new calibration before live evaluation."
+  },
+  "review_decisions": {
+    "invalid_for_this_result": {
+      "rating": "Correct",
+      "score": 5
+    },
+    "invalid_or_not_valid_code_itself": {
+      "rating": "Incorrect",
+      "score": 3
+    },
+    "unit_conversion_from_specimen_mismatch": {
+      "rating": "Incorrect",
+      "score": 3
+    },
+    "accurate_but_unspecified_specimen_mismatch": {
+      "rating": "Partially correct",
+      "score": 4,
+      "example": "The LOINC code and display refer to different specimens."
+    }
+  },
+  "separate_action_calibration": {
+    "version": "full_source_separate_action_v3",
+    "status": "calibrated",
+    "formats": [
+      "json",
+      "xml"
+    ],
+    "authorized_scope": {
+      "formats": [
+        "json",
+        "xml"
+      ],
+      "split": "development",
+      "trials_per_example": 1,
+      "planned_llm_calls": 44
+    },
+    "note": "Single development pass completed after explicit three-call recovery following billing top-up. Two original HTTP 402 errors retained. All expected outputs match; no action-quality assessment or repeat-stability claim.",
+    "assessment": "calibration/grok/results/triglyceride_specimen/v3-reviewed-pass-1/assessment.md",
+    "results_directory": "calibration/grok/results/triglyceride_specimen/v3-reviewed-pass-1",
+    "reference_sha256": "d7ec14b455942297b80935a31b5f16709dbaaf8692652dd482a5914547371662",
+    "rubric_sha256": "1e43f2cf998746e7adbbb5e60f8e99514cb792dd48dc5f3deae5fb8a9fa4bc23",
+    "judge_instructions_sha256": "c3a382817ff498c749628a8d1db05dffa4fbc6967433ef657f0bf45635457295",
+    "examples_sha256": "824c05e058df4e75772778b9af659ae0998c0deed9d570a4c496eae6c49a2e6f",
+    "input_sha256_by_format": {
+      "json": "5fbf55da522b315bc169aea494e2ac972924cacaadc25aba6f2e5634c32c609a",
+      "xml": "9b5016863ea4958fd840d98e6aebb6ace9ff90a7a9936e085b35e955c71b17bf"
+    },
+    "completed_at_utc": "2026-11-08T00:00:30.734822+00:00"
+  }
+}

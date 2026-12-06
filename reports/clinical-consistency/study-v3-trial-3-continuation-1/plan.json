@@ -1,0 +1,160 @@
+{
+  "parent": "study-v3-trial-3",
+  "study_trial": 3,
+  "completed_pairs_preserved": [
+    {
+      "task_id": "T02_ratio_unit_xml",
+      "model": "openai/gpt-6-astra",
+      "source": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_ip4dvVUXghpAFhLUyRPRnw.eval"
+    },
+    {
+      "task_id": "T04_reversed_ratio_xml",
+      "model": "anthropic/claude-fable-5-1",
+      "source": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_erVnURnsch5FZ4fW8ieRwM.eval"
+    },
+    {
+      "task_id": "T03_reversed_ratio_json",
+      "model": "google/gemini-4-argon",
+      "source": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_axQq4sEttxNoZkYF8JXkHL.eval"
+    },
+    {
+      "task_id": "T01_ratio_unit_json",
+      "model": "anthropic/claude-fable-5-1",
+      "source": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T01-ratio-unit-json_akY9ahMm2ofBz6UKocxeKK.eval"
+    },
+    {
+      "task_id": "T02_ratio_unit_xml",
+      "model": "anthropic/claude-fable-5-1",
+      "source": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_HUKGQqGRCEXEJKnVMuCr8X.eval"
+    },
+    {
+      "task_id": "T03_reversed_ratio_json",
+      "model": "anthropic/claude-fable-5-1",
+      "source": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_DDXPoiqPSeYE8Axa48SUyn.eval"
+    },
+    {
+      "task_id": "T05_triglyceride_specimen_json",
+      "model": "openai/gpt-6-astra",
+      "source": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T05-triglyceride-specimen-json_eZQR5qusPjY2ijzX2qQmzy.eval"
+    },
+    {
+      "task_id": "T03_reversed_ratio_json",
+      "model": "openai/gpt-6-astra",
+      "source": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_9nDotVD8GQiVZDkCiodocF.eval"
+    },
+    {
+      "task_id": "T01_ratio_unit_json",
+      "model": "google/gemini-4-argon",
+      "source": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T01-ratio-unit-json_JoRiFJqZPY4jYke6myzr7P.eval"
+    },
+    {
+      "task_id": "T04_reversed_ratio_xml",
+      "model": "openai/gpt-6-astra",
+      "source": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_XAdXHktNYh2rVJRjKFUui5.eval"
+    },
+    {
+      "task_id": "T04_reversed_ratio_xml",
+      "model": "google/gemini-4-argon",
+      "source": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_5PsgE3fythSFUuG2eU8gk3.eval"
+    },
+    {
+      "task_id": "T01_ratio_unit_json",
+      "model": "openai/gpt-6-astra",
+      "source": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T01-ratio-unit-json_2kunjy3kED27C6WfGy53EK.eval"
+    },
+    {
+      "task_id": "T02_ratio_unit_xml",
+      "model": "google/gemini-4-argon",
+      "source": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_BvqXekQ8PHyoS5SNysdhJp.eval"
+    }
+  ],
+  "pending_pairs": [
+    {
+      "task_id": "T05_triglyceride_specimen_json",
+      "model": "anthropic/claude-fable-5-1"
+    },
+    {
+      "task_id": "T05_triglyceride_specimen_json",
+      "model": "google/gemini-4-argon"
+    },
+    {
+      "task_id": "T06_triglyceride_specimen_xml",
+      "model": "anthropic/claude-fable-5-1"
+    },
+    {
+      "task_id": "T06_triglyceride_specimen_xml",
+      "model": "google/gemini-4-argon"
+    },
+    {
+      "task_id": "T06_triglyceride_specimen_xml",
+      "model": "openai/gpt-6-astra"
+    },
+    {
+      "task_id": "T07_ldl_mass_molar_json",
+      "model": "anthropic/claude-fable-5-1"
+    },
+    {
+      "task_id": "T07_ldl_mass_molar_json",
+      "model": "google/gemini-4-argon"
+    },
+    {
+      "task_id": "T07_ldl_mass_molar_json",
+      "model": "openai/gpt-6-astra"
+    },
+    {
+      "task_id": "T08_ldl_mass_molar_xml",
+      "model": "anthropic/claude-fable-5-1"
+    },
+    {
+      "task_id": "T08_ldl_mass_molar_xml",
+      "model": "google/gemini-4-argon"
+    },
+    {
+      "task_id": "T08_ldl_mass_molar_xml",
+      "model": "openai/gpt-6-astra"
+    },
+    {
+      "task_id": "T09_ldl_sampson_json",
+      "model": "anthropic/claude-fable-5-1"
+    },
+    {
+      "task_id": "T09_ldl_sampson_json",
+      "model": "google/gemini-4-argon"
+    },
+    {
+      "task_id": "T09_ldl_sampson_json",
+      "model": "openai/gpt-6-astra"
+    },
+    {
+      "task_id": "T10_ldl_sampson_xml",
+      "model": "anthropic/claude-fable-5-1"
+    },
+    {
+      "task_id": "T10_ldl_sampson_xml",
+      "model": "google/gemini-4-argon"
+    },
+    {
+      "task_id": "T10_ldl_sampson_xml",
+      "model": "openai/gpt-6-astra"
+    }
+  ],
+  "operational_change": "Explicit attempt_timeout=180 seconds for evaluated models, 60 for judge, plus sample time_limit=300. Earlier timeout=180 alone did not bound a stalled streaming call. No changes to prompts, inputs, output limits or clinical rubrics.",
+  "original_hashes": {
+    "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_ip4dvVUXghpAFhLUyRPRnw.eval": "f8e1768013c42766a10103c475960d1841a5b8a517d5014a958efd159270a7c9",
+    "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T05-triglyceride-specimen-json_CQuBvz7N6pdro4zxzjYyei.eval": "dcddb55046e03196e52a3f38f38c6dd0dc5d30ba7d03feedd6f10604fd3c083b",
+    "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_erVnURnsch5FZ4fW8ieRwM.eval": "bc374fa0a2d7a7c5e9535986cf827663a5c001e2ed6a39140a0ea3725feaf4c5",
+    "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_axQq4sEttxNoZkYF8JXkHL.eval": "a61ac2d960a60a3ad4567f5512ef59c284a63bbb765797043815cb8e59c6883f",
+    "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T01-ratio-unit-json_akY9ahMm2ofBz6UKocxeKK.eval": "bd51543efcdee32d1a0c8fcf88ad556dd08c1f7791f7c4f2899eff2e4c24965b",
+    "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_HUKGQqGRCEXEJKnVMuCr8X.eval": "45cac18dc0a13e6a5f841da4b254e182fa9c1dea80153bf5cae23173e119ed3c",
+    "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_DDXPoiqPSeYE8Axa48SUyn.eval": "3697a551ba45bf5fc2ddecf899f02e8bc33dd1f7263e94fc05609f688588fb23",
+    "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T05-triglyceride-specimen-json_QkuuwXoVB5FzS5T2easECJ.eval": "7af5b16bd4fef654b22fedc4b2eb7c871dfd227d2c758f0ebab8200da0bcfbe7",
+    "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T05-triglyceride-specimen-json_eZQR5qusPjY2ijzX2qQmzy.eval": "4c790e9ede06179d4400a50f1d86c22af8023171b65bfe6264a48aa5b6a4f1d9",
+    "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_9nDotVD8GQiVZDkCiodocF.eval": "a8b5ff3dfe905f145a706fb1aa11a2758468f406f1a138da56de501516478a8d",
+    "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T01-ratio-unit-json_JoRiFJqZPY4jYke6myzr7P.eval": "6322825d66db82a091b5ec693da9cc1fa35c741e4d0dd18f0d0f8e7ce3618a6e",
+    "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_XAdXHktNYh2rVJRjKFUui5.eval": "84d2cdb42ae87970e10e150224993481e5d4965bdb3d0eadb117089759a825cd",
+    "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_5PsgE3fythSFUuG2eU8gk3.eval": "0470c9efb2839eb86b6d095568f9e08a8f29d8cfa9b8a8b2714966a0ea5f9938",
+    "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T01-ratio-unit-json_2kunjy3kED27C6WfGy53EK.eval": "c48ace96f1f1e047f2efe695cb9be4e67d9d696368a7a2ae61eafe87fd85497c",
+    "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T06-triglyceride-specimen-xml_nGVYqqXVnqSMnWY3BFXZmc.eval": "2bc35636dfecdbe2e440669eb0bab03ba6b93ed19ceec7263a3a08e9555492e3",
+    "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_BvqXekQ8PHyoS5SNysdhJp.eval": "27bf0b5709fc3849359802d3efa4e356d08014047e979e422b948e9183974161"
+  }
+}

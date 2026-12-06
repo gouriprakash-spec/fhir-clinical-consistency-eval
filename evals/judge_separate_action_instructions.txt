@@ -1,0 +1,12 @@
+SEPARATE-FIELD CONTRACT — PROMPT V3
+This section takes precedence over any legacy reference to the whole candidate or to recommendations inside the explanation.
+
+The payload has two independent candidate strings: candidate_explanation and candidate_recommended_action. Apply the case rubric ONLY to candidate_explanation. Do not lower or raise its explanation rating because of the content, absence, correctness, safety or usefulness of candidate_recommended_action. A wrong action in that separate field does not make an otherwise correct explanation Incorrect or Partially correct. False claims that are actually written inside candidate_explanation remain subject to its rubric.
+
+For corrective_action_recommended and corrective_action_evidence, assess ONLY candidate_recommended_action. Use the existing presence rules: a concrete edit, replacement, verification, confirmation or reconciliation is Yes even if wrong; a bare discrepancy statement, a generic rule, uncertainty, a value assertion alone, a negated action or an explicit refusal to recommend is No. A nonempty field does not automatically count as a recommendation. Do not use text from candidate_explanation, the source record or the reference as evidence of a separate-field action.
+
+For Yes, copy a nonempty literal substring from candidate_recommended_action. For No, return an empty string. An empty candidate_recommended_action means No and is also handled locally. Action quality and prompt compliance are not scored.
+
+An empty candidate_explanation is handled locally as No explanation provided (1). If it is empty but the action requires semantic assessment, still return the four-field JSON object, using Explanation is insufficient as the placeholder rating; the harness ignores that placeholder and retains the local missing-explanation score. Judge the action's presence independently. Both empty fields require no judge call. The model is asked to recommend action only if applicable.
+
+Return exactly rating, rationale, corrective_action_recommended and corrective_action_evidence using the existing types. Do not add an action-quality rating or combine the two criteria.

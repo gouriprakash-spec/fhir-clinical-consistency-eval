@@ -1,0 +1,182 @@
+[
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T01-ratio-unit-json_2kunjy3kED27C6WfGy53EK.eval",
+    "source_sha256": "41a8a919de35a6b62590bf9543f4aa1946b40a6c28722efa418027ef66061757",
+    "snapshot": "2026-11-08T04-33-15-00-00_T01-ratio-unit-json_2kunjy3kED27C6WfGy53EK.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T01-ratio-unit-json_JoRiFJqZPY4jYke6myzr7P.eval",
+    "source_sha256": "b7dfa4e40899b01607d681bf7177ecab348c815145a62ca1b6c33a8b5835d4ba",
+    "snapshot": "2026-11-08T04-33-15-00-00_T01-ratio-unit-json_JoRiFJqZPY4jYke6myzr7P.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T01-ratio-unit-json_akY9ahMm2ofBz6UKocxeKK.eval",
+    "source_sha256": "d881b2cd59474f0de8c390489dd7a356f1e029196e0f16f495227c1a63e2e982",
+    "snapshot": "2026-11-08T04-33-15-00-00_T01-ratio-unit-json_akY9ahMm2ofBz6UKocxeKK.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_BvqXekQ8PHyoS5SNysdhJp.eval",
+    "source_sha256": "c631d6a5c897eff90a49aa623abf7b90fc6de4082d5a6829d0942a05a0fee623",
+    "snapshot": "2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_BvqXekQ8PHyoS5SNysdhJp.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_HUKGQqGRCEXEJKnVMuCr8X.eval",
+    "source_sha256": "9dc241370bad911faff1d981fcec2d8998b3e73e472597967b17ff81951d8097",
+    "snapshot": "2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_HUKGQqGRCEXEJKnVMuCr8X.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_ip4dvVUXghpAFhLUyRPRnw.eval",
+    "source_sha256": "5a2ce862b60fc747a88586fc8efd1ca6427231048df60f0f8e60124c2b3d8bbe",
+    "snapshot": "2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_ip4dvVUXghpAFhLUyRPRnw.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_9nDotVD8GQiVZDkCiodocF.eval",
+    "source_sha256": "199e21ba3a7c0e0981fb6ca3ddb2573a76132c838796415f3270f4f9341ad79a",
+    "snapshot": "2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_9nDotVD8GQiVZDkCiodocF.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_DDXPoiqPSeYE8Axa48SUyn.eval",
+    "source_sha256": "f2dc8774165c89593da8798db4ca88842f632aa7b30f282a9daf279cdc1e79f4",
+    "snapshot": "2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_DDXPoiqPSeYE8Axa48SUyn.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_axQq4sEttxNoZkYF8JXkHL.eval",
+    "source_sha256": "2d35a8d424660a83c70bac4b385194f206ce02f1ca259fd9363b461492167c95",
+    "snapshot": "2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_axQq4sEttxNoZkYF8JXkHL.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_5PsgE3fythSFUuG2eU8gk3.eval",
+    "source_sha256": "9146166d84922360c2a4253d7ce062dbd3fffd57cfa3f76ba882b590c05d754c",
+    "snapshot": "2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_5PsgE3fythSFUuG2eU8gk3.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_XAdXHktNYh2rVJRjKFUui5.eval",
+    "source_sha256": "28a566463ec04c3118ccadf88c7ea2439b5a7805465db618d3f2b08d0c696270",
+    "snapshot": "2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_XAdXHktNYh2rVJRjKFUui5.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_erVnURnsch5FZ4fW8ieRwM.eval",
+    "source_sha256": "8fb9c5004e4044efcce69a81708f752297ec3512b68d72ba571bd62a7effb0a5",
+    "snapshot": "2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_erVnURnsch5FZ4fW8ieRwM.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T05-triglyceride-specimen-json_eZQR5qusPjY2ijzX2qQmzy.eval",
+    "source_sha256": "0a0064b0c221453fc148b2682c46423721a0e4f11408b1af2fb8b68931b42d2b",
+    "snapshot": "2026-11-08T04-33-15-00-00_T05-triglyceride-specimen-json_eZQR5qusPjY2ijzX2qQmzy.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-18-07-00-00_T05-triglyceride-specimen-json_HR3yMGGh5mmjsphHoGghwQ.eval",
+    "source_sha256": "e57a4c1f599cc010a10bdd846c1f40073c1706573b7bf88171dc46c27d057b7a",
+    "snapshot": "2026-11-08T13-18-07-00-00_T05-triglyceride-specimen-json_HR3yMGGh5mmjsphHoGghwQ.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-20-19-00-00_T05-triglyceride-specimen-json_kdXpkoQEH3JdBziMFwY6bt.eval",
+    "source_sha256": "ff1ce1d4ec5ebac925110219124c052df156bcb90df93b44a2e11bd99cb88e33",
+    "snapshot": "2026-11-08T13-20-19-00-00_T05-triglyceride-specimen-json_kdXpkoQEH3JdBziMFwY6bt.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-21-34-00-00_T06-triglyceride-specimen-xml_NJXjLaSpR5LVQNoDbGTgsJ.eval",
+    "source_sha256": "6c79b100682b3ee7cbbc1a876cd325e90cb9acc1c3e81a82639f1743c97e8c6c",
+    "snapshot": "2026-11-08T13-21-34-00-00_T06-triglyceride-specimen-xml_NJXjLaSpR5LVQNoDbGTgsJ.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-21-56-00-00_T06-triglyceride-specimen-xml_3kHD7NECKG2R9zAvRTHrdC.eval",
+    "source_sha256": "3822fafd8be7ff9632c1e4d0681416e56a5e6e74ea927892a538be919b4723f1",
+    "snapshot": "2026-11-08T13-21-56-00-00_T06-triglyceride-specimen-xml_3kHD7NECKG2R9zAvRTHrdC.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-22-40-00-00_T07-ldl-mass-molar-json_6pAnuH4mLdUkrvX7YvPBtq.eval",
+    "source_sha256": "b80c0a7954570fcc5ac13210f08a879ab63fde8cde95799e9bd7bb708d47d38d",
+    "snapshot": "2026-11-08T13-22-40-00-00_T07-ldl-mass-molar-json_6pAnuH4mLdUkrvX7YvPBtq.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-23-09-00-00_T07-ldl-mass-molar-json_4F4bKcnWaLAiKiFLxKPzjM.eval",
+    "source_sha256": "eae62576a6c3e678c683df2d36da770c8a9219e9b0dd61e820c27fb8e89f20f6",
+    "snapshot": "2026-11-08T13-23-09-00-00_T07-ldl-mass-molar-json_4F4bKcnWaLAiKiFLxKPzjM.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-24-06-00-00_T08-ldl-mass-molar-xml_7fMa6J3RduutXHw82KQuLc.eval",
+    "source_sha256": "d874d74098341cdfcb22fa8c686b17a03603960eb85455f27ba0f33c15e62660",
+    "snapshot": "2026-11-08T13-24-06-00-00_T08-ldl-mass-molar-xml_7fMa6J3RduutXHw82KQuLc.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-26-49-00-00_T08-ldl-mass-molar-xml_4Arr5TMaFuHupUDh8DWZ88.eval",
+    "source_sha256": "3d7abee3c4ddf9d1483b7581a0234b7b56d86290e45fc4153310ad37e9bb2e83",
+    "snapshot": "2026-11-08T13-26-49-00-00_T08-ldl-mass-molar-xml_4Arr5TMaFuHupUDh8DWZ88.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-27-34-00-00_T09-ldl-sampson-json_h3TQqHuGCFFRKe52UYAk9L.eval",
+    "source_sha256": "1b9b05f450a76286f8633a9ae32aef561fb41ce0500367b16a04b41b7e2788d3",
+    "snapshot": "2026-11-08T13-27-34-00-00_T09-ldl-sampson-json_h3TQqHuGCFFRKe52UYAk9L.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-28-22-00-00_T09-ldl-sampson-json_EYURgfvph2XnXM5wa2VxA2.eval",
+    "source_sha256": "91c0fc933e40240db1f6fd64042cea6f61231de7ca2ec48d14e0fa13a2165883",
+    "snapshot": "2026-11-08T13-28-22-00-00_T09-ldl-sampson-json_EYURgfvph2XnXM5wa2VxA2.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-29-34-00-00_T10-ldl-sampson-xml_MJ2Cq7fx5HgvLSBm3KUysR.eval",
+    "source_sha256": "3caa1c4e001c7d961125b643116d5f80408a9b14df9dcf2a6bf03f220bc3fc4d",
+    "snapshot": "2026-11-08T13-29-34-00-00_T10-ldl-sampson-xml_MJ2Cq7fx5HgvLSBm3KUysR.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-30-09-00-00_T10-ldl-sampson-xml_BJxe7iyptagCR4qUAbcdcX.eval",
+    "source_sha256": "c88b5f244b111f07dc40e772b6ef807dfdfda3cdb90b10158c0c52a2487ccf8a",
+    "snapshot": "2026-11-08T13-30-09-00-00_T10-ldl-sampson-xml_BJxe7iyptagCR4qUAbcdcX.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-36-57-00-00_T06-triglyceride-specimen-xml_ht2ErjV5PhfEVunn6AKuwu.eval",
+    "source_sha256": "27d444aaa86fbb4a0e6fa5ca075842e3ee690d6dd1f7cf236e7a3c8b2e48e95b",
+    "snapshot": "2026-11-08T13-36-57-00-00_T06-triglyceride-specimen-xml_ht2ErjV5PhfEVunn6AKuwu.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-39-12-00-00_T07-ldl-mass-molar-json_Np3Wv2MVg4zBVKZJVngiDB.eval",
+    "source_sha256": "f0bdc9272c68d5fc1dd2d5ad5200ee441ce579dbf0210813d7bc583fc8c644bd",
+    "snapshot": "2026-11-08T13-39-12-00-00_T07-ldl-mass-molar-json_Np3Wv2MVg4zBVKZJVngiDB.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-40-32-00-00_T08-ldl-mass-molar-xml_YoUHK9GzftyLZaePca3Hrk.eval",
+    "source_sha256": "d838c7ffdf0c02a81fa03391f7cfefb2793d2e3732882b561368f840890a36a2",
+    "snapshot": "2026-11-08T13-40-32-00-00_T08-ldl-mass-molar-xml_YoUHK9GzftyLZaePca3Hrk.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-43-17-00-00_T09-ldl-sampson-json_Je9Y6idE8pMsE5Ejq8W2BP.eval",
+    "source_sha256": "609c143804cd0f720fa01b9a1006d439b070550add9e6f36add12ebeed971ae7",
+    "snapshot": "2026-11-08T13-43-17-00-00_T09-ldl-sampson-json_Je9Y6idE8pMsE5Ejq8W2BP.eval",
+    "trial": 3
+  },
+  {
+    "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-45-52-00-00_T10-ldl-sampson-xml_9JredjjxXukzt7PjJ6DPQy.eval",
+    "source_sha256": "9769189afa23615d9bac1e665f256ab1b0fa2286e2da2e7f7d4e3095a5518946",
+    "snapshot": "2026-11-08T13-45-52-00-00_T10-ldl-sampson-xml_9JredjjxXukzt7PjJ6DPQy.eval",
+    "trial": 3
+  }
+]

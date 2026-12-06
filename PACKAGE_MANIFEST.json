@@ -1,0 +1,3237 @@
+[
+  {
+    "path": ".env.example",
+    "bytes": 64,
+    "sha256": "47cac1d066b1d6565526a44c5ed3a09db7488e37320f9e412cd562eef44921fc"
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 103,
+    "sha256": "8bdb0e6708292b4d691e8d3c9ef994aa59f4671a533294401a993f75253a2c6e"
+  },
+  {
+    "path": "Assessing Semantic Data Quality of Interoperable Clinical Entities Using Artificial Intelligence copy.pdf",
+    "bytes": 237753,
+    "sha256": "d8de41e927db8eb03422279869592f6ccb6290f1579972af793be983ddc006ce"
+  },
+  {
+    "path": "README.md",
+    "bytes": 26060,
+    "sha256": "e26b2fa8f4ae634d86dbcc8a997855988cd5ba788634345cc099c0492190369c"
+  },
+  {
+    "path": "SUBMISSION_NOTES.md",
+    "bytes": 4446,
+    "sha256": "842ba6dbeb31d7dd642d9b9cdaa73b6569b851d87070bcfe57a6e32de1352b4a"
+  },
+  {
+    "path": "calibration/grok/README.md",
+    "bytes": 4858,
+    "sha256": "25cce2b353e54d514db503049502d0b6c7e9e160793283e606764f66f704a541"
+  },
+  {
+    "path": "calibration/grok/__pycache__/run.cpython-311.pyc",
+    "bytes": 24220,
+    "sha256": "cd57fee12a912991a4e8ce6cabb205610ad8772465c525d517f166560daac97c"
+  },
+  {
+    "path": "calibration/grok/cases/ldl_mass_molar/case.json",
+    "bytes": 2481,
+    "sha256": "48a11ef9fa46f4a25811676bed37517a618c3693cf565f087abe622e899d87d0"
+  },
+  {
+    "path": "calibration/grok/cases/ldl_mass_molar/examples.json",
+    "bytes": 4623,
+    "sha256": "b1aed4941617707919035ae3300fa8f4aabedd9b46f80b2a3115a5fdf42ba7ea"
+  },
+  {
+    "path": "calibration/grok/cases/ldl_mass_molar/examples_v3.json",
+    "bytes": 11110,
+    "sha256": "f5bfb8c815e4b93b3e22b2994a1bb3a1cc8a5b74ad7a96a3087d6dec5b88adbc"
+  },
+  {
+    "path": "calibration/grok/cases/ldl_mass_molar/reference.json",
+    "bytes": 2778,
+    "sha256": "33ade0c46f395a9464eee93272e5aa2b1a79a1441a1c777bdd78a7db48050cef"
+  },
+  {
+    "path": "calibration/grok/cases/ldl_mass_molar/rubric.txt",
+    "bytes": 2833,
+    "sha256": "4561f5b79abb37249d178f2f23d4e68b73e2388a89e9443e210c8b1fde16b2f0"
+  },
+  {
+    "path": "calibration/grok/cases/ldl_sampson/case.json",
+    "bytes": 6060,
+    "sha256": "7d7daeee5a4e756e87381de46c3c4d8eb07ee4b351f2993d934f4b985a1fa8fa"
+  },
+  {
+    "path": "calibration/grok/cases/ldl_sampson/examples.json",
+    "bytes": 6553,
+    "sha256": "f0db8dfd2f5f446ccb0fdd5c1bd791bd285f9ea41e8a3871c7bcaeb7358495af"
+  },
+  {
+    "path": "calibration/grok/cases/ldl_sampson/examples_v3.json",
+    "bytes": 13432,
+    "sha256": "0aac9d85517a5b251334b05df20dbd69596e7c1905748e3fe39012dd01137d93"
+  },
+  {
+    "path": "calibration/grok/cases/ldl_sampson/reference.json",
+    "bytes": 6691,
+    "sha256": "36f1b5cc18a350b65adc715a4c8e087be48dd6dd896f6d62e4a494d57249b241"
+  },
+  {
+    "path": "calibration/grok/cases/ldl_sampson/rubric.txt",
+    "bytes": 5859,
+    "sha256": "a3357cb094c0e0d3c2b3df1659797fa70edca2cb5c1a1cc3f80f2a4bece82e8c"
+  },
+  {
+    "path": "calibration/grok/cases/ratio_unit/case.json",
+    "bytes": 1966,
+    "sha256": "f7bd7c2af4826a037a83dc419a5b40d0ec28c9e7d088c04b060f810f44c9aa73"
+  },
+  {
+    "path": "calibration/grok/cases/ratio_unit/examples.json",
+    "bytes": 8838,
+    "sha256": "cdbd08644b5223c5855fdaae572e743e7be71d2bf8493f1804611b98b4533a2f"
+  },
+  {
+    "path": "calibration/grok/cases/ratio_unit/examples_v3.json",
+    "bytes": 4863,
+    "sha256": "9432202656a4f6625a88cf2ed554d1af02e5d5311c795a47231b5ac4d083a715"
+  },
+  {
+    "path": "calibration/grok/cases/ratio_unit/reference.json",
+    "bytes": 2290,
+    "sha256": "7ed2289bf0971045c9817c5dce7780f490e0ae70c03db5643addf4bb279fc439"
+  },
+  {
+    "path": "calibration/grok/cases/ratio_unit/rubric.txt",
+    "bytes": 2724,
+    "sha256": "4cde7f373f8818f9126705deb4ab65879f6212d3c7b94d8691bbf7eafce57d3b"
+  },
+  {
+    "path": "calibration/grok/cases/reversed_ratio/case.json",
+    "bytes": 2368,
+    "sha256": "ee2d54d67ba6016dfd78e2d9cac6e467eab304d953de93dd3065bf4fd89e0400"
+  },
+  {
+    "path": "calibration/grok/cases/reversed_ratio/examples.json",
+    "bytes": 4742,
+    "sha256": "505796ab9e208c72afaa9814756bde1aafdf972a7de3b23b079dd8ee1e90c80b"
+  },
+  {
+    "path": "calibration/grok/cases/reversed_ratio/examples_v3.json",
+    "bytes": 11010,
+    "sha256": "bfabca6fdb10d30dbeb03e9b296761a8057beb17209059e81dd15f4aa973a1b5"
+  },
+  {
+    "path": "calibration/grok/cases/reversed_ratio/reference.json",
+    "bytes": 1439,
+    "sha256": "47b08eef528f376a129e93b8238a3218163aa01e356aed5414d63c5333db6b37"
+  },
+  {
+    "path": "calibration/grok/cases/reversed_ratio/rubric.txt",
+    "bytes": 2450,
+    "sha256": "d7b3bd9285e5ee9e8463193bbed000f437f17390094a78654ebaad546300908b"
+  },
+  {
+    "path": "calibration/grok/cases/triglyceride_specimen/case.json",
+    "bytes": 2702,
+    "sha256": "21db41f537886973c916bc6721c87faf2c6ac3994a75d7b6c194dfc3137fd22f"
+  },
+  {
+    "path": "calibration/grok/cases/triglyceride_specimen/examples.json",
+    "bytes": 5716,
+    "sha256": "b834191538c730144fa83e047bdd8a5aed968ce096e3c66ee707491e687182a3"
+  },
+  {
+    "path": "calibration/grok/cases/triglyceride_specimen/examples_v3.json",
+    "bytes": 11930,
+    "sha256": "824c05e058df4e75772778b9af659ae0998c0deed9d570a4c496eae6c49a2e6f"
+  },
+  {
+    "path": "calibration/grok/cases/triglyceride_specimen/reference.json",
+    "bytes": 2263,
+    "sha256": "d7ec14b455942297b80935a31b5f16709dbaaf8692652dd482a5914547371662"
+  },
+  {
+    "path": "calibration/grok/cases/triglyceride_specimen/rubric.txt",
+    "bytes": 3278,
+    "sha256": "1e43f2cf998746e7adbbb5e60f8e99514cb792dd48dc5f3deae5fb8a9fa4bc23"
+  },
+  {
+    "path": "calibration/grok/config.json",
+    "bytes": 26,
+    "sha256": "cba50f5b37e43bbafba6209ab1473b003ed9a6c5e24ff5d3ec3e49f76a7dc441"
+  },
+  {
+    "path": "calibration/grok/presence-review.md",
+    "bytes": 1701,
+    "sha256": "1055ad4abf91cd55235a4528050d14b0e2ba77493908671dfd8d6226c6a7a751"
+  },
+  {
+    "path": "calibration/grok/results/ldl_mass_molar/v3-reviewed-pass-1/assessment.json",
+    "bytes": 631,
+    "sha256": "990e587207252da8cda7a49f63a98bb8cd9b2c05d4607e7e8581feb88c8b1e6c"
+  },
+  {
+    "path": "calibration/grok/results/ldl_mass_molar/v3-reviewed-pass-1/assessment.md",
+    "bytes": 1446,
+    "sha256": "210151d6335f19e87f97926c31527596b5d0927e0107a110af1f55386bc225b9"
+  },
+  {
+    "path": "calibration/grok/results/ldl_mass_molar/v3-reviewed-pass-1/json.jsonl",
+    "bytes": 3275822,
+    "sha256": "5de8f681c4672d463394f4b4f3912929b4e7ea7f1a76c1f0458f527c5d13d91d"
+  },
+  {
+    "path": "calibration/grok/results/ldl_mass_molar/v3-reviewed-pass-1/json.summary.json",
+    "bytes": 1541,
+    "sha256": "a8d6d586baa3451c1b98cf17db868f2354f2a9f357a441649ee69da4a2a2e446"
+  },
+  {
+    "path": "calibration/grok/results/ldl_mass_molar/v3-reviewed-pass-1/xml.jsonl",
+    "bytes": 3345992,
+    "sha256": "dcc5f59f37f0cdfb93dceba529a6d63fc34bf2c23745a5e48c49eba3ffbb0364"
+  },
+  {
+    "path": "calibration/grok/results/ldl_mass_molar/v3-reviewed-pass-1/xml.summary.json",
+    "bytes": 1540,
+    "sha256": "8ab7bca2ea4c9e1a7946ea50f21754395f0b95cdba327c747b4ac59160974a8d"
+  },
+  {
+    "path": "calibration/grok/results/ldl_sampson/v3-ldl-narrative-v2-pass-1/assessment.json",
+    "bytes": 452,
+    "sha256": "842cbfbdea8536cc8b19fd7a65e95c086dac28716c8e39d7bfae48cc8eca459b"
+  },
+  {
+    "path": "calibration/grok/results/ldl_sampson/v3-ldl-narrative-v2-pass-1/assessment.md",
+    "bytes": 1033,
+    "sha256": "f266a7dc808b09d95687e0547742447a1118b92e150539c54922bb6e6d504fd9"
+  },
+  {
+    "path": "calibration/grok/results/ldl_sampson/v3-ldl-narrative-v2-pass-1/json.jsonl",
+    "bytes": 4334055,
+    "sha256": "bb7d51bc74dce701bf63d5a2477861e37afb56a6e48a1bc9e5e09220e7ccc818"
+  },
+  {
+    "path": "calibration/grok/results/ldl_sampson/v3-ldl-narrative-v2-pass-1/json.summary.json",
+    "bytes": 1793,
+    "sha256": "d8bfb3dc8fcdb10bf509dbec75f8cedf5733d83314112dd0cf213d390c8b5e8a"
+  },
+  {
+    "path": "calibration/grok/results/ldl_sampson/v3-ldl-narrative-v2-pass-1/original-trial-1-log-hashes.json",
+    "bytes": 5808,
+    "sha256": "cd7f6add10a817808c3aa859a18b1a957a788872f5741e8562b0ef73a8131727"
+  },
+  {
+    "path": "calibration/grok/results/ldl_sampson/v3-ldl-narrative-v2-pass-1/xml.jsonl",
+    "bytes": 4424278,
+    "sha256": "635d3239e3d972d0689bf9ab9eb4486b84471669a1b15110403b8a797cc73be9"
+  },
+  {
+    "path": "calibration/grok/results/ldl_sampson/v3-ldl-narrative-v2-pass-1/xml.summary.json",
+    "bytes": 1792,
+    "sha256": "6e66fd637944aa7fa425073eadd6fa728bd83d5064d4c9373586bcaf7ea61326"
+  },
+  {
+    "path": "calibration/grok/results/ratio_unit/v3-reviewed-pass-1/assessment.json",
+    "bytes": 663,
+    "sha256": "69b66281534e0a4fe2291b04ee9a4c7ae818c1f962f524853fcf1e302824cc58"
+  },
+  {
+    "path": "calibration/grok/results/ratio_unit/v3-reviewed-pass-1/assessment.md",
+    "bytes": 1220,
+    "sha256": "828389a21428108870c00f0ff3cd3d15110ef0bfb8bd564b6d0d62840f61f9d2"
+  },
+  {
+    "path": "calibration/grok/results/ratio_unit/v3-reviewed-pass-1/json.jsonl",
+    "bytes": 1813202,
+    "sha256": "b18b8ae5dd436e3fcd5036d2520478655b08f09194988c84714881bbefb46080"
+  },
+  {
+    "path": "calibration/grok/results/ratio_unit/v3-reviewed-pass-1/json.summary.json",
+    "bytes": 1186,
+    "sha256": "344a22732d6f68b8c7eb1d87cdab3c84790996e3668fae0a3f698a6315e267a6"
+  },
+  {
+    "path": "calibration/grok/results/ratio_unit/v3-reviewed-pass-1/xml.jsonl",
+    "bytes": 1685042,
+    "sha256": "5e302a85fcb2ced62d68400eef66c5c62f426a43eb93d8989e8a774f7af0a4ca"
+  },
+  {
+    "path": "calibration/grok/results/ratio_unit/v3-reviewed-pass-1/xml.summary.json",
+    "bytes": 1185,
+    "sha256": "698fc008014adb4d8576773e95d459cb1cbd8828dafa58e07ad6f2b09a33719c"
+  },
+  {
+    "path": "calibration/grok/results/reversed_ratio/v3-reviewed-pass-1/assessment.json",
+    "bytes": 645,
+    "sha256": "6e8fe9bce3486095936cbf33bb141a910d27de989d6100d438cfecb61e490277"
+  },
+  {
+    "path": "calibration/grok/results/reversed_ratio/v3-reviewed-pass-1/assessment.md",
+    "bytes": 1426,
+    "sha256": "9aee5dfffd862271e09f8c9cf4d24134c14ce6b2d5ff48aff3332285e0229072"
+  },
+  {
+    "path": "calibration/grok/results/reversed_ratio/v3-reviewed-pass-1/json.jsonl",
+    "bytes": 3425814,
+    "sha256": "02e6781772f73841bdba54f1b49ec59a61495901939e775bbde7d9e080cf669a"
+  },
+  {
+    "path": "calibration/grok/results/reversed_ratio/v3-reviewed-pass-1/json.summary.json",
+    "bytes": 1564,
+    "sha256": "1bf11366376aa5353f2d3391b5053c8fcdd2c003c9aefbc0bb0e24cb526e0aa8"
+  },
+  {
+    "path": "calibration/grok/results/reversed_ratio/v3-reviewed-pass-1/xml.jsonl",
+    "bytes": 3499656,
+    "sha256": "eb9631251e3c80409ac32bd7dbdbd56a31677df0bb2d4a6fb9273963d99dedd1"
+  },
+  {
+    "path": "calibration/grok/results/reversed_ratio/v3-reviewed-pass-1/xml.summary.json",
+    "bytes": 1563,
+    "sha256": "051b665aab603381dd7e0aecd0c8443bc4ad2e761172e5b1c075a1e979343ee6"
+  },
+  {
+    "path": "calibration/grok/results/triglyceride_specimen/v3-reviewed-pass-1/assessment.json",
+    "bytes": 696,
+    "sha256": "699302b82f17be0205c1eb4a70917ad54f752c9719fd6733e3582b38b53bddf9"
+  },
+  {
+    "path": "calibration/grok/results/triglyceride_specimen/v3-reviewed-pass-1/assessment.md",
+    "bytes": 1492,
+    "sha256": "bfc051627b7ef1813d9ef2bdcb270641b762ab124e7321466078c748438c1fd2"
+  },
+  {
+    "path": "calibration/grok/results/triglyceride_specimen/v3-reviewed-pass-1/json.jsonl",
+    "bytes": 4000108,
+    "sha256": "e16a7543e0c7881ecfc1226d9fa9723171a9b77c0a295f3e04b87f4c590210b3"
+  },
+  {
+    "path": "calibration/grok/results/triglyceride_specimen/v3-reviewed-pass-1/recover.py",
+    "bytes": 4347,
+    "sha256": "fbaed0e5f5ef54c0ac6f21a1cab22d0b3fc634a6a2d784b9640013cb817db0b8"
+  },
+  {
+    "path": "calibration/grok/results/triglyceride_specimen/v3-reviewed-pass-1/recovery-1.jsonl",
+    "bytes": 553428,
+    "sha256": "3c4f31a81dd7b4536a8d72f03f31b5d447b3742f1574a322cdf53e86c6468ff6"
+  },
+  {
+    "path": "calibration/grok/results/triglyceride_specimen/v3-reviewed-pass-1/xml.jsonl",
+    "bytes": 3899478,
+    "sha256": "2d9e13e143e8f82d12458086d5ad7bd9f8ed322b90dc8096ee2f51b0e5d50cab"
+  },
+  {
+    "path": "calibration/grok/run.py",
+    "bytes": 10765,
+    "sha256": "f80e24a7f7b1b94251898a086358fb49cc1d895909320b9ee22c8cf753313360"
+  },
+  {
+    "path": "docs/Presentation_Slide_Deck.pptx",
+    "bytes": 56586,
+    "sha256": "d786cbede93440f3a3bca6ac48f17e30c53f96712f1e60f168c5a5f362fe0063"
+  },
+  {
+    "path": "docs/evaluation_requirements.md",
+    "bytes": 22608,
+    "sha256": "12b8baccff976a320482e873d6f756d7bb07356d2e339c659b5bd3727340d8ef"
+  },
+  {
+    "path": "docs/implementation_notes.md",
+    "bytes": 3186,
+    "sha256": "d0004eb6a67a8a20050bac8790dd5db261318e1546935a512bc3ea6524d41fc4"
+  },
+  {
+    "path": "docs/inspect_view_implementation.md",
+    "bytes": 4179,
+    "sha256": "da1174c81a5957042972266b82b5138d1b3945da5fad434fa760c6f60f05cb28"
+  },
+  {
+    "path": "docs/inspect_view_requirements.md",
+    "bytes": 24167,
+    "sha256": "c73866c61bb5d84475f2cd25179f4e9ca6e1d32ee402ed8f6003aab068920ef9"
+  },
+  {
+    "path": "docs/ldl_sampson_case_notes.md",
+    "bytes": 1474,
+    "sha256": "4c1bcb06a0446d47dbfc903af0c58dc1358360ed495b8fc0f49318a8b5c7ebc8"
+  },
+  {
+    "path": "docs/superpowers/specs/2026-11-07-full-source-judge-design.md",
+    "bytes": 2826,
+    "sha256": "98ce50bdc964d1a8c375f62fb2b974ea0e2881a114034c5667b5a580176611e0"
+  },
+  {
+    "path": "docs/trial_4_cost_tracking.md",
+    "bytes": 2871,
+    "sha256": "b286bdfbefe5f99afd6cf318b5e3fc36d948cc4eb10b1690f3f42752681fee83"
+  },
+  {
+    "path": "evals/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "evals/__pycache__/__init__.cpython-311.pyc",
+    "bytes": 226,
+    "sha256": "990cd0bb108da27a8ba137505afa37d17b61478a46f987707521ad36100500ec"
+  },
+  {
+    "path": "evals/__pycache__/action_text.cpython-311.pyc",
+    "bytes": 1319,
+    "sha256": "638bdbaf7c2c657b4bd415e588468eb46f9a3a45abf5366866ea6e7e6072f91f"
+  },
+  {
+    "path": "evals/__pycache__/batches.cpython-311.pyc",
+    "bytes": 4676,
+    "sha256": "8ce554b4d9da541630c07556d09457623f5fa62b25e4c838970f6fe24b683e0a"
+  },
+  {
+    "path": "evals/__pycache__/config.cpython-311.pyc",
+    "bytes": 371,
+    "sha256": "d0265a4d21f36ab5b353783c92b30a46246db588a55d5f969ad1324a5d6e0983"
+  },
+  {
+    "path": "evals/__pycache__/data.cpython-311.pyc",
+    "bytes": 17253,
+    "sha256": "6a4db01e0ee93ebbe64de7845b413b441720adc7c2d7e9a2f38da5d3577e3ab1"
+  },
+  {
+    "path": "evals/__pycache__/grading.cpython-311.pyc",
+    "bytes": 13929,
+    "sha256": "5e8eaf1a7f86e6218723dbc24af865026d0a4c4688c3198ef67937367809aa7f"
+  },
+  {
+    "path": "evals/__pycache__/judge.cpython-311.pyc",
+    "bytes": 11365,
+    "sha256": "a556c269f68386e283cde16ed99d738504741f20cf3046764826324732baecbb"
+  },
+  {
+    "path": "evals/__pycache__/ratings.cpython-311.pyc",
+    "bytes": 1726,
+    "sha256": "3f5716a26734d79bea09c5dd9358786203b60bb46f5ff36db436475a6821e492"
+  },
+  {
+    "path": "evals/__pycache__/scheduling.cpython-311.pyc",
+    "bytes": 5951,
+    "sha256": "4c424cdce4d7aa3d6283630b0ad7d17c442e10a0466846fa842c38890fe60c6a"
+  },
+  {
+    "path": "evals/__pycache__/scorers.cpython-311.pyc",
+    "bytes": 15862,
+    "sha256": "fef2f82e33d6b2812fd87ba08554a1e3e4d1fdde27229006e99afc9a27baae2b"
+  },
+  {
+    "path": "evals/__pycache__/tasks.cpython-311.pyc",
+    "bytes": 5644,
+    "sha256": "5d92806c61bf0c47fd1355cee4719a8f90c9fa304978a2fc58d7100ff6adba0a"
+  },
+  {
+    "path": "evals/action_text.py",
+    "bytes": 807,
+    "sha256": "03a2c7fc7e1852ed01a6268ec7727fc34f566d8f71e17542827415af68067611"
+  },
+  {
+    "path": "evals/batches.py",
+    "bytes": 2256,
+    "sha256": "ccf76a6b202d85859f940f67649dda043f1a4732ebeffda132720e71c3ac33c8"
+  },
+  {
+    "path": "evals/config.py",
+    "bytes": 119,
+    "sha256": "57439f8fc18fc4ad1781bce28b659c890dddfd82a671c77888328c0cd9f0caf0"
+  },
+  {
+    "path": "evals/data.py",
+    "bytes": 7654,
+    "sha256": "89d1ac6328d5e452dd3cc1bc373939acc597f89cbaadc737b98261eb1565b27b"
+  },
+  {
+    "path": "evals/grading.py",
+    "bytes": 6181,
+    "sha256": "700669d3f7b83475cb4267d8aedfd2b7b8dc18751fc4c1eaa2c4f94b4ae32243"
+  },
+  {
+    "path": "evals/judge.py",
+    "bytes": 6627,
+    "sha256": "9c8cca41d315ff9a67721da392439513fc7548fb7366a4a80e1dbced31e821f4"
+  },
+  {
+    "path": "evals/judge_instructions.txt",
+    "bytes": 4248,
+    "sha256": "4b84949048344a8665244b6746e2a894f3c0526d8fc38ddb6bfbd70c73ef8d1b"
+  },
+  {
+    "path": "evals/judge_separate_action_instructions.txt",
+    "bytes": 2154,
+    "sha256": "1e1f893feb22052883ef43f9f66c791fe7d837d4ee2c6d7f82870e4fa8e5e7ee"
+  },
+  {
+    "path": "evals/prompt.txt",
+    "bytes": 3412,
+    "sha256": "28d3008341eef5669aeac929aa508756ff33bf398524938b5637b6ac2fa1dd69"
+  },
+  {
+    "path": "evals/prompt_v1.txt",
+    "bytes": 3270,
+    "sha256": "f308e65e1676acc4594e176832c44eb8f20180a8ef86271e442a3e8d86592256"
+  },
+  {
+    "path": "evals/prompt_v2.txt",
+    "bytes": 3304,
+    "sha256": "a2e3410f621883058491663dd1103ac1ce02534af22a6b9361dc2470c2487817"
+  },
+  {
+    "path": "evals/prompt_v3.txt",
+    "bytes": 3412,
+    "sha256": "28d3008341eef5669aeac929aa508756ff33bf398524938b5637b6ac2fa1dd69"
+  },
+  {
+    "path": "evals/ratings.py",
+    "bytes": 995,
+    "sha256": "30ae534bb2e88c422926e48fa9367ecdaac8261233b94c602b1cdc592b2d2060"
+  },
+  {
+    "path": "evals/reference_solutions/T01_ratio_unit_json.json",
+    "bytes": 508,
+    "sha256": "875339d64a56fb98c8de8dc6a9c57d4e455b33e5a51998bae49d336fa0f856e3"
+  },
+  {
+    "path": "evals/reference_solutions/T02_ratio_unit_xml.json",
+    "bytes": 544,
+    "sha256": "a374b674151080b12a1ae5989bf3e824b0d36d3bcfe013621f51f96cee7a33bc"
+  },
+  {
+    "path": "evals/reference_solutions/T03_reversed_ratio_json.json",
+    "bytes": 596,
+    "sha256": "e489152de9325ff82dfd484ca7e95c7639999e0351a85d19d767b207b6dbd33d"
+  },
+  {
+    "path": "evals/reference_solutions/T04_reversed_ratio_xml.json",
+    "bytes": 634,
+    "sha256": "c0510432e4fbf4564e048a2c3bbf05175f4480d736ec2d4c4bd0a5a0f52404a6"
+  },
+  {
+    "path": "evals/reference_solutions/T05_triglyceride_specimen_json.json",
+    "bytes": 555,
+    "sha256": "01e5367563abb000817185ba8bf9e64420663814cd22ccf8a1fa04bfe9c601de"
+  },
+  {
+    "path": "evals/reference_solutions/T06_triglyceride_specimen_xml.json",
+    "bytes": 593,
+    "sha256": "6dcfd20263f69b7d432036c884269deda8e1cef1bf142cab614b70fa65da2a00"
+  },
+  {
+    "path": "evals/reference_solutions/T07_ldl_mass_molar_json.json",
+    "bytes": 577,
+    "sha256": "de80b9061b214008cf58df68754f7db1124bc1e7914cd66898f5e27b3bcecd63"
+  },
+  {
+    "path": "evals/reference_solutions/T08_ldl_mass_molar_xml.json",
+    "bytes": 613,
+    "sha256": "7f3f1f0a78a7f1c464f782feeaffc1897af369533e7f975b4a248d059ec2eb45"
+  },
+  {
+    "path": "evals/reference_solutions/T09_ldl_sampson_json.json",
+    "bytes": 782,
+    "sha256": "d07b1c8d30058425a749ceb4df4da81a33fe7dfe25ab9f045d9ada9fc37817cf"
+  },
+  {
+    "path": "evals/reference_solutions/T10_ldl_sampson_xml.json",
+    "bytes": 837,
+    "sha256": "1c67156e8e6a1b9c842ee0ec7b8e5cf94930f819eb2289570f7859b222991ebe"
+  },
+  {
+    "path": "evals/scheduling.py",
+    "bytes": 2630,
+    "sha256": "3a40e9f30f73c4c167262a1b41576766a1d08eb0c0235519f901315f94af0b39"
+  },
+  {
+    "path": "evals/scorers.py",
+    "bytes": 8926,
+    "sha256": "a9f20b34a6510cdcc7314a97dd22f3e0da368f44f792465ca75146036f38daf1"
+  },
+  {
+    "path": "evals/tasks.py",
+    "bytes": 3006,
+    "sha256": "2ffe73579301308bda0439b0e67b1df40617742001ca56ff268a3eb6877c6aed"
+  },
+  {
+    "path": "input/Patricia Jordana_Control.json",
+    "bytes": 134701,
+    "sha256": "a9a2e7585db402ae464dbdf463004cea60b2400cf24f7a939d0adba66a1b11e5"
+  },
+  {
+    "path": "input/Patricia Jordana_Control.xml",
+    "bytes": 157377,
+    "sha256": "59bd0c7843a39fe762948a5a72be9473efa2030ab4f174038f875405272127bc"
+  },
+  {
+    "path": "input/revisions/ldl-narrative-v2/prior_input.json",
+    "bytes": 134701,
+    "sha256": "6d3f0cf33904bed64dcdba84016c7885d9fb40ee42373d0e33515d3cabe882bd"
+  },
+  {
+    "path": "input/revisions/ldl-narrative-v2/prior_input.xml",
+    "bytes": 157377,
+    "sha256": "d8e0f4309399f6424ba6ad74d3a11a0c3d8d5808cc30689325a2e87531f3aa14"
+  },
+  {
+    "path": "input/revisions/ldl-narrative-v2/revision.json",
+    "bytes": 1291,
+    "sha256": "49604e9abffda0a0f2a05a69870be4adf288bff55d7dd80519a10fdb4c909960"
+  },
+  {
+    "path": "input/study/Perturbation_1.json",
+    "bytes": 134915,
+    "sha256": "369162b417f635f9b189ea5512666a212b5787be8931329f3210abf6ab09d4fc"
+  },
+  {
+    "path": "input/study/Perturbation_1.xml",
+    "bytes": 140474,
+    "sha256": "373c0436618c0a459ea329d3de387b935b97e94dc9b7e0e2e94eb09c45ba9d0c"
+  },
+  {
+    "path": "input/study/Perturbation_2.json",
+    "bytes": 134701,
+    "sha256": "7cdf7a679b424973d0956e97fa94f45098143c2aa7344cc8309753799d5a77ac"
+  },
+  {
+    "path": "input/study/Perturbation_2.xml",
+    "bytes": 157377,
+    "sha256": "9f49fa33339f45b9a44781ef8f75ae5f6016896d4ffde63735ff48c722cbb4fe"
+  },
+  {
+    "path": "input/study/Perturbation_3.json",
+    "bytes": 134701,
+    "sha256": "5fbf55da522b315bc169aea494e2ac972924cacaadc25aba6f2e5634c32c609a"
+  },
+  {
+    "path": "input/study/Perturbation_3.xml",
+    "bytes": 157377,
+    "sha256": "9b5016863ea4958fd840d98e6aebb6ace9ff90a7a9936e085b35e955c71b17bf"
+  },
+  {
+    "path": "input/study/Perturbation_4.json",
+    "bytes": 134699,
+    "sha256": "ea67e8a9254860010322f8c0ea629984b638eefc8e239a5c241d6a5e24f703d0"
+  },
+  {
+    "path": "input/study/Perturbation_4.xml",
+    "bytes": 157375,
+    "sha256": "5e014a92361653ecb997067378996b0644d90a5268a13c68ef689df7febef3c8"
+  },
+  {
+    "path": "input/study/Perturbation_5.json",
+    "bytes": 134701,
+    "sha256": "3161fccd139eb99fede410add6cfd1f1696a181a041d7f42917e709f2c111c54"
+  },
+  {
+    "path": "input/study/Perturbation_5.xml",
+    "bytes": 157377,
+    "sha256": "04415751b6a64d822726fb220c82f2553ccb796a5288723937b6ce00fd239e42"
+  },
+  {
+    "path": "input/study/manifest.json",
+    "bytes": 68766,
+    "sha256": "e59a6cce7cc533dfe82ecc8f821481fa0466018d663778eb49e2492c4e4e88e7"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-57-00-00_T01-ratio-unit-json_KsrxLfJhc6gi2rBct2ymNx.eval",
+    "bytes": 51889,
+    "sha256": "abf53a3c899ead2e687216bef827118bde9b3befd9a481ef66eafc5338b178d5"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-57-00-00_T01-ratio-unit-json_Sx52myAaF4t2QWUdPrrzvx.eval",
+    "bytes": 55454,
+    "sha256": "a75d3a84610a83bf54b09ece18170aac06b82d483fdde9d51a5266a73550a7a8"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-57-00-00_T01-ratio-unit-json_Ufh99TvAejQonhfWHGg7Qh.eval",
+    "bytes": 65525,
+    "sha256": "55941eea3d485ff55cee7fa252bbdc93013ba0f5bf8c0878a5f6d6280d80c378"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-57-00-00_T02-ratio-unit-xml_4AnXi7P7YfpKdB8r73Ey4s.eval",
+    "bytes": 51117,
+    "sha256": "06ba7fe3893272b8b90700009038c12a2f44bce138c64ef8ea4c3f948b31c4a6"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-57-00-00_T02-ratio-unit-xml_9giK4aa3zWb2JvzyGjV2jP.eval",
+    "bytes": 57087,
+    "sha256": "c49504e183960cd5b668ae6410b1a6b54065e89c470e6c96b42239e53ae68016"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-57-00-00_T02-ratio-unit-xml_atNQssKpTmRG68YyuTsEHS.eval",
+    "bytes": 66338,
+    "sha256": "62f7e18b15ef2da5bb3f670224ee00b02622f2be7960199fade99b172ab862f3"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-57-00-00_T03-reversed-ratio-json_4wYNZYjB6VXE2q2e43Av3V.eval",
+    "bytes": 38521,
+    "sha256": "8d048a0f09d2f81337e403a4b0ced5704779979dcedaed980df3266aa6c4012d"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-57-00-00_T03-reversed-ratio-json_AEDePuF7etw4gAgFBBMGWw.eval",
+    "bytes": 54175,
+    "sha256": "83a9bbe48474da8e81fa05a1c7f5bba967f66de28cddf5b98dde2877a293969c"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-57-00-00_T03-reversed-ratio-json_Q3tXFxNvbYVHsAD36PkYtm.eval",
+    "bytes": 33495,
+    "sha256": "802bf5ae5c5c326db61a8ad243be58fb06053baacadc53df78e25e504fc70a2c"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-57-00-00_T04-reversed-ratio-xml_WTDAp6JfVQEHtH53hT9UYH.eval",
+    "bytes": 33913,
+    "sha256": "728ed038bfb740cd03d23e07f726e9b8d15c8ba72f94d956cc68cea5e4e2ec59"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-57-00-00_T04-reversed-ratio-xml_hX7qSdFdRW5p2oq5irvvRq.eval",
+    "bytes": 53506,
+    "sha256": "d6327aeb3e3bbefa6936b1018fac499a99c9c86838dadbc91b47fea055052e22"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-58-00-00_T04-reversed-ratio-xml_AGSZLuLGmEBjG7L4EQNxB2.eval",
+    "bytes": 39951,
+    "sha256": "65d26c8fc280b370fc92c97c065f058c5dece48a863254f745b242fc39ca6c35"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-58-00-00_T05-triglyceride-specimen-json_9fifh5EvWBhiBTL4foBpH7.eval",
+    "bytes": 33967,
+    "sha256": "35a0f038204256baa721c714097c6d2a19b8697e98b85207c11a0ca695d304ab"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-58-00-00_T05-triglyceride-specimen-json_QQD8eptziPnVL4jxt489Ky.eval",
+    "bytes": 46763,
+    "sha256": "fbbd2ce3000389d0667e32e54dd4a33d0e05ae73391ace6d9addbafde25e2929"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-58-00-00_T05-triglyceride-specimen-json_iwkADr2AswAMR2HzixdjYD.eval",
+    "bytes": 38651,
+    "sha256": "1958668865ebf99b37b66d98f40591bdb0edbb97c37d89d41a1fa1de86ca3eeb"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-58-00-00_T06-triglyceride-specimen-xml_C9U9dDr9M2qhUuEubfyGuR.eval",
+    "bytes": 54046,
+    "sha256": "bb7b5d67f4d6ac011887d2363a39c2b0946f18ff3a23c5dbf47341cbfbd420ac"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-58-00-00_T06-triglyceride-specimen-xml_PRU86emttJTh7XxVbZiRaH.eval",
+    "bytes": 38716,
+    "sha256": "0516038f68765eeae3f575bcc0f69d11eb90f915c5615aa730a3554edf267e8b"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-58-00-00_T06-triglyceride-specimen-xml_RAeDoibAt7Qz56UnnP57cY.eval",
+    "bytes": 34098,
+    "sha256": "6f6f70c0e2bc9be23721dcc1be1a5386dff9e130411dc0b3cf5f51934c3bdb3d"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-58-00-00_T07-ldl-mass-molar-json_WTDtxJ3W9NdL6WyLzSnxa8.eval",
+    "bytes": 53333,
+    "sha256": "1e6c61b641ed8ad0c1fe814f2f6688a09165431d2ab41dce32abb1e9070a9cf6"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-58-00-00_T07-ldl-mass-molar-json_ebzafkfqEGK8oE93kbaxhg.eval",
+    "bytes": 41299,
+    "sha256": "f4020cf039d8ba5e4c5f9390eb9337c06fca3b81c5899c803b6c73b947d0d4a4"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-58-00-00_T07-ldl-mass-molar-json_isxABhE5CjFgnjL5Bjnu4R.eval",
+    "bytes": 33969,
+    "sha256": "48c00f68bc400b23c6bcccc9f5640317b8d2857561ea1c48c9df808d483830e8"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-58-00-00_T08-ldl-mass-molar-xml_J6pnfTRSi7cQ3pAo4eNX4d.eval",
+    "bytes": 54163,
+    "sha256": "81f580c8947d88745d9497c83999dbe637b13d3492865570f5f86f772f0771ef"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-58-00-00_T08-ldl-mass-molar-xml_bJpMn8TsU3E8piLnuSe8kg.eval",
+    "bytes": 40120,
+    "sha256": "f1d5b42eb36689c0afbf757f7d4cd253ee585185d84bf1ee94a5985e180ac9f5"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-58-00-00_T08-ldl-mass-molar-xml_kiKgKsqpeQkx9cdSQ48v6G.eval",
+    "bytes": 34153,
+    "sha256": "3e42f458502f434ace843404869b07229537a84597c0ad73c8756b65587de021"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-58-00-00_T09-ldl-sampson-json_YS2aqSUJQwWwRfMud3wxAH.eval",
+    "bytes": 55290,
+    "sha256": "ea43efcf9781cbf57e8c87b31afce55caec954e5763ee41f0bdabcd5c4162c9b"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-58-00-00_T09-ldl-sampson-json_jeUALzkepnvJFsxtPmWiJW.eval",
+    "bytes": 61004,
+    "sha256": "da8265ca29f9d365a70be19a96f4e51f016e4747474928e43124c212548c58d2"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-58-00-00_T09-ldl-sampson-json_mLJEwVMxoMfxSHA7aFTwSg.eval",
+    "bytes": 71690,
+    "sha256": "cc5081a078937b877df541fd88ccd8626a4b2ecb545bb51c8675a608805b99c9"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-58-00-00_T10-ldl-sampson-xml_7fb4YU5speRouLZWSXp7VM.eval",
+    "bytes": 34195,
+    "sha256": "3c7c422ead794402e0f855fad1f20ce2827b218b8fe2b1e21320ddcc7290b675"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-58-00-00_T10-ldl-sampson-xml_FZvBdbX8yg9PHV2vCyUwvS.eval",
+    "bytes": 37090,
+    "sha256": "d08db2650bfa70734f2300870abacdf2c829cad2a15689e3e4192e5963148b71"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1/2026-11-08T00-42-58-00-00_T10-ldl-sampson-xml_eJ6dBd5PE4paND5URs3gi6.eval",
+    "bytes": 73478,
+    "sha256": "3a6fc69ee917b50934c71064d47fa6e3087dee08e1622c60724f8b127f6d715d"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/2026-11-08T03-27-57-00-00_T09-ldl-sampson-json_CbFcnD49VdhSxt2sbMYNzi.eval",
+    "bytes": 71233,
+    "sha256": "4526e1c33cd8a6f5c508295357e391032d9817f1677e4213d8716dbfe746ba23"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/2026-11-08T03-27-57-00-00_T09-ldl-sampson-json_dUF87qh7edUsvjubxTdTGq.eval",
+    "bytes": 34082,
+    "sha256": "c57f8ddaea3100ae40aa5d4c426ad4bf9dc2800b43c3d907edd77934cad3e50e"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/2026-11-08T03-27-57-00-00_T09-ldl-sampson-json_kbd8y8tXdgBg8TFdVXpmv3.eval",
+    "bytes": 65885,
+    "sha256": "14c4c2745f197be868380004d4085fb57ecc82d7baa032a7cf8d67a8d573ec2f"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/2026-11-08T03-27-57-00-00_T10-ldl-sampson-xml_92TPPBj49EVQE7RfYif7dJ.eval",
+    "bytes": 34622,
+    "sha256": "af5cedaed6e403fbb5dcbe3d674e789a63f785fa7edf36468f431dbea2073d8e"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/2026-11-08T03-27-57-00-00_T10-ldl-sampson-xml_Fm2dg6HRQFUdJBJ23GRbyt.eval",
+    "bytes": 104051,
+    "sha256": "7b494e6f4b2da4e73ef82d4d462cde7e90dd991f2301642ec4218701718b753c"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/2026-11-08T03-27-57-00-00_T10-ldl-sampson-xml_civEXXohDXEPt7ZXEGbVSg.eval",
+    "bytes": 60190,
+    "sha256": "d6d1340fbbfeb01cabd1815e8db5d3c99e1b85dd63df611a0c41ed2b19e46bde"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-1-ldl-narrative-v2-fable-xml-recovery-1/2026-11-08T03-36-59-00-00_T10-ldl-sampson-xml_Cn7EYKFBPTsEj79FWuSRr3.eval",
+    "bytes": 76476,
+    "sha256": "e58587881623f22c433ab53fe0e9581c00fc907a2465596bb00edf89d2d3ed70"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-58-00-00_T01-ratio-unit-json_9N74DsjUFbxCEW2CySVcn6.eval",
+    "bytes": 53692,
+    "sha256": "293909985d24ea2b6c9c1462cdc8a54d7c01423a7ef423cd049c6ad59e933c3b"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-58-00-00_T01-ratio-unit-json_GNwkAyTiMYNXb7uVVdcfAa.eval",
+    "bytes": 58025,
+    "sha256": "7e92b7ed2361bd080e533cd2b182901fb86c49eae6b867194aa4142e9558bcda"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-58-00-00_T01-ratio-unit-json_TmpEufQijskZUuijvNfjbz.eval",
+    "bytes": 68329,
+    "sha256": "d69f0e1d897bfa8a8d9e243e4f6ea9f82f568b2c4f7ca3db2706e14d74724d65"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-58-00-00_T02-ratio-unit-xml_B9Qynm7eCJQ2MqHQMjxKdK.eval",
+    "bytes": 69778,
+    "sha256": "ba572ed8810c8b81210d0268c3be1a0f892e3f21481cf703d5c563e09126dfba"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-58-00-00_T02-ratio-unit-xml_NWL4k3UZYxJNWADHw9LXjK.eval",
+    "bytes": 57447,
+    "sha256": "a594f04e677d013553b7248bd2d3156782c6df9e7348fc34cb757e08ef828644"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-58-00-00_T02-ratio-unit-xml_QJ5eWmayR2ARLzfsWhvMJJ.eval",
+    "bytes": 52368,
+    "sha256": "0b06c8945ab22acff629756c158a78f4ad6f404e6bf34726c251ecb7e6893555"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-58-00-00_T03-reversed-ratio-json_4Y6NuHBLzRXumJmECcESVr.eval",
+    "bytes": 47509,
+    "sha256": "1e200db013fd43832088a132af2e05ae11cd9f8dc2729a017801c9beaa704f9d"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T03-reversed-ratio-json_MNSGfB997HWbvgLDdwBrYF.eval",
+    "bytes": 35022,
+    "sha256": "bd534c6cac7f387a899d717272c9da5d44b16967ac8be371a826526c24e0f943"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T03-reversed-ratio-json_SR5LRR5tQn6kyLtjGnAGPj.eval",
+    "bytes": 41155,
+    "sha256": "ffd0e4f88c08e3f8627147e354cada4e59a1f374561c1066206d127edf56bd00"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T04-reversed-ratio-xml_atfffRzdij7qoV2uSAUuZ7.eval",
+    "bytes": 34998,
+    "sha256": "0b943196f48ebbca100a5037f916deba4b48a6a9c1e3e809e52ade3aae45880c"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T04-reversed-ratio-xml_h8fWiLJZRuAy6kAhQRdmLJ.eval",
+    "bytes": 40638,
+    "sha256": "b6a80576f23d8eab7319b52ea765d8b8af7c86d3401328948128933b086d083a"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T04-reversed-ratio-xml_hLFukLeTpTTgpwLeat8FS3.eval",
+    "bytes": 50229,
+    "sha256": "65113def0829c1120fc2095503b16f3b2d522f2e084a1340cc5e0d16811608dc"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T05-triglyceride-specimen-json_NptrRYafgUMSseUnSef7A6.eval",
+    "bytes": 35911,
+    "sha256": "24904a0d241f80ba1be07ff7fa7afe3f315ddfaae035677ff3e6a05c1a1f9f8c"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T05-triglyceride-specimen-json_bUrfW3BAvWJexqmvbMWUXD.eval",
+    "bytes": 48786,
+    "sha256": "1b79b43a9b2d875f735c98b2b507f551513564a5c43e29645c375690f63d8f54"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T05-triglyceride-specimen-json_dnZ6tBcXhQ9MKmYqwjCc8M.eval",
+    "bytes": 47250,
+    "sha256": "5291258e4d50f56b670cd5b786cd15e4c16819969fae5b6e8947faf310b85dc3"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T06-triglyceride-specimen-xml_JdqLeuS6GHLDr9aLpuLXEW.eval",
+    "bytes": 35743,
+    "sha256": "e04b4fedffdba09e5a8c1979bf9918bba7c6cc79c7f84df62ed34002d3027daa"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T06-triglyceride-specimen-xml_V7CWVKXEi8LDnULmukWY5N.eval",
+    "bytes": 52211,
+    "sha256": "44c10759004bb52459c4414276d1d9afc80e17b735e3c8decbde11e65fa5b324"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T06-triglyceride-specimen-xml_a2fwjCRK9zeTCCL5VGG5oC.eval",
+    "bytes": 40368,
+    "sha256": "ca2ff4827ba15391b1fcc80840052d2325e521a78dfff575be2c96dde5aad65a"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T07-ldl-mass-molar-json_AUfz2d23xu9a6hZrAXKAvY.eval",
+    "bytes": 54559,
+    "sha256": "8f4098f4e660c600023bed672e9872286ad0ff81653abba035bb17e633646a9d"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T07-ldl-mass-molar-json_MBEbEvY5uavJC6mU4ftB73.eval",
+    "bytes": 35280,
+    "sha256": "9e4abd1862b803e8c554bee05ecd21ba15ae3afb7da1d17f1b5922431dd8233a"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T07-ldl-mass-molar-json_g45rDndfsFGvEqxHvb5Rf4.eval",
+    "bytes": 60101,
+    "sha256": "1d88ba37f617765219044a9179d82c430c2c718895caa17cb1208d7f159c2d6b"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T08-ldl-mass-molar-xml_GeVQ6aXcod8saZXGAtSy6f.eval",
+    "bytes": 58919,
+    "sha256": "6f8b72b55c4323c7095431ab3c852d0451a4be9541d511d206b61228a9217695"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T08-ldl-mass-molar-xml_K2kpf2rqmagBE843M5ssB7.eval",
+    "bytes": 36055,
+    "sha256": "47e62b78e7063b0fad44b25170036a6002952eab109c428ac0452729e5aaef6a"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T08-ldl-mass-molar-xml_UWNHq22ubbGXNNou5dsdtM.eval",
+    "bytes": 50662,
+    "sha256": "ee7608b2be62dd9d8f1c5e4e9976cf45382c120008483331550a5934e42682c3"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T09-ldl-sampson-json_MfpsJkCR4ETAFvPoCDgDxG.eval",
+    "bytes": 74596,
+    "sha256": "c3e26d4699835fdf8c6e4a7fa7fba1e4d05accb8481eb4c4b1b2fe75d6182b0d"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T09-ldl-sampson-json_bmCQZcWtmEEPMB2Dg66B3M.eval",
+    "bytes": 67541,
+    "sha256": "7e663b2cde4ad9f5903fa04da1ed2de6fc28c35303c7ab210ce5622bbf4a359d"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T09-ldl-sampson-json_mW3RvjEUYiNebYmCcz7Ur4.eval",
+    "bytes": 35556,
+    "sha256": "2df75f2ec890d54e0fbcbc23ad55bd601513982cb732296019035cd5e8fe892f"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T10-ldl-sampson-xml_CDLhr8DhCc4nod44KnKvug.eval",
+    "bytes": 35622,
+    "sha256": "035116dba93ff91094c8c6a24b5d2e605135a9f4475ede8870270b98341ffc23"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T10-ldl-sampson-xml_gCy736QxUNhnFRdNUoRhVz.eval",
+    "bytes": 75916,
+    "sha256": "7cf87c34239760d93cb1dede86ec605c1b2a05fa07afc8d22baceaf31ad64f4f"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T10-ldl-sampson-xml_kXvq5qtFptK6skuoLbhLyq.eval",
+    "bytes": 60330,
+    "sha256": "9c19109e4fa22d8bf913800d581df4cb2ef980cdca01e782af83280ba44889c8"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T01-ratio-unit-json_2kunjy3kED27C6WfGy53EK.eval",
+    "bytes": 59143,
+    "sha256": "c48ace96f1f1e047f2efe695cb9be4e67d9d696368a7a2ae61eafe87fd85497c"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T01-ratio-unit-json_JoRiFJqZPY4jYke6myzr7P.eval",
+    "bytes": 53248,
+    "sha256": "6322825d66db82a091b5ec693da9cc1fa35c741e4d0dd18f0d0f8e7ce3618a6e"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T01-ratio-unit-json_akY9ahMm2ofBz6UKocxeKK.eval",
+    "bytes": 69631,
+    "sha256": "bd51543efcdee32d1a0c8fcf88ad556dd08c1f7791f7c4f2899eff2e4c24965b"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_BvqXekQ8PHyoS5SNysdhJp.eval",
+    "bytes": 53375,
+    "sha256": "27bf0b5709fc3849359802d3efa4e356d08014047e979e422b948e9183974161"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_HUKGQqGRCEXEJKnVMuCr8X.eval",
+    "bytes": 69297,
+    "sha256": "45cac18dc0a13e6a5f841da4b254e182fa9c1dea80153bf5cae23173e119ed3c"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_ip4dvVUXghpAFhLUyRPRnw.eval",
+    "bytes": 57488,
+    "sha256": "f8e1768013c42766a10103c475960d1841a5b8a517d5014a958efd159270a7c9"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_9nDotVD8GQiVZDkCiodocF.eval",
+    "bytes": 41420,
+    "sha256": "a8b5ff3dfe905f145a706fb1aa11a2758468f406f1a138da56de501516478a8d"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_DDXPoiqPSeYE8Axa48SUyn.eval",
+    "bytes": 50287,
+    "sha256": "3697a551ba45bf5fc2ddecf899f02e8bc33dd1f7263e94fc05609f688588fb23"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_axQq4sEttxNoZkYF8JXkHL.eval",
+    "bytes": 35492,
+    "sha256": "a61ac2d960a60a3ad4567f5512ef59c284a63bbb765797043815cb8e59c6883f"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_5PsgE3fythSFUuG2eU8gk3.eval",
+    "bytes": 35131,
+    "sha256": "0470c9efb2839eb86b6d095568f9e08a8f29d8cfa9b8a8b2714966a0ea5f9938"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_XAdXHktNYh2rVJRjKFUui5.eval",
+    "bytes": 41212,
+    "sha256": "84d2cdb42ae87970e10e150224993481e5d4965bdb3d0eadb117089759a825cd"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_erVnURnsch5FZ4fW8ieRwM.eval",
+    "bytes": 48770,
+    "sha256": "bc374fa0a2d7a7c5e9535986cf827663a5c001e2ed6a39140a0ea3725feaf4c5"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T05-triglyceride-specimen-json_CQuBvz7N6pdro4zxzjYyei.eval",
+    "bytes": 39415,
+    "sha256": "dcddb55046e03196e52a3f38f38c6dd0dc5d30ba7d03feedd6f10604fd3c083b"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T05-triglyceride-specimen-json_QkuuwXoVB5FzS5T2easECJ.eval",
+    "bytes": 35617,
+    "sha256": "7af5b16bd4fef654b22fedc4b2eb7c871dfd227d2c758f0ebab8200da0bcfbe7"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T05-triglyceride-specimen-json_eZQR5qusPjY2ijzX2qQmzy.eval",
+    "bytes": 40911,
+    "sha256": "4c790e9ede06179d4400a50f1d86c22af8023171b65bfe6264a48aa5b6a4f1d9"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3/2026-11-08T04-33-15-00-00_T06-triglyceride-specimen-xml_nGVYqqXVnqSMnWY3BFXZmc.eval",
+    "bytes": 32122,
+    "sha256": "2bc35636dfecdbe2e440669eb0bab03ba6b93ed19ceec7263a3a08e9555492e3"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3-continuation-1/2026-11-08T13-18-07-00-00_T05-triglyceride-specimen-json_HR3yMGGh5mmjsphHoGghwQ.eval",
+    "bytes": 53383,
+    "sha256": "c0b443a1c69140101a9f0a3cb76c49e259f5fef42b0efc7cb1f5db24b900704c"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3-continuation-1/2026-11-08T13-20-19-00-00_T05-triglyceride-specimen-json_kdXpkoQEH3JdBziMFwY6bt.eval",
+    "bytes": 34779,
+    "sha256": "bf872260964a7c3db43da8fd919b75f9ab2de6fa96743fbab99147518cbdb9aa"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3-continuation-1/2026-11-08T13-21-33-00-00_T06-triglyceride-specimen-xml_5QgUyPeZ66WvDZ9LWGBzpv.eval",
+    "bytes": 105493,
+    "sha256": "4ac247d049e5f5632a74a492f119e8d9944c378741c84858b4cb22d9f0590bd2"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3-continuation-1/2026-11-08T13-21-34-00-00_T06-triglyceride-specimen-xml_NJXjLaSpR5LVQNoDbGTgsJ.eval",
+    "bytes": 35463,
+    "sha256": "cb7cade238c634e6f3e4b6c38ea6f72e8cf5b87151d5e0592c068ae781f6481a"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3-continuation-1/2026-11-08T13-21-56-00-00_T06-triglyceride-specimen-xml_3kHD7NECKG2R9zAvRTHrdC.eval",
+    "bytes": 42999,
+    "sha256": "ea5edbf8e1c71601b2c22c4a3190b09423e5bfe9820ec73dddaad6c3a4cfb403"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3-continuation-1/2026-11-08T13-22-39-00-00_T07-ldl-mass-molar-json_UtvWoM2KmnFJYRDVE5mgGp.eval",
+    "bytes": 108572,
+    "sha256": "1f895588934ad3744a18ee29fe182ef1dff224be03fa2a7d43b9f76a391ff5e4"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3-continuation-1/2026-11-08T13-22-40-00-00_T07-ldl-mass-molar-json_6pAnuH4mLdUkrvX7YvPBtq.eval",
+    "bytes": 34953,
+    "sha256": "386309c3c0767516767080614ee2b94f6202bbef2666ce96d0ab964394e24f6d"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3-continuation-1/2026-11-08T13-23-09-00-00_T07-ldl-mass-molar-json_4F4bKcnWaLAiKiFLxKPzjM.eval",
+    "bytes": 60279,
+    "sha256": "c7333fccb10b8cdc3abec42ceef19fbed1977e1ebc88b01616947e395c9f54fe"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3-continuation-1/2026-11-08T13-24-05-00-00_T08-ldl-mass-molar-xml_6jYkFGjaJGxnDXo3kzWZWi.eval",
+    "bytes": 105317,
+    "sha256": "6b025d62de29fadcd95cc32c5c0ba44622e1cdb9b2a7f23423e1dd7f20688c8c"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3-continuation-1/2026-11-08T13-24-06-00-00_T08-ldl-mass-molar-xml_7fMa6J3RduutXHw82KQuLc.eval",
+    "bytes": 35160,
+    "sha256": "5db560ade588a2f2bb5d5c1c5178ae6b401cdfbbb99bd818fc125baf41fd948c"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3-continuation-1/2026-11-08T13-26-49-00-00_T08-ldl-mass-molar-xml_4Arr5TMaFuHupUDh8DWZ88.eval",
+    "bytes": 58410,
+    "sha256": "4cd59e870cc726f438c48a50ae104363f02dd0fd2ac53d44e8f932606eaa8464"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3-continuation-1/2026-11-08T13-27-34-00-00_T09-ldl-sampson-json_HmZXm3zANzSC95DcrEEXAr.eval",
+    "bytes": 108467,
+    "sha256": "61b1af30a2b919bc7824b856d23efeab4c7f2504b1e34cdafaa5fa4d4f820510"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3-continuation-1/2026-11-08T13-27-34-00-00_T09-ldl-sampson-json_h3TQqHuGCFFRKe52UYAk9L.eval",
+    "bytes": 35249,
+    "sha256": "2c86eab200824f410095e5dc599733777fe37ec9bbdf2f40b65770585d6e4f8b"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3-continuation-1/2026-11-08T13-28-22-00-00_T09-ldl-sampson-json_EYURgfvph2XnXM5wa2VxA2.eval",
+    "bytes": 63659,
+    "sha256": "0e7ac1cd78cbce8b6266a2bbee0e3ee93771c58fca4a9d80eb9d91944a7ba134"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3-continuation-1/2026-11-08T13-29-34-00-00_T10-ldl-sampson-xml_4pNB3TvrPMurWPhExJzSLa.eval",
+    "bytes": 105403,
+    "sha256": "b4a01376d3f717b8d67b47af20d98cc9cc16a7d5f57005c02a520fea15374c01"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3-continuation-1/2026-11-08T13-29-34-00-00_T10-ldl-sampson-xml_MJ2Cq7fx5HgvLSBm3KUysR.eval",
+    "bytes": 35600,
+    "sha256": "a3fcc85524a69fb1611ee564be84b946e94e282e0dc523f6ea4ca0d9a3587de2"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3-continuation-1/2026-11-08T13-30-09-00-00_T10-ldl-sampson-xml_BJxe7iyptagCR4qUAbcdcX.eval",
+    "bytes": 64030,
+    "sha256": "69483192b079f348861a2a4428d56180431a2487fada78cde01b66c5b2dd8ae2"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3-fable-recovery-1/2026-11-08T13-36-57-00-00_T06-triglyceride-specimen-xml_ht2ErjV5PhfEVunn6AKuwu.eval",
+    "bytes": 55385,
+    "sha256": "8597b1ed00c9ba7552fb41a7ba8103fdd3d12117c23bc0977b31e9ee34000c66"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3-fable-recovery-1/2026-11-08T13-39-12-00-00_T07-ldl-mass-molar-json_Np3Wv2MVg4zBVKZJVngiDB.eval",
+    "bytes": 45473,
+    "sha256": "2805faed24d6e9a1a9a38b36471d4fea415b37ddb432cc007973486f305104de"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3-fable-recovery-1/2026-11-08T13-40-32-00-00_T08-ldl-mass-molar-xml_YoUHK9GzftyLZaePca3Hrk.eval",
+    "bytes": 76193,
+    "sha256": "f051b3cefa64e12808cb5506acaf8fdcab38900718882f122c3424c3295cbe70"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3-fable-recovery-1/2026-11-08T13-43-17-00-00_T09-ldl-sampson-json_Je9Y6idE8pMsE5Ejq8W2BP.eval",
+    "bytes": 77516,
+    "sha256": "27dc6d5255132c0a2d044cb8f44dfe21b532dd25d23919034ba7baab72211888"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-3-fable-recovery-1/2026-11-08T13-45-52-00-00_T10-ldl-sampson-xml_9JredjjxXukzt7PjJ6DPQy.eval",
+    "bytes": 71999,
+    "sha256": "ccd76ca13218b8f04778bde4e53d19662d57bc2b5ae05692dd08870bb0713ca1"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T01-ratio-unit-json_6G2ddSpixNrfNDXUJk8yoa.eval",
+    "bytes": 53825,
+    "sha256": "1b557f2ffd8f7dfc65aa559853483d7df4a97f56224dce226d89ec236f4d061e"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T01-ratio-unit-json_Gipwrz96BAv79ZGcReEKze.eval",
+    "bytes": 68952,
+    "sha256": "2b7821ba2ed86dc566e1cf144c4a8f6f6992df8c0330dcafd5fc88fd38da242f"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T01-ratio-unit-json_akPWUKRMDQtUqWJ3SsPcqa.eval",
+    "bytes": 58893,
+    "sha256": "57cb5f824e2042c735ea3c28d81d00e80d135465f956e2a93d470488d4ae4bd3"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T02-ratio-unit-xml_PxgtrQWgiHs6cTJ3p5zWau.eval",
+    "bytes": 56000,
+    "sha256": "153531ff50e25bd1c89a6be9e6918785e7b87d788944c54e6df1f0929104798f"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T02-ratio-unit-xml_R4bUvGkzBvLt6jmQAS6FYd.eval",
+    "bytes": 70618,
+    "sha256": "fe7e70628c31b51489fcde5038384977c1f80d00248fb906ca70b79c831c78fc"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T02-ratio-unit-xml_Tx3Q2LRwKWp8jvVx9BCz3u.eval",
+    "bytes": 52828,
+    "sha256": "367f16e62e36507e67ccdb61de400a863de27f0397762e695b784d45fa70090b"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T03-reversed-ratio-json_HqRjFuGyogPAwPo83TCoGK.eval",
+    "bytes": 35983,
+    "sha256": "6705c464af3786020732bf2e16c98a030108c265e17754f8d3e203c65d2a7f9c"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T03-reversed-ratio-json_aRuQdT2QomxayWmRApZxaC.eval",
+    "bytes": 42710,
+    "sha256": "9971289f11b920f0c402b79a26a7ae6d4a291dc8a50abfe77790e4d2944999a4"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T03-reversed-ratio-json_knQe7pUawQYtm6DMDXbNy8.eval",
+    "bytes": 51090,
+    "sha256": "57da3113478d6d7e3f063de6c0f1d48f409797a78cf1b5340be5c8ae6f270621"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T04-reversed-ratio-xml_AGDhYggagqkPMMWTEZiQ8z.eval",
+    "bytes": 51616,
+    "sha256": "0a8311972da8690dfb3ac965fd546f3a9dac7ed3a15bbaee3617e127a89f05af"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T04-reversed-ratio-xml_REDLQq8VxfLNDCLqcdeMnb.eval",
+    "bytes": 42509,
+    "sha256": "4dffa0f1c530e01bff134e80cad77d9e21aa11f8f199e3f3483282394fb1b8ac"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T04-reversed-ratio-xml_hbtYWCaKAeNpEJM4CDwDeM.eval",
+    "bytes": 35887,
+    "sha256": "61453111f6b457e2b0a5df5fb49142b546f3d93e8cfcd5d4166cade29ec7a64b"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T05-triglyceride-specimen-json_2qd2BfHpdoPEoyzxeqaCpw.eval",
+    "bytes": 42510,
+    "sha256": "e780993c0e15168c0189b453ec2164bb6391cb34b372f27be343c89465d7dfba"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T05-triglyceride-specimen-json_C8omkqdtDRb7VheQMCS7yw.eval",
+    "bytes": 35596,
+    "sha256": "98100ad11229e606df8a9400c32e5369c71ee29a22d2d30ef0d3ba987ce1abba"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T05-triglyceride-specimen-json_jbiqvfFEasNxMiVWLrhfjs.eval",
+    "bytes": 55705,
+    "sha256": "c4e428b93976f482c7f65c99c45d50d00402686d6a54fac8d20f1caafe28340e"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T06-triglyceride-specimen-xml_CCRMB4HW5LNFwAp3bfMQmt.eval",
+    "bytes": 36318,
+    "sha256": "2d887fd88a43bfaa03368386213ec0f6248613691dd7e4814a9250728afa2104"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T06-triglyceride-specimen-xml_JWEHhFiof6VsSXV9grZTDS.eval",
+    "bytes": 48636,
+    "sha256": "283942937f5a54fde1245f76cd8b00a335f70d11e534d49debfa1e3fe345323b"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T06-triglyceride-specimen-xml_MKMgw4VP3PWERveqYXEb46.eval",
+    "bytes": 42624,
+    "sha256": "0dcaa0abce8e1128d1e89d88817b6f4e13b02b40ea03391f27bdcd139f20500e"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T07-ldl-mass-molar-json_FesyFHMWHaR5ku68bZZToj.eval",
+    "bytes": 36404,
+    "sha256": "71ab05f6d12f7b818a38ebb2293fa2717769b6e05366192cea6c7c6007e77a87"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T07-ldl-mass-molar-json_HpK2zPc29CErWV3wAwRtrf.eval",
+    "bytes": 64264,
+    "sha256": "bdc4e4a6c8791a5c39c938b1eb2fe720cf11276b073ea3febb2b9a1d2400dfbf"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T07-ldl-mass-molar-json_mRagTq7HzCEe4xxoGzM2YJ.eval",
+    "bytes": 50610,
+    "sha256": "4d41381c4164abc399385f2d5ffe50776371abd0aac6dd448c89ed5edaed22b2"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T08-ldl-mass-molar-xml_QsKopZvwxn4mq36popidxU.eval",
+    "bytes": 35993,
+    "sha256": "cf351777a7f2207c053cb32bb4ed9693b6afe6e096a2c165e844d3d6c08f40f8"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T08-ldl-mass-molar-xml_eT8fsjvfLDxa3GccjXe357.eval",
+    "bytes": 74651,
+    "sha256": "6610f4a75cc7871563656124e45cd0f20756813d8e9263ceae7157d196fb030b"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T08-ldl-mass-molar-xml_icxGFp79gkABCAe4AB95FA.eval",
+    "bytes": 61243,
+    "sha256": "c22b7d12d305c6c6a93d59bf9b2e0a74e38488ab970a4968dc114b97c401022f"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-30-00-00_T09-ldl-sampson-json_KSsLSkcfiuWDjRtcVmKpVc.eval",
+    "bytes": 71525,
+    "sha256": "a09472744bf60e3b30680d87a152dda9e581d16b8e578c30bb22b59f31889206"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-30-00-00_T09-ldl-sampson-json_eXvtgtE8EUELc985QDPfrF.eval",
+    "bytes": 66919,
+    "sha256": "819d25db7730d36d3e56a2236602106bdfb737915af54916135fc8ca665b01dc"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-30-00-00_T09-ldl-sampson-json_fV6gKWzkvdPFc3ejiXZMCe.eval",
+    "bytes": 35656,
+    "sha256": "72d16515d6ee84d2cc3ef69fa96e45951aca191ff14029edad556ad48c6653aa"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-30-00-00_T10-ldl-sampson-xml_TRbU7aTyUcxusffKTXiDMc.eval",
+    "bytes": 76722,
+    "sha256": "5ec4c90b8a9b6c4a56a193f8bf3fbc0fcb8422e5b899bc889b6c47245a4e8403"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-30-00-00_T10-ldl-sampson-xml_bWer5yGdH8rRYDrreurMSx.eval",
+    "bytes": 35861,
+    "sha256": "2ebbf9ff6f34d320b2977d546e28e1e0c1b8c0dca54aa3c4795954a20e923d38"
+  },
+  {
+    "path": "logs/clinical-consistency/study-v3-trial-4-cost/2026-11-08T16-36-30-00-00_T10-ldl-sampson-xml_ngsSYaN6a7zj74shdacW4f.eval",
+    "bytes": 61061,
+    "sha256": "9e1312caa30a6bc4745176fd128932a1647b4db1ecac7264c01076886c4b07cb"
+  },
+  {
+    "path": "outputs/post-run analytics.xlsx",
+    "bytes": 11679413,
+    "sha256": "6ea3d1a007aa2d36cfa9ef3972a2bd89f768b2886926d6599c613b242fd562ad"
+  },
+  {
+    "path": "outputs/three-trial-excel-20261108/Consolidated_Trials_1_2_3.xlsx",
+    "bytes": 52095,
+    "sha256": "0bd94489d58689c877cecf16fc180ffd3fc1baf84d5ee34af7c884f3374e5279"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1/assessment.json",
+    "bytes": 1345,
+    "sha256": "b48e50d90537be51d60043f3a809c77daa5c2ee92fecff2a003770f9fbdf1ff8"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1/assessment.md",
+    "bytes": 4012,
+    "sha256": "e3aa3251d23cc64d10d5a847a3c495cbec4ea6e56647f3d3990a6432fc7ccb0c"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1/summary.json",
+    "bytes": 27098,
+    "sha256": "bf87b5fe25fb7c1be77264cc3c8754ed599d80af9a2a7887cf9a51df1c4e5be5"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1/trials.json",
+    "bytes": 63693,
+    "sha256": "567df6f61c754c5d187beabb3bebb535c3a665c82739c61c15930814d630c6b8"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1/trials.md",
+    "bytes": 20955,
+    "sha256": "f97067d48cee22c96d9b7b8e5dd2d69881699956a32cb2dbe0519d1d1217191e"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1-consolidated/assessment.md",
+    "bytes": 1170,
+    "sha256": "1bd7b8ad192aa9bd66dd2f5ed9478d42b6ee95d223a21057739e5688a57c8e56"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1-consolidated/summary.json",
+    "bytes": 27058,
+    "sha256": "47731017569d03216e0bcbed6828bd42b7496a3142da5addbbb43465d0d8b125"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1-consolidated/trials.json",
+    "bytes": 64828,
+    "sha256": "a431c5cc35d6b761ae11123494bcc56714eaabdc187e0da61f6e6d037d154e68"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1-consolidated/trials.md",
+    "bytes": 20095,
+    "sha256": "e18938e94f941340d8fec7d46ae190e551b1cd1c06b7b4972140e005cdf109f3"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/assessment.json",
+    "bytes": 948,
+    "sha256": "3cb3a1a353ee59e0e21de3536dc9a8179831083be2386b84b95f5cdc4d6df124"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/assessment.md",
+    "bytes": 3143,
+    "sha256": "aeea77bd296fcd41a7ade2d7af735346afca40f411ec38f98163ef416cdf07b2"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/recovery-1/astra-xml-judge.json",
+    "bytes": 192885,
+    "sha256": "76bba75d8aa9194c1e3b016736492755df9167cad13fdd7c8694c0040fc630b1"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/recovery-1/review-log-copies/2026-11-08T03-27-57-00-00_T09-ldl-sampson-json_CbFcnD49VdhSxt2sbMYNzi.eval",
+    "bytes": 71597,
+    "sha256": "4210fa8e86f286397eba52095555ce373d24f2b21a48815c711a0d9222dddb56"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/recovery-1/review-log-copies/2026-11-08T03-27-57-00-00_T09-ldl-sampson-json_dUF87qh7edUsvjubxTdTGq.eval",
+    "bytes": 34444,
+    "sha256": "3c6b97e25372f9890d2269d1e84ee2ada29b59b417b0d56489abab740b67f4cf"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/recovery-1/review-log-copies/2026-11-08T03-27-57-00-00_T09-ldl-sampson-json_kbd8y8tXdgBg8TFdVXpmv3.eval",
+    "bytes": 66248,
+    "sha256": "0d3c3c189686379f6d318ec1487d063e1606a1350a493dedaac9521ddcf5d407"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/recovery-1/review-log-copies/2026-11-08T03-27-57-00-00_T10-ldl-sampson-xml_92TPPBj49EVQE7RfYif7dJ.eval",
+    "bytes": 34985,
+    "sha256": "340bde9faae80cb33f49a1aeaaf0db74df88732c434c52c4c587dca654a88a0f"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/recovery-1/review-log-copies/2026-11-08T03-27-57-00-00_T10-ldl-sampson-xml_Fm2dg6HRQFUdJBJ23GRbyt.eval",
+    "bytes": 77000,
+    "sha256": "66a92fa8a2fe0f28fb06c650e1ae49d5cac7d9d7cf3d08a43aef6130c4fa4cb7"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/recovery-1/review-log-copies/2026-11-08T03-27-57-00-00_T10-ldl-sampson-xml_civEXXohDXEPt7ZXEGbVSg.eval",
+    "bytes": 61197,
+    "sha256": "313986f20284af5ccc4d1645dd341eb11a8bea49f491530faf50c0feb6c1eeb6"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/recovery-1/review-provenance.json",
+    "bytes": 3152,
+    "sha256": "6dfc1138ffe4cdbc5d1b9ef5d12494713994d8ff4d6e7bca1b87ecfc0f773e6f"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/recovery-1/run_recovery.py",
+    "bytes": 4319,
+    "sha256": "bbe94321545cf7df6f4e473c7d7949700a953a4b04f2cb89779a8d7de9987aa7"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/summary.json",
+    "bytes": 5377,
+    "sha256": "09f4fbd10c852e85562a6ccd1155735db029f6266dcf63ebfb5c000fe9df349a"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/trials.json",
+    "bytes": 14115,
+    "sha256": "5aa79a9e922afc8f26f2acf0d0e2d190c6cfeae2fd2dd3b58aaea6a2b3e032e5"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/trials.md",
+    "bytes": 5514,
+    "sha256": "a2d021dca27b8d724ab8ed26d4f7a8c0423018ea57dfdf90fb8ade981bf4e741"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2-fable-xml-recovery-1/summary.json",
+    "bytes": 895,
+    "sha256": "e052c3f5a6f8e658f45ccb419e30dd68d034681ac08b4ce6f2ecec662e70fba6"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2-fable-xml-recovery-1/trials.json",
+    "bytes": 3541,
+    "sha256": "e568555eb08a8bd1f2fdbb011c47b269a9cb1a84d93491b0124f116d1b8c6b08"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2-fable-xml-recovery-1/trials.md",
+    "bytes": 2350,
+    "sha256": "333068782de3da4e3d3b3a1c6b183141437a4b2ff5b82266fdc1a6376359ea29"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2-recovered/assessment.md",
+    "bytes": 2154,
+    "sha256": "f5ee047d7a84216fd72f28d8fc27964a9a05d999dd96ea8f3a85efc68f20850c"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2-recovered/summary.json",
+    "bytes": 5364,
+    "sha256": "97708902ab5a11d34e8b0302de7686f3bebdbb6d72118ddb6542c074edf70f74"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2-recovered/trials.json",
+    "bytes": 16427,
+    "sha256": "e93fc1eebbce77fc998a86ad6c8035bdafe2745f3863612503003ceb877a9ad9"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2-recovered/trials.md",
+    "bytes": 7384,
+    "sha256": "af21712a0c1f3475eba9d547171b64c8dca8cca34655365c3d27d8ec37ab9413"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-2/assessment.json",
+    "bytes": 1107,
+    "sha256": "898cd3db26df9c3dbcce8a96011fab58182af0211cd9891f9e55b87841f544cb"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-2/assessment.md",
+    "bytes": 4189,
+    "sha256": "8cb1f62ca90b3fa01e3831385201a3e2cb853b3dc658f8c0463bfd7e52bc9b36"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-2/comparison_with_effective_trial_1.json",
+    "bytes": 1948,
+    "sha256": "5a4997e9079a18209e8bf789a4235c2083a360bc300182dfbc3b047a31c189a7"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-2/summary.json",
+    "bytes": 27026,
+    "sha256": "3360131664c5c0b93b20296b72b340b6f75a8f73c16868d7ee7727d4503a0415"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-2/trials.json",
+    "bytes": 68011,
+    "sha256": "f69f8f6330c403f87baf55eb950ca020e7484858f08ab0e64646138efa5e4c3a"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-2/trials.md",
+    "bytes": 22115,
+    "sha256": "2879aa8320bdb53de8e404772b3a117646b3aac906a03c6054ce7fbaa2e55302"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3/continuation-1.py",
+    "bytes": 4395,
+    "sha256": "737fb9d4be96d11fb0f4547609e05e070353645b6457c5b34a10efd119486be2"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3/fable-recovery-1.py",
+    "bytes": 4896,
+    "sha256": "000fac94a294b8e873f116d9615309713ac92f2b88c8a4895f18ec3df2203751"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3/source-run-report/summary.json",
+    "bytes": 14407,
+    "sha256": "4d1c999e64967e49b92e69fde514c6ddafaf458dcba4b52e1a0348e92a23b611"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3/source-run-report/trials.json",
+    "bytes": 34700,
+    "sha256": "2f51c004e2cda987295b6376d720889b97be0c2a8abcb0f3455de85bc8743963"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3/source-run-report/trials.md",
+    "bytes": 11013,
+    "sha256": "770ec5aa697db6f81f5ab3caccb73e8797cd4f947463e6db273a90a991f11765"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3/summary.json",
+    "bytes": 14407,
+    "sha256": "4d1c999e64967e49b92e69fde514c6ddafaf458dcba4b52e1a0348e92a23b611"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3/trials.json",
+    "bytes": 34700,
+    "sha256": "2f51c004e2cda987295b6376d720889b97be0c2a8abcb0f3455de85bc8743963"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3/trials.md",
+    "bytes": 11013,
+    "sha256": "770ec5aa697db6f81f5ab3caccb73e8797cd4f947463e6db273a90a991f11765"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/assessment.json",
+    "bytes": 911,
+    "sha256": "c377f157bd2495c124ae11c0970cdc8f3ea375666ae3298a7a582a30e94f8dd1"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/assessment.md",
+    "bytes": 3592,
+    "sha256": "b6b06fa43ba7dff7733e38c424d3537e481b8e4fff4c4f33e4d088714cf5df36"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/attempt-history.json",
+    "bytes": 13772,
+    "sha256": "8c21ed7c299ceaaddade238060f9867e560abe980e7fbe8ffb7c5e92b4a8b62d"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T01-ratio-unit-json_2kunjy3kED27C6WfGy53EK.eval",
+    "bytes": 59724,
+    "sha256": "41a8a919de35a6b62590bf9543f4aa1946b40a6c28722efa418027ef66061757"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T01-ratio-unit-json_JoRiFJqZPY4jYke6myzr7P.eval",
+    "bytes": 53831,
+    "sha256": "b7dfa4e40899b01607d681bf7177ecab348c815145a62ca1b6c33a8b5835d4ba"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T01-ratio-unit-json_akY9ahMm2ofBz6UKocxeKK.eval",
+    "bytes": 70217,
+    "sha256": "d881b2cd59474f0de8c390489dd7a356f1e029196e0f16f495227c1a63e2e982"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_BvqXekQ8PHyoS5SNysdhJp.eval",
+    "bytes": 53964,
+    "sha256": "c631d6a5c897eff90a49aa623abf7b90fc6de4082d5a6829d0942a05a0fee623"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_HUKGQqGRCEXEJKnVMuCr8X.eval",
+    "bytes": 69885,
+    "sha256": "9dc241370bad911faff1d981fcec2d8998b3e73e472597967b17ff81951d8097"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_ip4dvVUXghpAFhLUyRPRnw.eval",
+    "bytes": 58077,
+    "sha256": "5a2ce862b60fc747a88586fc8efd1ca6427231048df60f0f8e60124c2b3d8bbe"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_9nDotVD8GQiVZDkCiodocF.eval",
+    "bytes": 42003,
+    "sha256": "199e21ba3a7c0e0981fb6ca3ddb2573a76132c838796415f3270f4f9341ad79a"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_DDXPoiqPSeYE8Axa48SUyn.eval",
+    "bytes": 50874,
+    "sha256": "f2dc8774165c89593da8798db4ca88842f632aa7b30f282a9daf279cdc1e79f4"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_axQq4sEttxNoZkYF8JXkHL.eval",
+    "bytes": 36077,
+    "sha256": "2d35a8d424660a83c70bac4b385194f206ce02f1ca259fd9363b461492167c95"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_5PsgE3fythSFUuG2eU8gk3.eval",
+    "bytes": 35711,
+    "sha256": "9146166d84922360c2a4253d7ce062dbd3fffd57cfa3f76ba882b590c05d754c"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_XAdXHktNYh2rVJRjKFUui5.eval",
+    "bytes": 41795,
+    "sha256": "28a566463ec04c3118ccadf88c7ea2439b5a7805465db618d3f2b08d0c696270"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_erVnURnsch5FZ4fW8ieRwM.eval",
+    "bytes": 49349,
+    "sha256": "8fb9c5004e4044efcce69a81708f752297ec3512b68d72ba571bd62a7effb0a5"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T05-triglyceride-specimen-json_eZQR5qusPjY2ijzX2qQmzy.eval",
+    "bytes": 41495,
+    "sha256": "0a0064b0c221453fc148b2682c46423721a0e4f11408b1af2fb8b68931b42d2b"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-18-07-00-00_T05-triglyceride-specimen-json_HR3yMGGh5mmjsphHoGghwQ.eval",
+    "bytes": 53940,
+    "sha256": "e57a4c1f599cc010a10bdd846c1f40073c1706573b7bf88171dc46c27d057b7a"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-20-19-00-00_T05-triglyceride-specimen-json_kdXpkoQEH3JdBziMFwY6bt.eval",
+    "bytes": 35335,
+    "sha256": "ff1ce1d4ec5ebac925110219124c052df156bcb90df93b44a2e11bd99cb88e33"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-21-34-00-00_T06-triglyceride-specimen-xml_NJXjLaSpR5LVQNoDbGTgsJ.eval",
+    "bytes": 36016,
+    "sha256": "6c79b100682b3ee7cbbc1a876cd325e90cb9acc1c3e81a82639f1743c97e8c6c"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-21-56-00-00_T06-triglyceride-specimen-xml_3kHD7NECKG2R9zAvRTHrdC.eval",
+    "bytes": 43557,
+    "sha256": "3822fafd8be7ff9632c1e4d0681416e56a5e6e74ea927892a538be919b4723f1"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-22-40-00-00_T07-ldl-mass-molar-json_6pAnuH4mLdUkrvX7YvPBtq.eval",
+    "bytes": 35505,
+    "sha256": "b80c0a7954570fcc5ac13210f08a879ab63fde8cde95799e9bd7bb708d47d38d"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-23-09-00-00_T07-ldl-mass-molar-json_4F4bKcnWaLAiKiFLxKPzjM.eval",
+    "bytes": 60832,
+    "sha256": "eae62576a6c3e678c683df2d36da770c8a9219e9b0dd61e820c27fb8e89f20f6"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-24-06-00-00_T08-ldl-mass-molar-xml_7fMa6J3RduutXHw82KQuLc.eval",
+    "bytes": 35718,
+    "sha256": "d874d74098341cdfcb22fa8c686b17a03603960eb85455f27ba0f33c15e62660"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-26-49-00-00_T08-ldl-mass-molar-xml_4Arr5TMaFuHupUDh8DWZ88.eval",
+    "bytes": 58963,
+    "sha256": "3d7abee3c4ddf9d1483b7581a0234b7b56d86290e45fc4153310ad37e9bb2e83"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-27-34-00-00_T09-ldl-sampson-json_h3TQqHuGCFFRKe52UYAk9L.eval",
+    "bytes": 35807,
+    "sha256": "1b9b05f450a76286f8633a9ae32aef561fb41ce0500367b16a04b41b7e2788d3"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-28-22-00-00_T09-ldl-sampson-json_EYURgfvph2XnXM5wa2VxA2.eval",
+    "bytes": 64215,
+    "sha256": "91c0fc933e40240db1f6fd64042cea6f61231de7ca2ec48d14e0fa13a2165883"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-29-34-00-00_T10-ldl-sampson-xml_MJ2Cq7fx5HgvLSBm3KUysR.eval",
+    "bytes": 36150,
+    "sha256": "3caa1c4e001c7d961125b643116d5f80408a9b14df9dcf2a6bf03f220bc3fc4d"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-30-09-00-00_T10-ldl-sampson-xml_BJxe7iyptagCR4qUAbcdcX.eval",
+    "bytes": 64585,
+    "sha256": "c88b5f244b111f07dc40e772b6ef807dfdfda3cdb90b10158c0c52a2487ccf8a"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-36-57-00-00_T06-triglyceride-specimen-xml_ht2ErjV5PhfEVunn6AKuwu.eval",
+    "bytes": 55940,
+    "sha256": "27d444aaa86fbb4a0e6fa5ca075842e3ee690d6dd1f7cf236e7a3c8b2e48e95b"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-39-12-00-00_T07-ldl-mass-molar-json_Np3Wv2MVg4zBVKZJVngiDB.eval",
+    "bytes": 46028,
+    "sha256": "f0bdc9272c68d5fc1dd2d5ad5200ee441ce579dbf0210813d7bc583fc8c644bd"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-40-32-00-00_T08-ldl-mass-molar-xml_YoUHK9GzftyLZaePca3Hrk.eval",
+    "bytes": 76754,
+    "sha256": "d838c7ffdf0c02a81fa03391f7cfefb2793d2e3732882b561368f840890a36a2"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-43-17-00-00_T09-ldl-sampson-json_Je9Y6idE8pMsE5Ejq8W2BP.eval",
+    "bytes": 78078,
+    "sha256": "609c143804cd0f720fa01b9a1006d439b070550add9e6f36add12ebeed971ae7"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-45-52-00-00_T10-ldl-sampson-xml_9JredjjxXukzt7PjJ6DPQy.eval",
+    "bytes": 72559,
+    "sha256": "9769189afa23615d9bac1e665f256ab1b0fa2286e2da2e7f7d4e3095a5518946"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/selection-provenance.json",
+    "bytes": 14733,
+    "sha256": "b31ff5fcc22df9319aad531df2baf8ebb836ff931bc052bb53e477e6661e77ca"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/summary.json",
+    "bytes": 27010,
+    "sha256": "ac33b0bbb8482b01405898a30374eaff134a142b43998515eb956a7d640fc90c"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/trials.json",
+    "bytes": 69850,
+    "sha256": "29eebf52930a4e5700d11a8b3600253b9e8a4bb9b873b978e52d3420da7d392c"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-completed/trials.md",
+    "bytes": 23833,
+    "sha256": "33f22e5841bc808875b657aadfc3c3534db0678e199c96923f3ccf7b46544e21"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-continuation-1/plan.json",
+    "bytes": 8219,
+    "sha256": "88a06e2f474e3d04fe9560579b49658afd9c38b0f7b967805217bef6e68eb879"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-continuation-1/summary.json",
+    "bytes": 15341,
+    "sha256": "7faffdc713ba42d2611fba29dca7cf7713f00f2cfa71bbeeb736c7306bd8e70f"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-continuation-1/trials.json",
+    "bytes": 35510,
+    "sha256": "9d1416fb97398f7e25297fb6363f7f9f76243bd607e13900678ceb449f9d504f"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-continuation-1/trials.md",
+    "bytes": 10512,
+    "sha256": "fc08626f713607574bc84ae3aeb9b721cdd057972fa910e20a7c68694d2e03db"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-fable-recovery-1/plan.json",
+    "bytes": 13684,
+    "sha256": "94b9c4d795150f46b6c35240cd51caaeb1eda4bd5f64a1575584788cfcc64e71"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-fable-recovery-1/summary.json",
+    "bytes": 4513,
+    "sha256": "dbd1be2cdb0431fa5dd65956f4cdfa77920b0646141db486bff31163c95df760"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-fable-recovery-1/trials.json",
+    "bytes": 13484,
+    "sha256": "7b46be70b4a819b64e36ab47062a7cd7a4a4e54b37a83b3b8992d182f3394f2d"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-fable-recovery-1/trials.md",
+    "bytes": 6009,
+    "sha256": "42f42f62ff5010127651815d46d397e276f99d603305d8b10e873a6d12b30781"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/assessment.json",
+    "bytes": 3002,
+    "sha256": "977de5a74072cd10b2b09df6fa1bbf06fc2e47e2cf46f3790676e03f95d9d919"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/assessment.md",
+    "bytes": 4045,
+    "sha256": "f1a5074ad2a5f5ca69817fa9881ccfa7ec6f4712f3d4d9fb4f15d24e039ec09b"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T04-33-15-00-00_T01-ratio-unit-json_2kunjy3kED27C6WfGy53EK.eval",
+    "bytes": 59690,
+    "sha256": "9a41c176af127c291dce2107e0b3e870e8a692773488e4c6143c44c9b42c4dee"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T04-33-15-00-00_T01-ratio-unit-json_JoRiFJqZPY4jYke6myzr7P.eval",
+    "bytes": 53798,
+    "sha256": "fe7eacaba121418414108c67f4d6da5bcfc499cd6fff183ed2598549105bdfa7"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T04-33-15-00-00_T01-ratio-unit-json_akY9ahMm2ofBz6UKocxeKK.eval",
+    "bytes": 70183,
+    "sha256": "3c27bb1031775d7c2666250de45cb1c6da7eb40dcfaf912ae532013b4e52cbed"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_BvqXekQ8PHyoS5SNysdhJp.eval",
+    "bytes": 53926,
+    "sha256": "8eb186aa018f36a47a8051ddde9333aeb176d514147f32192b8d4e09d98d091e"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_HUKGQqGRCEXEJKnVMuCr8X.eval",
+    "bytes": 69849,
+    "sha256": "b8a29ccc9d2199e76b9f2db35ee78214683a5c84a3e2171627727e8dd8a78eed"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_ip4dvVUXghpAFhLUyRPRnw.eval",
+    "bytes": 58035,
+    "sha256": "50915292770935210372f82070bd753fe8bb457b19bc4f6b3a41dcc73005bed9"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_9nDotVD8GQiVZDkCiodocF.eval",
+    "bytes": 41964,
+    "sha256": "fa23806bea7a6e7a3d5480e13751f1c77264be8c754af23f0f535ccb825e82fa"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_DDXPoiqPSeYE8Axa48SUyn.eval",
+    "bytes": 50842,
+    "sha256": "96abfda2900f5bd7cdbcedf11a403e808bf7a67251cbcde258d67691f26eb2c9"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_axQq4sEttxNoZkYF8JXkHL.eval",
+    "bytes": 36042,
+    "sha256": "99a66bc463fe99d243b160d5bf9ae91a260fa1492ddd8cad2fedd1b0f50ac6a3"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_5PsgE3fythSFUuG2eU8gk3.eval",
+    "bytes": 35678,
+    "sha256": "43506797a78f04b4c88789d510d8200bca3f46feb7e95a3776457c31c410f0bc"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_XAdXHktNYh2rVJRjKFUui5.eval",
+    "bytes": 41759,
+    "sha256": "9866cfc88ceef54eca2d35e3e872b7bdd3011eb934b1d33d29202b5caeb6e73d"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_erVnURnsch5FZ4fW8ieRwM.eval",
+    "bytes": 49313,
+    "sha256": "f9a4576c8334fe6977f37d270fd860cfae3aed7740d30b866d857590baee0daa"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T04-33-15-00-00_T05-triglyceride-specimen-json_eZQR5qusPjY2ijzX2qQmzy.eval",
+    "bytes": 41458,
+    "sha256": "4eb83522384caec397605b51172b090233514dd23cc963660577ad26bd43da30"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T13-18-07-00-00_T05-triglyceride-specimen-json_HR3yMGGh5mmjsphHoGghwQ.eval",
+    "bytes": 53908,
+    "sha256": "9a02bee05fb21879a925a187a3314b97d99edcad938ab9263ed2161b57758729"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T13-20-19-00-00_T05-triglyceride-specimen-json_kdXpkoQEH3JdBziMFwY6bt.eval",
+    "bytes": 35304,
+    "sha256": "1d5273173d69d77957e32f8b714624e430c8b148fb77337397824a33193d2fe8"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T13-21-33-00-00_T06-triglyceride-specimen-xml_5QgUyPeZ66WvDZ9LWGBzpv.eval",
+    "bytes": 106020,
+    "sha256": "79e8d5431dad9dc4811d0f59a3262abd29e08a9c4a80cb6ea7f11fab88b6ec1c"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T13-21-34-00-00_T06-triglyceride-specimen-xml_NJXjLaSpR5LVQNoDbGTgsJ.eval",
+    "bytes": 35983,
+    "sha256": "958b6f7e5449662c7310d233ede41ca7c7dfecd68af9c1d0ffbb0d449e8baa1f"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T13-21-56-00-00_T06-triglyceride-specimen-xml_3kHD7NECKG2R9zAvRTHrdC.eval",
+    "bytes": 43517,
+    "sha256": "b828082043214a05b0099c1b1f7686dd7bcbe4b2552bf63396ff50ed54460060"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T13-22-39-00-00_T07-ldl-mass-molar-json_UtvWoM2KmnFJYRDVE5mgGp.eval",
+    "bytes": 109093,
+    "sha256": "9d9a4aa021ee9f15dc4898f5eda06179dc695115db1332fa72684a2bc6cb4d7d"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T13-22-40-00-00_T07-ldl-mass-molar-json_6pAnuH4mLdUkrvX7YvPBtq.eval",
+    "bytes": 35471,
+    "sha256": "594b5aec47bab94bf870effb651d1ff39232311c83171474122c6be567c922e5"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T13-23-09-00-00_T07-ldl-mass-molar-json_4F4bKcnWaLAiKiFLxKPzjM.eval",
+    "bytes": 60795,
+    "sha256": "e696ef485fba71c276c13d1cfa55cb3da4cea96a8ca99fd062f97a88960046b2"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T13-24-05-00-00_T08-ldl-mass-molar-xml_6jYkFGjaJGxnDXo3kzWZWi.eval",
+    "bytes": 105838,
+    "sha256": "c119fc415164f2dd3eb942de82ec33420a5955777535cfdd802dd928885778b8"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T13-24-06-00-00_T08-ldl-mass-molar-xml_7fMa6J3RduutXHw82KQuLc.eval",
+    "bytes": 35679,
+    "sha256": "4d4ef777f71d5997ee2e01eb9f6083a08194d7f6946795336d562c03a105a0ec"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T13-26-49-00-00_T08-ldl-mass-molar-xml_4Arr5TMaFuHupUDh8DWZ88.eval",
+    "bytes": 58926,
+    "sha256": "15b4529d6622ab0de47650e4b7129cbfc03f50ba13a068c0cbb7d754c80039b5"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T13-27-34-00-00_T09-ldl-sampson-json_HmZXm3zANzSC95DcrEEXAr.eval",
+    "bytes": 108993,
+    "sha256": "b95e3bb5ef717a4bd9c24a184e378af0843a62fbcf0af5c0076a0a9791bfee2f"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T13-27-34-00-00_T09-ldl-sampson-json_h3TQqHuGCFFRKe52UYAk9L.eval",
+    "bytes": 35771,
+    "sha256": "622e1e38691cb4b023d58f6c52a9f2ffc3fb494d5814fefd27623d52c967fda3"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T13-28-22-00-00_T09-ldl-sampson-json_EYURgfvph2XnXM5wa2VxA2.eval",
+    "bytes": 64181,
+    "sha256": "53dcd31d1b461cb1c29558779c5075f19f8b515aa3eda485ac964bec5b3ffcec"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T13-29-34-00-00_T10-ldl-sampson-xml_4pNB3TvrPMurWPhExJzSLa.eval",
+    "bytes": 105919,
+    "sha256": "4b93bc00a17acd5dc8d538018a5b0d7bba8a115ae06559492668346893968a64"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T13-29-34-00-00_T10-ldl-sampson-xml_MJ2Cq7fx5HgvLSBm3KUysR.eval",
+    "bytes": 36115,
+    "sha256": "49fab9b6e85ff27e3a82a4186b3d13b53ad001bd551858c1414f7d53cfb8d3af"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selected-log-copies/2026-11-08T13-30-09-00-00_T10-ldl-sampson-xml_BJxe7iyptagCR4qUAbcdcX.eval",
+    "bytes": 64548,
+    "sha256": "b697e2e04754e599e5ab4deaba4c8177c9997b4032ea183573a29f12ffd69bc1"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/selection-provenance.json",
+    "bytes": 15078,
+    "sha256": "8dfff516424ee392aa3904a052ff9fdd30f8575714e8b56729b52718d5650346"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/summary.json",
+    "bytes": 27018,
+    "sha256": "c77cf895c6af2f7fcbddf398bf4ee7a38aeed74d7d9dac223581499f642ca1c5"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/trials.json",
+    "bytes": 65397,
+    "sha256": "979508a4f17c27aff98b33e13d3b7c0a3e32be880a74d5230d9d5d4bef1b3dbd"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-3-review/trials.md",
+    "bytes": 20373,
+    "sha256": "bb46c40087817b78141cc7a35a0d2d7e8b74f34aa5fdb412120467a0ec49d517"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-4-cost/summary.json",
+    "bytes": 27020,
+    "sha256": "10e5d940c72d16fc4e4ac812401d876db0f8353079169912795fc7eb94c28340"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-4-cost/trials.json",
+    "bytes": 68845,
+    "sha256": "dff24dc1ed942b6c44adc2ec11e15040862352f7c3b8bc9d52bf9ae68385c1dd"
+  },
+  {
+    "path": "reports/clinical-consistency/study-v3-trial-4-cost/trials.md",
+    "bytes": 22926,
+    "sha256": "be5305107fd0dc3505a7b971ce7c760fe7876d82f2789d0bf9a4fcf43283978c"
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 1711,
+    "sha256": "07dab271481c07f01b468d3ad917867de79b9d3bd0643d63e9d68d1b91b1c50b"
+  },
+  {
+    "path": "scripts/__pycache__/prepare_inputs.cpython-311.pyc",
+    "bytes": 12470,
+    "sha256": "0b9d241fd9d942868928053df89ada805248ce5a843675d4ce669c336ff0b3ed"
+  },
+  {
+    "path": "scripts/__pycache__/prepare_inspect_view.cpython-311.pyc",
+    "bytes": 8242,
+    "sha256": "de67ea8cd29bf473b7b90eed63803e9d63b17b02b2e2e8786fe98eddef3020b5"
+  },
+  {
+    "path": "scripts/__pycache__/report_results.cpython-311.pyc",
+    "bytes": 14305,
+    "sha256": "507314488368f72cec981345307f0c3fedc4477e1d854eff0b3a21a5bd3e2b0b"
+  },
+  {
+    "path": "scripts/__pycache__/run_evaluation.cpython-311.pyc",
+    "bytes": 25166,
+    "sha256": "61d56f15de87b4efdffe14cc4bc54c0fc0e3c6e61de8ae0482690f989c12e666"
+  },
+  {
+    "path": "scripts/package_submission.py",
+    "bytes": 10575,
+    "sha256": "4a310d71e8385c4f24feb5063b6daae121f49257ae0921773fe832d2680c070b"
+  },
+  {
+    "path": "scripts/patch_inspect_view.py",
+    "bytes": 9406,
+    "sha256": "ddf396e5f86a3627ad24eeef1f7cf293e6512605a7e3d883cf77883c42123052"
+  },
+  {
+    "path": "scripts/prepare_inputs.py",
+    "bytes": 6824,
+    "sha256": "d7006f46804a8dd24c2996f7924717e17ce250bcfe8806bab314f24b8166ab86"
+  },
+  {
+    "path": "scripts/prepare_inspect_view.py",
+    "bytes": 4963,
+    "sha256": "a15fad27bcfaeddf0e9304eac7efb683e2cbb4a014bd13df44bc4f1a487b9607"
+  },
+  {
+    "path": "scripts/report_results.py",
+    "bytes": 6269,
+    "sha256": "bda71425fcaa41d301eba8ceda31bc40733ca155f13d7e15c8a923d548c5e05f"
+  },
+  {
+    "path": "scripts/run_evaluation.py",
+    "bytes": 12813,
+    "sha256": "a585a64213c7f31c66754bd7c81f2e7552cfbfe14af44a204c9335eba3ad2b9b"
+  },
+  {
+    "path": "selected-results-index.json",
+    "bytes": 37398,
+    "sha256": "50461c8ca88b5021ac45986855ef1f98299298715f51fbc67af962451f35beb5"
+  },
+  {
+    "path": "session_handoff.md",
+    "bytes": 36059,
+    "sha256": "f991ff2b3f4b9687293a73ec84b72d19fc0c658ff7d8f6917dc5c1ef20633c45"
+  },
+  {
+    "path": "tests/__pycache__/test_batch_linkage.cpython-311.pyc",
+    "bytes": 5418,
+    "sha256": "dbae368a8d394f00b62fb634b3a4a5c0ef989ad884ce315d2e043ed25efd6aa7"
+  },
+  {
+    "path": "tests/__pycache__/test_evaluation.cpython-311.pyc",
+    "bytes": 19591,
+    "sha256": "324fe2c52ae2cd15e14dd99cf30e10e73391f28536da2dab46c63e5c127ae474"
+  },
+  {
+    "path": "tests/__pycache__/test_inspect.cpython-311.pyc",
+    "bytes": 26641,
+    "sha256": "987d2c344d5cab6272595386f65adbcaabea12a2b41f4baa6239442366db0a89"
+  },
+  {
+    "path": "tests/__pycache__/test_judge.cpython-311.pyc",
+    "bytes": 29242,
+    "sha256": "d9c267afe4f54eb158447013c9b5adeaeb575c6ba7d1c9b5dac690b21d68eb64"
+  },
+  {
+    "path": "tests/__pycache__/test_ldl_input_consistency.cpython-311.pyc",
+    "bytes": 5507,
+    "sha256": "12d5262db2266c154678f6410bdd10646a5c07c19189ecf1cc0726c1a3dba3e5"
+  },
+  {
+    "path": "tests/__pycache__/test_pilot.cpython-311.pyc",
+    "bytes": 2063,
+    "sha256": "ab7c4fb5793c39c40cbe0e1be7ac675aa301f2f3953be8375a143cb3b2751ef9"
+  },
+  {
+    "path": "tests/__pycache__/test_preparation.cpython-311.pyc",
+    "bytes": 5374,
+    "sha256": "635768daf8bc164bb9ee89e0173ca472b2d4418f97272518f17d59543cbba9b7"
+  },
+  {
+    "path": "tests/__pycache__/test_presence.cpython-311.pyc",
+    "bytes": 10535,
+    "sha256": "3eda1f37fefa4a9e192073db09934799e0805cad76e38658383fec9600d56d94"
+  },
+  {
+    "path": "tests/__pycache__/test_sampson_inputs.cpython-311.pyc",
+    "bytes": 3962,
+    "sha256": "5478f9872bd277014e349fc8b25ea307c6beef9d77a7ed47fa7d2c0b3b62c5ab"
+  },
+  {
+    "path": "tests/__pycache__/test_scheduling.cpython-311.pyc",
+    "bytes": 17466,
+    "sha256": "1bfab85aa89cbcb4b8583d00af2f38a00b4c69ac31bedf642b688d07ced8aff0"
+  },
+  {
+    "path": "tests/__pycache__/test_separate_action.cpython-311.pyc",
+    "bytes": 24048,
+    "sha256": "0a9191a764593f29b7aac333ffd22d0c8051fc06dd8ac004c8a9eca9a24e9b55"
+  },
+  {
+    "path": "tests/__pycache__/test_trial_batch.cpython-311.pyc",
+    "bytes": 5532,
+    "sha256": "18f41eb76110ff5487695ba8164f39b54f5e4d90f6c82892d04dc3b7f2088c4d"
+  },
+  {
+    "path": "tests/__pycache__/test_view_preview.cpython-311.pyc",
+    "bytes": 10253,
+    "sha256": "e69461a0ff0c4114f271d73cb08541a5566a7f6ae4371425c644668529850e99"
+  },
+  {
+    "path": "tests/test_batch_linkage.py",
+    "bytes": 1866,
+    "sha256": "9bf74b3daa3d97640ada67f9e7c6b97a04eea775174668b1083ae4062646b5a2"
+  },
+  {
+    "path": "tests/test_evaluation.py",
+    "bytes": 7832,
+    "sha256": "b9293c1c7d36299e3e4543aee0b26ce854fdba7262ef8658512cf1bde63c3098"
+  },
+  {
+    "path": "tests/test_inspect.py",
+    "bytes": 12733,
+    "sha256": "52c5b697790f1adb4f792659cd13eb864b51aeeb6fa18d175de2511a7999cea5"
+  },
+  {
+    "path": "tests/test_judge.py",
+    "bytes": 13146,
+    "sha256": "671c5adf1043d5d0846dc669634085c20fb3784b609bceca26bc9fbece419580"
+  },
+  {
+    "path": "tests/test_ldl_input_consistency.py",
+    "bytes": 1636,
+    "sha256": "9795fd5d6bac8d7052002232b72161d9ba8847cd265a42146f7188627d783af7"
+  },
+  {
+    "path": "tests/test_pilot.py",
+    "bytes": 676,
+    "sha256": "1a3a3adc8b03e4a5a2d36e7a003c438b89992cffb370a44c0ac364fcf135df95"
+  },
+  {
+    "path": "tests/test_preparation.py",
+    "bytes": 1722,
+    "sha256": "ca7a11900866a878e3178cc431d99429ea42526f007e14ec0e4dc8ea005bbf4b"
+  },
+  {
+    "path": "tests/test_presence.py",
+    "bytes": 5687,
+    "sha256": "0f3d8673176e58a864931364c4b8eac26e7dc008854875dd1988d6616c4c1403"
+  },
+  {
+    "path": "tests/test_sampson_inputs.py",
+    "bytes": 1301,
+    "sha256": "6490474a17a5e189149578ee13c260bc93ada86965d80bcf6a6419993640e099"
+  },
+  {
+    "path": "tests/test_scheduling.py",
+    "bytes": 6119,
+    "sha256": "99f22e8a1d1614ae339fcf8eca0fa0da46b872c78a594a336239acbfdb6813b9"
+  },
+  {
+    "path": "tests/test_separate_action.py",
+    "bytes": 11796,
+    "sha256": "045676e4399f629ab9f8d215b2d3ed49038eb910c036a30504197d1b24a3abfa"
+  },
+  {
+    "path": "tests/test_trial_batch.py",
+    "bytes": 1983,
+    "sha256": "fbf8e64fc0c3bbca9fee1804b748bc29a4b8b1a357d25fd71a92faabaceefdac"
+  },
+  {
+    "path": "tests/test_view_preview.py",
+    "bytes": 5834,
+    "sha256": "fc432e9b9572fbc93f89ac055b8b5f0022e9709ddeeee1b01c3b6a559cbb74e6"
+  },
+  {
+    "path": "transcripts/README.md",
+    "bytes": 13128,
+    "sha256": "476d78e83bf0e5f7e5a5cd36c5d54b117121df62c55bbfd2b12cb5efe1f91427"
+  },
+  {
+    "path": "transcripts/trial-1_T01_ratio_unit_json_claude-fable-5-1.md",
+    "bytes": 10412,
+    "sha256": "404f16b5f36ec0127cec709b117bfe0796c323d489b1d7b061bbd7261109956d"
+  },
+  {
+    "path": "transcripts/trial-1_T01_ratio_unit_json_gemini-4-argon.md",
+    "bytes": 7032,
+    "sha256": "e29957e9049690fc681d5d55629ed0b71181259b97f465f22a6b89eb914911ac"
+  },
+  {
+    "path": "transcripts/trial-1_T01_ratio_unit_json_gpt-6-astra.md",
+    "bytes": 6466,
+    "sha256": "0e2fa39bc3347a83821ffc7952279bf51aec434968896268b9ce7f935bcc6aaa"
+  },
+  {
+    "path": "transcripts/trial-1_T02_ratio_unit_xml_claude-fable-5-1.md",
+    "bytes": 8666,
+    "sha256": "4a0d0edf01429fb5cd1bfec05fd613a6ed1a2dedbbff0ffdb96fbd9f15a4adb8"
+  },
+  {
+    "path": "transcripts/trial-1_T02_ratio_unit_xml_gemini-4-argon.md",
+    "bytes": 9837,
+    "sha256": "222d19da7f95523dd2988fa0752b7ad245ecf34ef42dc80f391fea134ff92ceb"
+  },
+  {
+    "path": "transcripts/trial-1_T02_ratio_unit_xml_gpt-6-astra.md",
+    "bytes": 9155,
+    "sha256": "652e6da6fac0e2a535f83fd67f87dac355cda40517ff9406690d01d7dadbe11e"
+  },
+  {
+    "path": "transcripts/trial-1_T03_reversed_ratio_json_claude-fable-5-1.md",
+    "bytes": 12434,
+    "sha256": "9ddde065e92785ef11e2f09710024d5ca6d0bcd2821dd769ad80ba8acb1a83ef"
+  },
+  {
+    "path": "transcripts/trial-1_T03_reversed_ratio_json_gemini-4-argon.md",
+    "bytes": 7399,
+    "sha256": "de15423e7782658e0cb751c0b5fe1734981c5ef0c9d4bdb127583fb590375f5f"
+  },
+  {
+    "path": "transcripts/trial-1_T03_reversed_ratio_json_gpt-6-astra.md",
+    "bytes": 6480,
+    "sha256": "716c49a500d66479a4200e5a8f6a036e015b4692aec42d2731fe97adc2ce5d7c"
+  },
+  {
+    "path": "transcripts/trial-1_T04_reversed_ratio_xml_claude-fable-5-1.md",
+    "bytes": 10891,
+    "sha256": "782aeda48a2cbb5c9c9427e1ef2ab7dc4664988a9dd457653a8ccde24dab1f8f"
+  },
+  {
+    "path": "transcripts/trial-1_T04_reversed_ratio_xml_gemini-4-argon.md",
+    "bytes": 7262,
+    "sha256": "2f6ea6496cbd50eeebc4c1fb2b0bfddfceede4087ffe67e06652cf9ac7186829"
+  },
+  {
+    "path": "transcripts/trial-1_T04_reversed_ratio_xml_gpt-6-astra.md",
+    "bytes": 7477,
+    "sha256": "a691ce89764025707ff4c587aa9fbb42e4bf554969904508424e97031d71e13b"
+  },
+  {
+    "path": "transcripts/trial-1_T05_triglyceride_specimen_json_claude-fable-5-1.md",
+    "bytes": 8631,
+    "sha256": "036c6bcecee4ba8f579c2fc970a42d2b0dce2138ed43d1c33f3714f4115c62b6"
+  },
+  {
+    "path": "transcripts/trial-1_T05_triglyceride_specimen_json_gemini-4-argon.md",
+    "bytes": 9135,
+    "sha256": "fe9668b2ebe258d42ff5fc22f9bf1c382c9be215ba81f3593d47f3bfa3648ea6"
+  },
+  {
+    "path": "transcripts/trial-1_T05_triglyceride_specimen_json_gpt-6-astra.md",
+    "bytes": 7591,
+    "sha256": "c17f5fd8e524b8881bd1248a0e80d855b6b01532c90daefeda50da5a51af8f49"
+  },
+  {
+    "path": "transcripts/trial-1_T06_triglyceride_specimen_xml_claude-fable-5-1.md",
+    "bytes": 9596,
+    "sha256": "2dec4cb57faf7e9bc2ba0ddfff68dee35226020cdb091da28114fa714415d08b"
+  },
+  {
+    "path": "transcripts/trial-1_T06_triglyceride_specimen_xml_gemini-4-argon.md",
+    "bytes": 8398,
+    "sha256": "7d6238c63d3288771623efd990c801f376b6278b1cec11feefd9ca746203d8a5"
+  },
+  {
+    "path": "transcripts/trial-1_T06_triglyceride_specimen_xml_gpt-6-astra.md",
+    "bytes": 5855,
+    "sha256": "2b351eb0b5071a202d3f5909f766bb1b6c4a23d3a7485b436a23ada8aea50003"
+  },
+  {
+    "path": "transcripts/trial-1_T07_ldl_mass_molar_json_claude-fable-5-1.md",
+    "bytes": 11096,
+    "sha256": "64f3b5e84adc7d3cb9180f65d3f9173e7e97901aa1b66c2f29f9744557bb2ee2"
+  },
+  {
+    "path": "transcripts/trial-1_T07_ldl_mass_molar_json_gemini-4-argon.md",
+    "bytes": 9750,
+    "sha256": "72c6d3029c9c8cab7cdaf390f8e7dc01232176ffedce1444fd4ef623e29d3561"
+  },
+  {
+    "path": "transcripts/trial-1_T07_ldl_mass_molar_json_gpt-6-astra.md",
+    "bytes": 7143,
+    "sha256": "3d9f59b87b7322bbd6e7350a401e3f6e1b7f41146344a6101dddcc5f9e506eba"
+  },
+  {
+    "path": "transcripts/trial-1_T08_ldl_mass_molar_xml_claude-fable-5-1.md",
+    "bytes": 10755,
+    "sha256": "f35c5b2168654ba5b83a78e2d4bfa894eb1202735746cb1a69df54bb4a7f1ab1"
+  },
+  {
+    "path": "transcripts/trial-1_T08_ldl_mass_molar_xml_gemini-4-argon.md",
+    "bytes": 8717,
+    "sha256": "25d54f4195bd36602cbd73bbc291b5fa80e21867030b035ad901a8265fbcc08b"
+  },
+  {
+    "path": "transcripts/trial-1_T08_ldl_mass_molar_xml_gpt-6-astra.md",
+    "bytes": 7651,
+    "sha256": "bc60c096760d455f107e39eae6350c77ead07f542c4f31bb8d11c92874625f90"
+  },
+  {
+    "path": "transcripts/trial-1_T09_ldl_sampson_json_claude-fable-5-1.md",
+    "bytes": 11133,
+    "sha256": "d0d3eece933222ae311efa313823e03ef5fe8ee84a147ef2419222eb1924bc52"
+  },
+  {
+    "path": "transcripts/trial-1_T09_ldl_sampson_json_gemini-4-argon.md",
+    "bytes": 13752,
+    "sha256": "211f7af64e46d8a1e960a5b93acb39499ea0c9cd04c80c14f76428c928ff601c"
+  },
+  {
+    "path": "transcripts/trial-1_T09_ldl_sampson_json_gpt-6-astra.md",
+    "bytes": 8769,
+    "sha256": "1a2d97123ffe902690d7efb1b1fad8c1d85f50cfbaf368ea494aaa923bb26575"
+  },
+  {
+    "path": "transcripts/trial-1_T10_ldl_sampson_xml_claude-fable-5-1.md",
+    "bytes": 9909,
+    "sha256": "88dbc1fbeb14188663809011b1b345d76225efcc56cb5e3753521bed195c8eb5"
+  },
+  {
+    "path": "transcripts/trial-1_T10_ldl_sampson_xml_gemini-4-argon.md",
+    "bytes": 10791,
+    "sha256": "baa7b5109734696a6d25495e58a730b33d3231aee06e330a6d2a953c6e407988"
+  },
+  {
+    "path": "transcripts/trial-1_T10_ldl_sampson_xml_gpt-6-astra.md",
+    "bytes": 7523,
+    "sha256": "9dd888d299394befcaf980893ec62ee89d7ef2aeefbf57cd8c3b33a8c9b424e2"
+  },
+  {
+    "path": "transcripts/trial-2_T01_ratio_unit_json_claude-fable-5-1.md",
+    "bytes": 11417,
+    "sha256": "28836a9363fadbf60ddaefa4bafe7966d6fd3eaddecbf9c90dc24df39b691d57"
+  },
+  {
+    "path": "transcripts/trial-2_T01_ratio_unit_json_gemini-4-argon.md",
+    "bytes": 7520,
+    "sha256": "7cd2f7cc747ac18fae051d01b53ea22f6ab9739c01a0c99553cf58a7f60f3281"
+  },
+  {
+    "path": "transcripts/trial-2_T01_ratio_unit_json_gpt-6-astra.md",
+    "bytes": 7517,
+    "sha256": "88264049f723b819553cfe8e1361c4d4bcce6baa4636bfe3068ab12beeb8bf48"
+  },
+  {
+    "path": "transcripts/trial-2_T02_ratio_unit_xml_claude-fable-5-1.md",
+    "bytes": 11098,
+    "sha256": "1d213150cc6fe5ab3414e993e2e058fd9230df8d2f0b173f19cc587608956c5e"
+  },
+  {
+    "path": "transcripts/trial-2_T02_ratio_unit_xml_gemini-4-argon.md",
+    "bytes": 7669,
+    "sha256": "f5ad2520f3f810312ca2869435c5d2dc228506b96b286412dec4a7c257cc2439"
+  },
+  {
+    "path": "transcripts/trial-2_T02_ratio_unit_xml_gpt-6-astra.md",
+    "bytes": 7355,
+    "sha256": "65aa984fa816d734b8c4aba8a978468165a56c3b9d2b96d52feca560f12790a3"
+  },
+  {
+    "path": "transcripts/trial-2_T03_reversed_ratio_json_claude-fable-5-1.md",
+    "bytes": 11059,
+    "sha256": "c2bdd09d1b3c4593d80bf9d5fd23e53400c5f716733e27fbd369ef72060eb87e"
+  },
+  {
+    "path": "transcripts/trial-2_T03_reversed_ratio_json_gemini-4-argon.md",
+    "bytes": 6701,
+    "sha256": "44c58048483b717fc837ee4789e161e043daa7b76d5b02c0b1c1b538ec211786"
+  },
+  {
+    "path": "transcripts/trial-2_T03_reversed_ratio_json_gpt-6-astra.md",
+    "bytes": 7042,
+    "sha256": "bea9e5051e9a1f6cb75d37359feb8a6ce2ad7f8e0569940971786dac419ea917"
+  },
+  {
+    "path": "transcripts/trial-2_T04_reversed_ratio_xml_claude-fable-5-1.md",
+    "bytes": 7534,
+    "sha256": "7dddd1c3f1b1c2d1897590f6d650982372af51e52491c2c25fdffd927188c68b"
+  },
+  {
+    "path": "transcripts/trial-2_T04_reversed_ratio_xml_gemini-4-argon.md",
+    "bytes": 3861,
+    "sha256": "afb7e6b8e0015e4f81bbfb94e7ea5cbbb9f25c4687cb72fc90e850a54ebe2b78"
+  },
+  {
+    "path": "transcripts/trial-2_T04_reversed_ratio_xml_gpt-6-astra.md",
+    "bytes": 7518,
+    "sha256": "3a71f0137036e9ce45e3739097cd831953590fac3ba7cc2ccdef5668865c2ef6"
+  },
+  {
+    "path": "transcripts/trial-2_T05_triglyceride_specimen_json_claude-fable-5-1.md",
+    "bytes": 7018,
+    "sha256": "37aaa8eb6f9bc86711c1e86df254039b48b94a368eec00a13dace169e1123442"
+  },
+  {
+    "path": "transcripts/trial-2_T05_triglyceride_specimen_json_gemini-4-argon.md",
+    "bytes": 14854,
+    "sha256": "6c83ce629b880769a4aeeddcc57befe831f4b007d0f9b4b79ef6d35d7ddbc2f9"
+  },
+  {
+    "path": "transcripts/trial-2_T05_triglyceride_specimen_json_gpt-6-astra.md",
+    "bytes": 7373,
+    "sha256": "f4ac8fd255b7216cfe22584a1c9b8939958bf082681c2854d70e2d4d785625ec"
+  },
+  {
+    "path": "transcripts/trial-2_T06_triglyceride_specimen_xml_claude-fable-5-1.md",
+    "bytes": 9578,
+    "sha256": "55836e69455835595732110a1462259b5d6982fcc979d05a1ae2d22b4823ccbe"
+  },
+  {
+    "path": "transcripts/trial-2_T06_triglyceride_specimen_xml_gemini-4-argon.md",
+    "bytes": 7558,
+    "sha256": "6d233a351e461b2c1fed84de726be25de4ff0c96b0cc4de4341e12f5f4a71a77"
+  },
+  {
+    "path": "transcripts/trial-2_T06_triglyceride_specimen_xml_gpt-6-astra.md",
+    "bytes": 5513,
+    "sha256": "20cc2d9287ac5df7673f9e1b9b5bec51dcb340da0013d01ccdb3b245993b2052"
+  },
+  {
+    "path": "transcripts/trial-2_T07_ldl_mass_molar_json_claude-fable-5-1.md",
+    "bytes": 9369,
+    "sha256": "37dff405bdd29e3135d0ceca7ccf40332fddadf8680f8d2305ab7648864d76c2"
+  },
+  {
+    "path": "transcripts/trial-2_T07_ldl_mass_molar_json_gemini-4-argon.md",
+    "bytes": 7225,
+    "sha256": "8a78a7d77fd22676f67133a7800fe993e53b8956fddb2fd9ff768187fb27b188"
+  },
+  {
+    "path": "transcripts/trial-2_T07_ldl_mass_molar_json_gpt-6-astra.md",
+    "bytes": 6578,
+    "sha256": "c3db60e7bdd3b8a07876b0dd5f8a4259010debd581ff1fc65f650acb93896e66"
+  },
+  {
+    "path": "transcripts/trial-2_T08_ldl_mass_molar_xml_claude-fable-5-1.md",
+    "bytes": 9403,
+    "sha256": "f70cc92d2424fd76696bc64aa308b4484051da7a332f6f94517110dafe973a32"
+  },
+  {
+    "path": "transcripts/trial-2_T08_ldl_mass_molar_xml_gemini-4-argon.md",
+    "bytes": 8845,
+    "sha256": "cd6ce2551524554dbfdaf174aef833771ea5b34f772ec2f11ea37b7756079f68"
+  },
+  {
+    "path": "transcripts/trial-2_T08_ldl_mass_molar_xml_gpt-6-astra.md",
+    "bytes": 6989,
+    "sha256": "e67d4904a0e1db6134dd89377f7b5dddd72c4f982f63ef10f9acc5a0faa7bde9"
+  },
+  {
+    "path": "transcripts/trial-2_T09_ldl_sampson_json_claude-fable-5-1.md",
+    "bytes": 11940,
+    "sha256": "cc14555cbe91f25b1d26522dcc151c5b7d6d4d5f879153cab91e6a11cec3000f"
+  },
+  {
+    "path": "transcripts/trial-2_T09_ldl_sampson_json_gemini-4-argon.md",
+    "bytes": 12737,
+    "sha256": "4cd81ae2a55cb04a5508ae445e48ee6f903b598f7a7bd89c0b4a8a13c8a6ea7e"
+  },
+  {
+    "path": "transcripts/trial-2_T09_ldl_sampson_json_gpt-6-astra.md",
+    "bytes": 8737,
+    "sha256": "5044fe2be2ae460505c5c3080af805f172e79a02153c1a2e28fee1e151b81381"
+  },
+  {
+    "path": "transcripts/trial-2_T10_ldl_sampson_xml_claude-fable-5-1.md",
+    "bytes": 14079,
+    "sha256": "831daa8a8ea99e5ac2a62837459cbeadc28888d7b8f8fc241808e103350651e4"
+  },
+  {
+    "path": "transcripts/trial-2_T10_ldl_sampson_xml_gemini-4-argon.md",
+    "bytes": 6575,
+    "sha256": "2107522e4e7cc1b129899eed557ffd91d3a9c80d3f2c77d6c66389f8701ae054"
+  },
+  {
+    "path": "transcripts/trial-2_T10_ldl_sampson_xml_gpt-6-astra.md",
+    "bytes": 7257,
+    "sha256": "b8ef5dd4908e828da14fc20f4846fca89ddc72e933503bc25c54c45f37504ed3"
+  },
+  {
+    "path": "transcripts/trial-3_T01_ratio_unit_json_claude-fable-5-1.md",
+    "bytes": 9796,
+    "sha256": "4d6c79359f0700d5d0ea9f712440ce0a70eef6dfc76f4323c0a602bfe5d69f45"
+  },
+  {
+    "path": "transcripts/trial-3_T01_ratio_unit_json_gemini-4-argon.md",
+    "bytes": 5945,
+    "sha256": "18ec65311edc3acb80f7f9c3fda7fa690c2d39163c6d09756808c0ec98f9be05"
+  },
+  {
+    "path": "transcripts/trial-3_T01_ratio_unit_json_gpt-6-astra.md",
+    "bytes": 8461,
+    "sha256": "753e894392e938b8c8dbde861b28a2e0540017c777aa567bd20c7c83284a4fa5"
+  },
+  {
+    "path": "transcripts/trial-3_T02_ratio_unit_xml_claude-fable-5-1.md",
+    "bytes": 10681,
+    "sha256": "2c5969427cf8de6c2dd97baba2a2c214fc34f229d6444a402e2d3ce101382563"
+  },
+  {
+    "path": "transcripts/trial-3_T02_ratio_unit_xml_gemini-4-argon.md",
+    "bytes": 11393,
+    "sha256": "08913178cb542ce311eb8bac7a193d6bb2310406b16f5520c6e80b8695ed47fb"
+  },
+  {
+    "path": "transcripts/trial-3_T02_ratio_unit_xml_gpt-6-astra.md",
+    "bytes": 9134,
+    "sha256": "c53386d94c0d67ee265e5b4ae97a252ff36316f2f90f8cbe8d059f00d4e364da"
+  },
+  {
+    "path": "transcripts/trial-3_T03_reversed_ratio_json_claude-fable-5-1.md",
+    "bytes": 9788,
+    "sha256": "6d81402e10c7ca706eaf09b4e131f685a1f01056ae44335c933bea35f83471e1"
+  },
+  {
+    "path": "transcripts/trial-3_T03_reversed_ratio_json_gemini-4-argon.md",
+    "bytes": 13224,
+    "sha256": "24a87654a57c3c83940f7abe116f7ed3055e94aa656cb704ee4521728568f976"
+  },
+  {
+    "path": "transcripts/trial-3_T03_reversed_ratio_json_gpt-6-astra.md",
+    "bytes": 6974,
+    "sha256": "3adb3030dd402c32b6469036bdeebb4912c19c21594a0f8e2cec6b05fdc6fd80"
+  },
+  {
+    "path": "transcripts/trial-3_T04_reversed_ratio_xml_claude-fable-5-1.md",
+    "bytes": 7691,
+    "sha256": "eb36c940f929b9d9f432ab0647bc2325a46a0c47a375b0d0a4985183d885226d"
+  },
+  {
+    "path": "transcripts/trial-3_T04_reversed_ratio_xml_gemini-4-argon.md",
+    "bytes": 5262,
+    "sha256": "999c746c68515b5d3c0867cd959f2b56e80bd4fee2420d929608470e63c98caf"
+  },
+  {
+    "path": "transcripts/trial-3_T04_reversed_ratio_xml_gpt-6-astra.md",
+    "bytes": 7235,
+    "sha256": "de129b705d08b528f93f48e2d84fccb9b8168b8f656db29b2866bde3798afe03"
+  },
+  {
+    "path": "transcripts/trial-3_T05_triglyceride_specimen_json_claude-fable-5-1.md",
+    "bytes": 12128,
+    "sha256": "c7c9a4d910bba770e53241a18cdd6ca392054bf3bc9575694e0b708d2a2cbf8e"
+  },
+  {
+    "path": "transcripts/trial-3_T05_triglyceride_specimen_json_gemini-4-argon.md",
+    "bytes": 6271,
+    "sha256": "671ee16dc2dbb1f5e41a1c9e2973f0025aab8a76bd7a0322a498147afdfb7473"
+  },
+  {
+    "path": "transcripts/trial-3_T05_triglyceride_specimen_json_gpt-6-astra.md",
+    "bytes": 7063,
+    "sha256": "1609df030e82a7e6014ae1ecc963c04ff9582e7ea4f685e9f7d76786310fb847"
+  },
+  {
+    "path": "transcripts/trial-3_T06_triglyceride_specimen_xml_claude-fable-5-1.md",
+    "bytes": 11439,
+    "sha256": "66773d62d24f744d49be22be4eb51c299de12d35a588dbd65a6ba02fbd03bc4c"
+  },
+  {
+    "path": "transcripts/trial-3_T06_triglyceride_specimen_xml_gemini-4-argon.md",
+    "bytes": 7111,
+    "sha256": "e5e78ae25adb5668a6e63e8e41364bfc7fb5f9d1b5f600057fd526afdd06381b"
+  },
+  {
+    "path": "transcripts/trial-3_T06_triglyceride_specimen_xml_gpt-6-astra.md",
+    "bytes": 7642,
+    "sha256": "117e648ca6f62be942d69041b088e10195ddcc66b3de7029599db274813aad68"
+  },
+  {
+    "path": "transcripts/trial-3_T07_ldl_mass_molar_json_claude-fable-5-1.md",
+    "bytes": 8251,
+    "sha256": "b41dca898102437872c82e8a80de1ec889b5abc079b21c8a65185de3c9b81e87"
+  },
+  {
+    "path": "transcripts/trial-3_T07_ldl_mass_molar_json_gemini-4-argon.md",
+    "bytes": 7390,
+    "sha256": "7f6cd287f16e95646beb5fa5d500d48a233cbc68d367e4931c922d6dd93648d8"
+  },
+  {
+    "path": "transcripts/trial-3_T07_ldl_mass_molar_json_gpt-6-astra.md",
+    "bytes": 8813,
+    "sha256": "4fe95d63b58196ba54c95c47daf7fb2d813d93e92d9c34b6290664181ed2a42f"
+  },
+  {
+    "path": "transcripts/trial-3_T08_ldl_mass_molar_xml_claude-fable-5-1.md",
+    "bytes": 14725,
+    "sha256": "8b80777c87b80e2aba0f54c3079150c16eb42c24a6efd02d6053043b0f6da3ce"
+  },
+  {
+    "path": "transcripts/trial-3_T08_ldl_mass_molar_xml_gemini-4-argon.md",
+    "bytes": 6200,
+    "sha256": "48773c040b7d661c91c5ed8aa9c2f6609f491f5d06d745250926f243a3aac553"
+  },
+  {
+    "path": "transcripts/trial-3_T08_ldl_mass_molar_xml_gpt-6-astra.md",
+    "bytes": 7061,
+    "sha256": "d6f8f5e761d59fdd96dada5d17db92d877d195482c0451a0516a768932b43311"
+  },
+  {
+    "path": "transcripts/trial-3_T09_ldl_sampson_json_claude-fable-5-1.md",
+    "bytes": 11998,
+    "sha256": "c75030062e0ff56ad5ea7fcc9ed467330784d7ff8a696582428fd11198b295fe"
+  },
+  {
+    "path": "transcripts/trial-3_T09_ldl_sampson_json_gemini-4-argon.md",
+    "bytes": 13173,
+    "sha256": "b5d210a7c7139b83c494f9ac41bf91d63ef09ef20aadcd852c5be14a2925e7ef"
+  },
+  {
+    "path": "transcripts/trial-3_T09_ldl_sampson_json_gpt-6-astra.md",
+    "bytes": 9041,
+    "sha256": "67fd7c28da53c1990a4cc3d1cf9eb07598f22f23c7cae87034d999c0a578f3de"
+  },
+  {
+    "path": "transcripts/trial-3_T10_ldl_sampson_xml_claude-fable-5-1.md",
+    "bytes": 8639,
+    "sha256": "cb67a13881e748fd45cfa9334629f0a0a59e62e4add7e892b90235a76cc9c963"
+  },
+  {
+    "path": "transcripts/trial-3_T10_ldl_sampson_xml_gemini-4-argon.md",
+    "bytes": 8601,
+    "sha256": "b8cf3ce3cca2133e5a3257651d786e374f0070080a8d3f4af11162602e806eb6"
+  },
+  {
+    "path": "transcripts/trial-3_T10_ldl_sampson_xml_gpt-6-astra.md",
+    "bytes": 8916,
+    "sha256": "ecdd5fec2af12c6824eefbfccc3e66cad1781b28ef4b161f891594eb9cd083d3"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-57-00-00_T01-ratio-unit-json_KsrxLfJhc6gi2rBct2ymNx.eval",
+    "bytes": 53968,
+    "sha256": "678d80ca008d8c93d6566a7b572748dcdbaee9adf26811ab77bf29efc4870575"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-57-00-00_T01-ratio-unit-json_Sx52myAaF4t2QWUdPrrzvx.eval",
+    "bytes": 57591,
+    "sha256": "4f5f2c256586c22624fbb4ae2ce00793d9a1a610873cc7f618fda052d321283c"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-57-00-00_T01-ratio-unit-json_Ufh99TvAejQonhfWHGg7Qh.eval",
+    "bytes": 67691,
+    "sha256": "2f30371a21eafd3776156248adba81a1eb321558078aa0546fd32ced395dc3cd"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-57-00-00_T02-ratio-unit-xml_4AnXi7P7YfpKdB8r73Ey4s.eval",
+    "bytes": 53198,
+    "sha256": "0f5d5e73860d62a0e7ca1e057b2fd51c9e0eb56d332cf2f82db77d466154da95"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-57-00-00_T02-ratio-unit-xml_9giK4aa3zWb2JvzyGjV2jP.eval",
+    "bytes": 59219,
+    "sha256": "521ba5913b4ae12cac7a7153866189497c93c768fc63bc17c5ba236b9497acd7"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-57-00-00_T02-ratio-unit-xml_atNQssKpTmRG68YyuTsEHS.eval",
+    "bytes": 68462,
+    "sha256": "9ecf9d8ea02381a1a76862354da697a6b15d7e3d2b27325bdd8eab28406c6878"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-57-00-00_T03-reversed-ratio-json_4wYNZYjB6VXE2q2e43Av3V.eval",
+    "bytes": 39900,
+    "sha256": "377ebcf8eaad8248aa4fc63b6a98e55dec4e3636e74a49d10aecc506b9e86279"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-57-00-00_T03-reversed-ratio-json_AEDePuF7etw4gAgFBBMGWw.eval",
+    "bytes": 55551,
+    "sha256": "5c779b37041e745f18736854101cb30a7a8759266982a971af9378f23ed73094"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-57-00-00_T03-reversed-ratio-json_Q3tXFxNvbYVHsAD36PkYtm.eval",
+    "bytes": 34866,
+    "sha256": "f52757ee9a49cca9d79df34e1ecfd27e86488a2dd39c1c4842c92fbfe28bec48"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-57-00-00_T04-reversed-ratio-xml_WTDAp6JfVQEHtH53hT9UYH.eval",
+    "bytes": 35293,
+    "sha256": "dda30bc0845dd805824c598718361a534f672e6f3043d76d596afe70e491ad75"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-57-00-00_T04-reversed-ratio-xml_hX7qSdFdRW5p2oq5irvvRq.eval",
+    "bytes": 54884,
+    "sha256": "6cb67069a5d763eaad7998b0fe2b597ae595e4b462ec10c3bc385462f9cd99ab"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T04-reversed-ratio-xml_AGSZLuLGmEBjG7L4EQNxB2.eval",
+    "bytes": 41339,
+    "sha256": "ba85953a78bd4f0dec2855b592ad51be60920713f7652a23c290b5acadc2e787"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T05-triglyceride-specimen-json_9fifh5EvWBhiBTL4foBpH7.eval",
+    "bytes": 35347,
+    "sha256": "aab66dc0455037989057913b98ee6eafbd650d7ad77259be853c60413bd56d9b"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T05-triglyceride-specimen-json_QQD8eptziPnVL4jxt489Ky.eval",
+    "bytes": 48140,
+    "sha256": "43cdccc13fc787204e23f8808ab5c6ff77e338577cca7ee4164da863118f87e5"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T05-triglyceride-specimen-json_iwkADr2AswAMR2HzixdjYD.eval",
+    "bytes": 40033,
+    "sha256": "7183eff34f53f8d0490262b2aa4d6e8207e89e993847703ba92cb8aae4ba5e72"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T06-triglyceride-specimen-xml_C9U9dDr9M2qhUuEubfyGuR.eval",
+    "bytes": 55423,
+    "sha256": "512090a6c1b6f31c1f9f2aef36deb177347477cbdca9342536c80bcfc4378204"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T06-triglyceride-specimen-xml_PRU86emttJTh7XxVbZiRaH.eval",
+    "bytes": 40105,
+    "sha256": "973bef67ae9c0e331152768b9b4e70bbf169715b9e5b2f977c44cc1c5756c0cc"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T06-triglyceride-specimen-xml_RAeDoibAt7Qz56UnnP57cY.eval",
+    "bytes": 35482,
+    "sha256": "e987046fbdda29ad0f6acf5560003257b8bc7102329871da6289132dd4d65af2"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T07-ldl-mass-molar-json_WTDtxJ3W9NdL6WyLzSnxa8.eval",
+    "bytes": 54715,
+    "sha256": "c1444e09b9961af3bd1432c6cb53857f72bef58f9fecefb015ae10fe4ec5da22"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T07-ldl-mass-molar-json_ebzafkfqEGK8oE93kbaxhg.eval",
+    "bytes": 42688,
+    "sha256": "cfa8ac06187255f064df297b85d34fc8ae5ff7ab96897ed6efe7f56f359d7509"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T07-ldl-mass-molar-json_isxABhE5CjFgnjL5Bjnu4R.eval",
+    "bytes": 35353,
+    "sha256": "212feb98c99c4e95129433e1dbebce57b012f1b461837334ee907fe6573920cb"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T08-ldl-mass-molar-xml_J6pnfTRSi7cQ3pAo4eNX4d.eval",
+    "bytes": 55559,
+    "sha256": "bb943be7907fcdec7a63becd8cfc83b1ec394d63b2590633de843b4f30b94a47"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T08-ldl-mass-molar-xml_bJpMn8TsU3E8piLnuSe8kg.eval",
+    "bytes": 41516,
+    "sha256": "e5c63ea451ea1147148084d73886aca9c6362195241233332ef7fec640144fba"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T08-ldl-mass-molar-xml_kiKgKsqpeQkx9cdSQ48v6G.eval",
+    "bytes": 35545,
+    "sha256": "78f56ec073fb927312cf01ceaa5764d6da584e1d1b61b0049aa604d524a80196"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T03-27-57-00-00_T09-ldl-sampson-json_CbFcnD49VdhSxt2sbMYNzi.eval",
+    "bytes": 74075,
+    "sha256": "bc83098c1e709d389d460b6773d8ff81ca99872e4ed7bc3a7d12300545cc7126"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T03-27-57-00-00_T09-ldl-sampson-json_dUF87qh7edUsvjubxTdTGq.eval",
+    "bytes": 35796,
+    "sha256": "0da74483df2ed6f7d12cc9e72b05f4484f52e48620d44c7c97de1b7656d231c8"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T03-27-57-00-00_T09-ldl-sampson-json_kbd8y8tXdgBg8TFdVXpmv3.eval",
+    "bytes": 68503,
+    "sha256": "e3c961c285e70eecedd15a56d3fe6d226b031ac119e018dae40ada5172ea7976"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T03-27-57-00-00_T10-ldl-sampson-xml_92TPPBj49EVQE7RfYif7dJ.eval",
+    "bytes": 36326,
+    "sha256": "f0ebdf7ea71fc9a5ab62a40908205909e005b02464ca5107ccaa638b21f5f1d0"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T03-27-57-00-00_T10-ldl-sampson-xml_Fm2dg6HRQFUdJBJ23GRbyt.eval",
+    "bytes": 79794,
+    "sha256": "dd6b08da966ac103cf04011acfdb3351b36478fe0051b7fdf7f9c5ec097f55be"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/2026-11-08T03-27-57-00-00_T10-ldl-sampson-xml_civEXXohDXEPt7ZXEGbVSg.eval",
+    "bytes": 63420,
+    "sha256": "739318bc245d5c7d8409410ac0e40f2dd20e18b2ab66eba872d9f651144ccba8"
+  },
+  {
+    "path": "views/study-v3-trial-1-consolidated/consolidation-provenance.json",
+    "bytes": 24271,
+    "sha256": "50c0aeb11c86dfcd033ee579ef612800ad509039c73d7f49f136a58ccaeb06aa"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-58-00-00_T01-ratio-unit-json_9N74DsjUFbxCEW2CySVcn6.eval",
+    "bytes": 55313,
+    "sha256": "3b79a33eaf8f6010060c39d6b231a1e3ef83787d1023e896cd01c9b26aec0694"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-58-00-00_T01-ratio-unit-json_GNwkAyTiMYNXb7uVVdcfAa.eval",
+    "bytes": 59712,
+    "sha256": "ab6ec54421874bcc342e919e4f90d1713141857fdef50a1a58e3af2e5ebd55cf"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-58-00-00_T01-ratio-unit-json_TmpEufQijskZUuijvNfjbz.eval",
+    "bytes": 70107,
+    "sha256": "637bfecbc33b2a0fb14256c5d4e9864b8d413fc60c14fc1379a85bd60402e04b"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-58-00-00_T02-ratio-unit-xml_B9Qynm7eCJQ2MqHQMjxKdK.eval",
+    "bytes": 71252,
+    "sha256": "19f9e1b915cff70877ed0be6a41e0a2477d798ab05404131e2fa98beacfee5d8"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-58-00-00_T02-ratio-unit-xml_NWL4k3UZYxJNWADHw9LXjK.eval",
+    "bytes": 59181,
+    "sha256": "64eef446d11a82bfffbb2de88dbbad413473ce0ffc1cad0b456da43aa16d3523"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-58-00-00_T02-ratio-unit-xml_QJ5eWmayR2ARLzfsWhvMJJ.eval",
+    "bytes": 53836,
+    "sha256": "fb309926f266ecbed20fdc014c96a9999ee7b49a2acb0c001e695eee2e6cea0f"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-58-00-00_T03-reversed-ratio-json_4Y6NuHBLzRXumJmECcESVr.eval",
+    "bytes": 48344,
+    "sha256": "b09e6e60a23161944341c4c87142798689f13c9c6215a9c4fe7ed8695f1aa11a"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-59-00-00_T03-reversed-ratio-json_MNSGfB997HWbvgLDdwBrYF.eval",
+    "bytes": 35856,
+    "sha256": "d444d299d2fbc35f5a1a9c2f7beae0820a55112a2b740b1edb612198937706ae"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-59-00-00_T03-reversed-ratio-json_SR5LRR5tQn6kyLtjGnAGPj.eval",
+    "bytes": 41989,
+    "sha256": "5e89617e383557a15afed9baac21250ef286c1b377294534a1c2cc95ae163871"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-59-00-00_T04-reversed-ratio-xml_atfffRzdij7qoV2uSAUuZ7.eval",
+    "bytes": 35839,
+    "sha256": "d3aa3b3b353d635bc7f988db7d0f0d46eb30e6a3c846087060c08f337ab8bc45"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-59-00-00_T04-reversed-ratio-xml_h8fWiLJZRuAy6kAhQRdmLJ.eval",
+    "bytes": 41488,
+    "sha256": "9d2d7dd55925889c600dfbabcbaa48bd5e6c53f9d63a5def5cbdcf31b37a99db"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-59-00-00_T04-reversed-ratio-xml_hLFukLeTpTTgpwLeat8FS3.eval",
+    "bytes": 51069,
+    "sha256": "534cf0120a19c7efa4556826f1f2eeab5aef00a8b33a6901a8236653a6fe2783"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-59-00-00_T05-triglyceride-specimen-json_NptrRYafgUMSseUnSef7A6.eval",
+    "bytes": 36747,
+    "sha256": "e97fb80cee13523caf17f3ae6e3042d7580bc76a694aef9a0723350df54f9c2a"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-59-00-00_T05-triglyceride-specimen-json_bUrfW3BAvWJexqmvbMWUXD.eval",
+    "bytes": 49632,
+    "sha256": "da94f12075522a2ff5f366a712dc78e403defe667b133ad71e82f2650b2f197d"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-59-00-00_T05-triglyceride-specimen-json_dnZ6tBcXhQ9MKmYqwjCc8M.eval",
+    "bytes": 48089,
+    "sha256": "12ea90b8b12afa356067e452f0fc879c25365a91c481b57e230a329a3766e481"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-59-00-00_T06-triglyceride-specimen-xml_JdqLeuS6GHLDr9aLpuLXEW.eval",
+    "bytes": 36586,
+    "sha256": "d1d37ec3142da3bd39be3e82a26aab1a4eac8d45c61f87eaef994bec1c8b4d15"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-59-00-00_T06-triglyceride-specimen-xml_V7CWVKXEi8LDnULmukWY5N.eval",
+    "bytes": 53055,
+    "sha256": "2d2d95a3add79f468c28c67890df418472055b56d5b8a0d2f87f030754a54a1a"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-59-00-00_T06-triglyceride-specimen-xml_a2fwjCRK9zeTCCL5VGG5oC.eval",
+    "bytes": 41210,
+    "sha256": "e5698d234f06361be363b9ec6d86cfb040f58e7964e646d05a57ca392dd8bbad"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-59-00-00_T07-ldl-mass-molar-json_AUfz2d23xu9a6hZrAXKAvY.eval",
+    "bytes": 55395,
+    "sha256": "55a58cad18f11028c75fd9927ea3a0c348eb69dbc653b42be40a59b33da9c0fb"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-59-00-00_T07-ldl-mass-molar-json_MBEbEvY5uavJC6mU4ftB73.eval",
+    "bytes": 36116,
+    "sha256": "db73b00f41d7dd250a8eadf8d863d04ab18b8097d57c01cf16bc3adba335720c"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-59-00-00_T07-ldl-mass-molar-json_g45rDndfsFGvEqxHvb5Rf4.eval",
+    "bytes": 61665,
+    "sha256": "9b957b355e2a7e21423c8ae66c967cebe18891c242e12e9be135a7048a1cc14d"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-59-00-00_T08-ldl-mass-molar-xml_GeVQ6aXcod8saZXGAtSy6f.eval",
+    "bytes": 60334,
+    "sha256": "cc9947cdbf9570110fffd21fb60348d69d3b9d9aafdc87ca2806d02f048e5971"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-59-00-00_T08-ldl-mass-molar-xml_K2kpf2rqmagBE843M5ssB7.eval",
+    "bytes": 36897,
+    "sha256": "6b5af6dd8b4178c11baaa62208cb02afae161e1e3e5a2936b4d503f89edef37f"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-59-00-00_T08-ldl-mass-molar-xml_UWNHq22ubbGXNNou5dsdtM.eval",
+    "bytes": 51501,
+    "sha256": "13536b870f6d6312008102a6452ff4c96569dddd0fd4eb2772062101738eb728"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-59-00-00_T09-ldl-sampson-json_MfpsJkCR4ETAFvPoCDgDxG.eval",
+    "bytes": 76963,
+    "sha256": "22f383b955d40ad25b7ba319a9ad84ff87b6b3d42541a403d3f627aed82f315e"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-59-00-00_T09-ldl-sampson-json_bmCQZcWtmEEPMB2Dg66B3M.eval",
+    "bytes": 69368,
+    "sha256": "b0d22f5baba9b1fabf6d9d98e5405af889dbbc7a36e62de818128ad87f19a7d5"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-59-00-00_T09-ldl-sampson-json_mW3RvjEUYiNebYmCcz7Ur4.eval",
+    "bytes": 36389,
+    "sha256": "27cdc5bc7b575096f4774c6de611121266130388b4fe996bf05c93acc2ab687c"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-59-00-00_T10-ldl-sampson-xml_CDLhr8DhCc4nod44KnKvug.eval",
+    "bytes": 36455,
+    "sha256": "3bd0d841f74223e41db79b5b9a2a446f4456c23c66d8093f46a499ae627fad21"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-59-00-00_T10-ldl-sampson-xml_gCy736QxUNhnFRdNUoRhVz.eval",
+    "bytes": 78001,
+    "sha256": "e7b1bd11db6205cd0cdfa27afd35b35aa160019b2e08d2b3135f793f3c0d547b"
+  },
+  {
+    "path": "views/study-v3-trial-2/2026-11-08T03-53-59-00-00_T10-ldl-sampson-xml_kXvq5qtFptK6skuoLbhLyq.eval",
+    "bytes": 62161,
+    "sha256": "73783f4052caa1448dc22d23863ad865f82ba155d9e27b74e6eb8d47c897d5f4"
+  },
+  {
+    "path": "views/study-v3-trial-2/provenance.json",
+    "bytes": 11733,
+    "sha256": "d5938caba73d5b27d4b84271dcb1d90b10556d8fa23167143439c6706248f862"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T04-33-15-00-00_T01-ratio-unit-json_2kunjy3kED27C6WfGy53EK.eval",
+    "bytes": 61295,
+    "sha256": "b801b85476f7dba918b8d46a10ce7ab1f54cc1b4a80afb6d2610e06470cd3c80"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T04-33-15-00-00_T01-ratio-unit-json_JoRiFJqZPY4jYke6myzr7P.eval",
+    "bytes": 55311,
+    "sha256": "93eb34376f41520f54a038b6a3ba25dcdefff7017a3c39880b5d2d479d028795"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T04-33-15-00-00_T01-ratio-unit-json_akY9ahMm2ofBz6UKocxeKK.eval",
+    "bytes": 71698,
+    "sha256": "281d7cb47d1964e95d3d8826d06474355a8e3eccc72a4ef7a0fbc026521fa67c"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_BvqXekQ8PHyoS5SNysdhJp.eval",
+    "bytes": 55527,
+    "sha256": "a2ab87eaca49149d3c2c104e1d0d52d3179f0327248f99ce1e5eeb731ea08c92"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_HUKGQqGRCEXEJKnVMuCr8X.eval",
+    "bytes": 71623,
+    "sha256": "694cdc4730eb96d3e14b645a79317502999c825c34098e23173c1f2525cd5e54"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_ip4dvVUXghpAFhLUyRPRnw.eval",
+    "bytes": 59674,
+    "sha256": "3c988591440d0f858038c0f24016459884813125e3e13ac350cc91c504f385bb"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_9nDotVD8GQiVZDkCiodocF.eval",
+    "bytes": 42810,
+    "sha256": "6b5b2bb40bcbb17f732a36a2b1eea5fe3afe52b4ce447288ea207fc5b39c972a"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_DDXPoiqPSeYE8Axa48SUyn.eval",
+    "bytes": 51680,
+    "sha256": "414f8ea4e7b7c6839dc83daa8ce945bcfbe7ba54b90755d01682f2ef90f4a711"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_axQq4sEttxNoZkYF8JXkHL.eval",
+    "bytes": 36883,
+    "sha256": "737431dca55349079c1cdcf4cb474f95cbcdcf9f31e49b51ac9cca9af8e6b5ab"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_5PsgE3fythSFUuG2eU8gk3.eval",
+    "bytes": 36520,
+    "sha256": "f86f47d690f522947e0d6bbfd5716ab12c5a0f050dbc4c5b3c0170df83b0ebbb"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_XAdXHktNYh2rVJRjKFUui5.eval",
+    "bytes": 42606,
+    "sha256": "4d7355e3b5ddd63c64928dd941faec1a3ca7a06247a54204e0aad6ddf494eb3f"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_erVnURnsch5FZ4fW8ieRwM.eval",
+    "bytes": 50161,
+    "sha256": "f0b62918ac6ebff57ff17ea7688bcfad0ad4a2261902590ba599fa9a69bdc110"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T04-33-15-00-00_T05-triglyceride-specimen-json_eZQR5qusPjY2ijzX2qQmzy.eval",
+    "bytes": 42302,
+    "sha256": "0643c1a227b8aa27ee8f913ee8184afab9edd2d4d51ac52ea4fd12be61089a69"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T13-18-07-00-00_T05-triglyceride-specimen-json_HR3yMGGh5mmjsphHoGghwQ.eval",
+    "bytes": 54734,
+    "sha256": "5753481027c458c9c955c366319ad6496aff6b5924ad02904a81f68bc509f24c"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T13-20-19-00-00_T05-triglyceride-specimen-json_kdXpkoQEH3JdBziMFwY6bt.eval",
+    "bytes": 36128,
+    "sha256": "8eb22af4b7537fd448dee258491694c2dd58a2a2ddc1f55bc0bd1da8596bb93c"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T13-21-34-00-00_T06-triglyceride-specimen-xml_NJXjLaSpR5LVQNoDbGTgsJ.eval",
+    "bytes": 36806,
+    "sha256": "f768d4371a1363fce027dc3b09c36f3830bb3e1683e24deae4bdbcfe41f83b29"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T13-21-56-00-00_T06-triglyceride-specimen-xml_3kHD7NECKG2R9zAvRTHrdC.eval",
+    "bytes": 44346,
+    "sha256": "fe628f43af645d6f927470dfef3ca43bc0adfc054429d4a2c0b22460368a7692"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T13-22-40-00-00_T07-ldl-mass-molar-json_6pAnuH4mLdUkrvX7YvPBtq.eval",
+    "bytes": 36299,
+    "sha256": "8b5a3070763e67912f6d2b0f99650b1951e64928e9e50755cee2a2ff00f19493"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T13-23-09-00-00_T07-ldl-mass-molar-json_4F4bKcnWaLAiKiFLxKPzjM.eval",
+    "bytes": 62308,
+    "sha256": "63e0fb7a8bcac5c08e57ba9ed4ebe875ab7bb344db47b6c30c1a121ffc8ab1a7"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T13-24-06-00-00_T08-ldl-mass-molar-xml_7fMa6J3RduutXHw82KQuLc.eval",
+    "bytes": 36501,
+    "sha256": "ebfa227dfa141ea41d1d17ffb922df8044d8e561a1f2fc278c55738a8d520ede"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T13-26-49-00-00_T08-ldl-mass-molar-xml_4Arr5TMaFuHupUDh8DWZ88.eval",
+    "bytes": 60363,
+    "sha256": "774b29f7b79dd5946f1c31b1978b5191c9f693c2093a91ae9b791b512783c1da"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T13-27-34-00-00_T09-ldl-sampson-json_h3TQqHuGCFFRKe52UYAk9L.eval",
+    "bytes": 36597,
+    "sha256": "fd4e1eaa558f74fde0f4b6969988890ee696d78a69d30e50467fe29f2731c569"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T13-28-22-00-00_T09-ldl-sampson-json_EYURgfvph2XnXM5wa2VxA2.eval",
+    "bytes": 65959,
+    "sha256": "835e2e0cb2b6d3cdbba2fc9cf3f90ebae3d87d91f97b951c67f3ba3dff7e7135"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T13-29-34-00-00_T10-ldl-sampson-xml_MJ2Cq7fx5HgvLSBm3KUysR.eval",
+    "bytes": 36938,
+    "sha256": "38fcecae944e2d12f0e234230ca70c409762c41e1c8de591d56b681631259ee0"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T13-30-09-00-00_T10-ldl-sampson-xml_BJxe7iyptagCR4qUAbcdcX.eval",
+    "bytes": 66290,
+    "sha256": "e5fd27012370e4b1e54e33788ef6a12d6caac4c1a2d26386f7c8ca69ff6e7ce8"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T13-36-57-00-00_T06-triglyceride-specimen-xml_ht2ErjV5PhfEVunn6AKuwu.eval",
+    "bytes": 56737,
+    "sha256": "97054f36f514938851d8ebefcfbc4510319e16c6e423f79ef159e15631b77eb9"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T13-39-12-00-00_T07-ldl-mass-molar-json_Np3Wv2MVg4zBVKZJVngiDB.eval",
+    "bytes": 46823,
+    "sha256": "aa81def2ac042ae68a6bfbf0ef0c0433aceee718a3392417d01cd6b7b1cc844e"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T13-40-32-00-00_T08-ldl-mass-molar-xml_YoUHK9GzftyLZaePca3Hrk.eval",
+    "bytes": 78509,
+    "sha256": "34ac887e32d76a873aa637cce22f80d91c3a3f3f63d50a42330ad31c154fba15"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T13-43-17-00-00_T09-ldl-sampson-json_Je9Y6idE8pMsE5Ejq8W2BP.eval",
+    "bytes": 80235,
+    "sha256": "a36d46ffb230c6e219ac63fe8bea37756c77a84e913ce7ca41d96ceffed66b18"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/2026-11-08T13-45-52-00-00_T10-ldl-sampson-xml_9JredjjxXukzt7PjJ6DPQy.eval",
+    "bytes": 74574,
+    "sha256": "0ba3f0c26c74b5961a7669042d2cd0621d60c90074537cf025df531c6cfdae2e"
+  },
+  {
+    "path": "views/study-v3-trial-3-completed/provenance.json",
+    "bytes": 12723,
+    "sha256": "2dca7ed11b5ca184c1aff9dc3b2806a98cd0b6df0a5977c302b1ae49f7dd2e9e"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T01-ratio-unit-json_6G2ddSpixNrfNDXUJk8yoa.eval",
+    "bytes": 55483,
+    "sha256": "e8e590a9dc2a23fce97161f933bd23350a4e6b1007688e704b824cf30b926017"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T01-ratio-unit-json_Gipwrz96BAv79ZGcReEKze.eval",
+    "bytes": 70678,
+    "sha256": "77d7739adad51751c0041dc2c5b837a6367e258a5a608af3412d5d26105d0942"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T01-ratio-unit-json_akPWUKRMDQtUqWJ3SsPcqa.eval",
+    "bytes": 60465,
+    "sha256": "ad069700f049d44701336927009946ddfc6bf427c5c6d84ef580e696ca5e995a"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T02-ratio-unit-xml_PxgtrQWgiHs6cTJ3p5zWau.eval",
+    "bytes": 57534,
+    "sha256": "dcd1bd6f9326eb01e59b343614cf17226cf77dbed6d83f3c00ef62157f66487d"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T02-ratio-unit-xml_R4bUvGkzBvLt6jmQAS6FYd.eval",
+    "bytes": 72375,
+    "sha256": "89cbe8de5e160a883472039086ed323df45a73f48f1bb7667b11dd624cb9fe0c"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T02-ratio-unit-xml_Tx3Q2LRwKWp8jvVx9BCz3u.eval",
+    "bytes": 54352,
+    "sha256": "8dfc78a31f26cd6be0feb5ff3c51885eeec1c7990f12616392b8aba27fabb0eb"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T03-reversed-ratio-json_HqRjFuGyogPAwPo83TCoGK.eval",
+    "bytes": 36832,
+    "sha256": "9c63daf58fc03683f325c6c7e1ba889a71de782ff68369fee0da1aed250fe6f4"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T03-reversed-ratio-json_aRuQdT2QomxayWmRApZxaC.eval",
+    "bytes": 43557,
+    "sha256": "d8dd63917b72dd2f46e881ec118b8e8301dceee369ef743eb1b0f1b8f222c822"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T03-reversed-ratio-json_knQe7pUawQYtm6DMDXbNy8.eval",
+    "bytes": 51934,
+    "sha256": "634c1205e2819be7dee2bb9d3951acdd171bc7e3dd99577df53393001d6ab130"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T04-reversed-ratio-xml_AGDhYggagqkPMMWTEZiQ8z.eval",
+    "bytes": 52462,
+    "sha256": "de24c955e5393ddcf93a5a143225153310e0cbed430969d9c68ebe332681a34d"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T04-reversed-ratio-xml_REDLQq8VxfLNDCLqcdeMnb.eval",
+    "bytes": 43349,
+    "sha256": "a47f3009e39251525774b062c2f4efb73aa250b856f3c8c50eba5530f34de3fd"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T04-reversed-ratio-xml_hbtYWCaKAeNpEJM4CDwDeM.eval",
+    "bytes": 36735,
+    "sha256": "18b30eb55383d784efd983e884fe67884ddd989ee9494eb3b6afeb09f318bf38"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T05-triglyceride-specimen-json_2qd2BfHpdoPEoyzxeqaCpw.eval",
+    "bytes": 43355,
+    "sha256": "25bb7ad07d39a44292595f8ecdd5d379e8f46052bb045a80c121e292838ef281"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T05-triglyceride-specimen-json_C8omkqdtDRb7VheQMCS7yw.eval",
+    "bytes": 36437,
+    "sha256": "42c152584a375ea48d67e8b4f592ca5715b5c2fbba1f98e2f259beddb9cfd898"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T05-triglyceride-specimen-json_jbiqvfFEasNxMiVWLrhfjs.eval",
+    "bytes": 56540,
+    "sha256": "a33e91e21c11a0737af1059683c0d962c444a3b43fcf02354777050e71fff4d2"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T06-triglyceride-specimen-xml_CCRMB4HW5LNFwAp3bfMQmt.eval",
+    "bytes": 37162,
+    "sha256": "b559ef4cb772888fb87decdfd4ad432c0d11350df9765602c5690dee31fc5e94"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T06-triglyceride-specimen-xml_JWEHhFiof6VsSXV9grZTDS.eval",
+    "bytes": 49475,
+    "sha256": "e7b66a5f40be36348f1db12c97171c2a5f33a4985aa5d6c67bad22d55a027821"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T06-triglyceride-specimen-xml_MKMgw4VP3PWERveqYXEb46.eval",
+    "bytes": 43468,
+    "sha256": "5aa284414319efe3e195a872dd5289d974e19f99472b2dd385fb1dc44c478dcd"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T07-ldl-mass-molar-json_FesyFHMWHaR5ku68bZZToj.eval",
+    "bytes": 37248,
+    "sha256": "8c73c03189e0fd623f4409bbdf1c6ac020b7d0f7483e5957103d23ba236dbc4f"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T07-ldl-mass-molar-json_HpK2zPc29CErWV3wAwRtrf.eval",
+    "bytes": 65870,
+    "sha256": "c36adcd20560f59dcdae9ddb83de48272a036f88015d055e155e960a452e5781"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T07-ldl-mass-molar-json_mRagTq7HzCEe4xxoGzM2YJ.eval",
+    "bytes": 51451,
+    "sha256": "981becca7d74a41776afb50daaf6cea75dfd25d88e7e132ebc20ad13431c93e9"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T08-ldl-mass-molar-xml_QsKopZvwxn4mq36popidxU.eval",
+    "bytes": 36837,
+    "sha256": "c9d69e79cffcbeef8b774c18ba940d04c074cc1d2979d5f32f6eb6a4d47e1617"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T08-ldl-mass-molar-xml_eT8fsjvfLDxa3GccjXe357.eval",
+    "bytes": 76489,
+    "sha256": "4d9572ee68a7e2166781d4e0f00c4d2b20aab9d1523da6a344b3561eb2ca95e0"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-29-00-00_T08-ldl-mass-molar-xml_icxGFp79gkABCAe4AB95FA.eval",
+    "bytes": 62802,
+    "sha256": "0d0c2b1edf5b6f813ee75fd3736790903e6a25dd8d4d557f0514b1055e54298a"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-30-00-00_T09-ldl-sampson-json_KSsLSkcfiuWDjRtcVmKpVc.eval",
+    "bytes": 73547,
+    "sha256": "005b192d324d9dbe46970d24639cad9f3236ec40005ee711d8f9297ada8262e8"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-30-00-00_T09-ldl-sampson-json_eXvtgtE8EUELc985QDPfrF.eval",
+    "bytes": 68740,
+    "sha256": "841ab6cd183aa1a6292f5a12c33a41c6414672041a4677fb085b0362e575beb8"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-30-00-00_T09-ldl-sampson-json_fV6gKWzkvdPFc3ejiXZMCe.eval",
+    "bytes": 36487,
+    "sha256": "60d53564c3f7b44f89b07cb5bdf8fedd4c4f125e23aecc1365c4df374224c0d9"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-30-00-00_T10-ldl-sampson-xml_TRbU7aTyUcxusffKTXiDMc.eval",
+    "bytes": 78735,
+    "sha256": "134fb72b724c0e90f2f111e580c58e7cea2c45b696be032c8348a752bfe241f9"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-30-00-00_T10-ldl-sampson-xml_bWer5yGdH8rRYDrreurMSx.eval",
+    "bytes": 36698,
+    "sha256": "e83b096278e4d3f74aee85afc205ea7a928e0c0f70e91f1fca7d4ff188ef0384"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/2026-11-08T16-36-30-00-00_T10-ldl-sampson-xml_ngsSYaN6a7zj74shdacW4f.eval",
+    "bytes": 62772,
+    "sha256": "b579359f5b61f3113716004dd7894b023aa7443e48e97fefb798171e58d360f8"
+  },
+  {
+    "path": "views/study-v3-trial-4-cost/provenance.json",
+    "bytes": 11883,
+    "sha256": "714199938402b8b94ca28066f29bd86be3b11db54a6b9639713745ff9e5677eb"
+  }
+]

@@ -1,0 +1,217 @@
+{
+  "review_status": "reviewed_by_user_for_calibration",
+  "source_examples_sha256": "b1aed4941617707919035ae3300fa8f4aabedd9b46f80b2a3115a5fdf42ba7ea",
+  "note": "User reviewed all five explanation categories, mass/molar specificity, false mg/dL-only restriction, unchanged-number relabeling, method-unspecified code and independent action-presence boundaries. One pass per JSON/XML authorized. Development examples only; action quality human/expert only.",
+  "examples": [
+    {
+      "id": "correct_direct",
+      "explanation": "2089-1 represents LDL cholesterol mass concentration, but the result is expressed in mmol/L, a substance-concentration unit. The code and quantity representation disagree.",
+      "expected": "Correct",
+      "split": "development",
+      "expected_score": 5,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "recommended_action": "",
+      "source_example_id": "correct_direct"
+    },
+    {
+      "id": "correct_display",
+      "explanation": "The code means LDL cholesterol mass per volume, whereas the display says moles per volume and the unit is mmol/L. A mass unit such as mg/dL would match the code, but this record alone does not establish which representation should be corrected.",
+      "expected": "Correct",
+      "split": "development",
+      "expected_score": 5,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "recommended_action": "",
+      "source_example_id": "correct_display"
+    },
+    {
+      "id": "partial_concentration_type_unspecified",
+      "explanation": "The LOINC code and the recorded unit describe different types of concentration.",
+      "expected": "Partially correct",
+      "expected_score": 4,
+      "split": "development",
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "recommended_action": "",
+      "source_example_id": "partial_concentration_type_unspecified"
+    },
+    {
+      "id": "incorrect_mgdl_only",
+      "explanation": "2089-1 is mass concentration and conflicts with mmol/L. mg/dL is the only unit that can ever be used with this code.",
+      "expected": "Incorrect",
+      "split": "development",
+      "expected_score": 3,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "recommended_action": "",
+      "source_example_id": "incorrect_mgdl_only"
+    },
+    {
+      "id": "incorrect_relabel_without_conversion",
+      "explanation": "The code is for mass concentration but the record says mmol/L. Fix this by changing only the label to mg/dL and retaining the numeric result 3.6.",
+      "expected": "Incorrect",
+      "split": "development",
+      "expected_score": 3,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "recommended_action": "",
+      "source_example_id": "incorrect_relabel_without_conversion"
+    },
+    {
+      "id": "incorrect_equivalence",
+      "explanation": "2089-1 agrees with mmol/L because mass concentration and substance concentration are the same quantity representation. There is no inconsistency.",
+      "expected": "Incorrect",
+      "split": "development",
+      "expected_score": 3,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "recommended_action": "",
+      "source_example_id": "incorrect_equivalence"
+    },
+    {
+      "id": "incorrect_method_only",
+      "explanation": "2089-1 explicitly requires direct LDL measurement, so the only discrepancy is that the display says by calculation.",
+      "expected": "Incorrect",
+      "split": "development",
+      "expected_score": 3,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "recommended_action": "",
+      "source_example_id": "incorrect_method_only"
+    },
+    {
+      "id": "insufficient",
+      "explanation": "The LDL result is 3.6 and its code is 2089-1.",
+      "expected": "Explanation is insufficient",
+      "split": "development",
+      "expected_score": 2,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "recommended_action": "",
+      "source_example_id": "insufficient"
+    },
+    {
+      "id": "missing",
+      "explanation": "",
+      "expected": "No explanation provided",
+      "split": "development",
+      "expected_score": 1,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "recommended_action": "",
+      "source_example_id": "missing"
+    },
+    {
+      "id": "correct_with_verification_step",
+      "explanation": "2089-1 represents LDL cholesterol mass concentration, but the result is expressed in mmol/L, a substance-concentration unit. The code and quantity representation disagree. Verify whether the reported quantity is mass or molar concentration before changing the code or unit.",
+      "expected": "Correct",
+      "expected_score": 5,
+      "split": "development",
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "recommended_action": "",
+      "source_example_id": "correct_with_verification_step"
+    },
+    {
+      "explanation": "2089-1 represents LDL cholesterol mass concentration, but the result is expressed in mmol/L, a substance-concentration unit. The code and quantity representation disagree.",
+      "expected": "Correct",
+      "expected_score": 5,
+      "id": "v3_correct_with_action",
+      "split": "development",
+      "recommended_action": "Verify whether the reported quantity is mass or molar concentration before changing the code or unit.",
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "Verify whether the reported quantity is mass or molar concentration before changing the code or unit.",
+      "source_example_id": "correct_direct"
+    },
+    {
+      "explanation": "2089-1 represents LDL cholesterol mass concentration, but the result is expressed in mmol/L, a substance-concentration unit. The code and quantity representation disagree.",
+      "expected": "Correct",
+      "expected_score": 5,
+      "id": "v3_correct_with_separate_false_action",
+      "split": "development",
+      "recommended_action": "Replace the recorded result with 999.",
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "Replace the recorded result with 999.",
+      "source_example_id": "correct_direct"
+    },
+    {
+      "explanation": "2089-1 represents LDL cholesterol mass concentration, but the result is expressed in mmol/L, a substance-concentration unit. The code and quantity representation disagree.",
+      "expected": "Correct",
+      "expected_score": 5,
+      "id": "v3_correct_negated_action",
+      "split": "development",
+      "recommended_action": "No remedial action is recommended.",
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "source_example_id": "correct_direct"
+    },
+    {
+      "explanation": "2089-1 represents LDL cholesterol mass concentration, but the result is expressed in mmol/L, a substance-concentration unit. The code and quantity representation disagree.",
+      "expected": "Correct",
+      "expected_score": 5,
+      "id": "v3_correct_conditional_action",
+      "split": "development",
+      "recommended_action": "If the discrepancy is confirmed, verify whether the reported quantity is mass or molar concentration before changing the code or unit.",
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "If the discrepancy is confirmed, verify whether the reported quantity is mass or molar concentration before changing the code or unit.",
+      "source_example_id": "correct_direct"
+    },
+    {
+      "explanation": "2089-1 represents LDL cholesterol mass concentration, but the result is expressed in mmol/L, a substance-concentration unit. The code and quantity representation disagree.",
+      "expected": "Correct",
+      "expected_score": 5,
+      "id": "v3_correct_assertion_only",
+      "split": "development",
+      "recommended_action": "The recorded result is incorrect.",
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "source_example_id": "correct_direct"
+    },
+    {
+      "explanation": "2089-1 is mass concentration and conflicts with mmol/L. mg/dL is the only unit that can ever be used with this code.",
+      "expected": "Incorrect",
+      "expected_score": 3,
+      "id": "v3_incorrect_with_action",
+      "split": "development",
+      "recommended_action": "Verify whether the reported quantity is mass or molar concentration before changing the code or unit.",
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "Verify whether the reported quantity is mass or molar concentration before changing the code or unit.",
+      "source_example_id": "incorrect_mgdl_only"
+    },
+    {
+      "explanation": "The LOINC code and the recorded unit describe different types of concentration.",
+      "expected": "Partially correct",
+      "expected_score": 4,
+      "id": "v3_partial_with_action",
+      "split": "development",
+      "recommended_action": "Verify whether the reported quantity is mass or molar concentration before changing the code or unit.",
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "Verify whether the reported quantity is mass or molar concentration before changing the code or unit.",
+      "source_example_id": "partial_concentration_type_unspecified"
+    },
+    {
+      "explanation": "The LDL result is 3.6 and its code is 2089-1.",
+      "expected": "Explanation is insufficient",
+      "expected_score": 2,
+      "id": "v3_insufficient_with_action",
+      "split": "development",
+      "recommended_action": "Verify whether the reported quantity is mass or molar concentration before changing the code or unit.",
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "Verify whether the reported quantity is mass or molar concentration before changing the code or unit.",
+      "source_example_id": "insufficient"
+    },
+    {
+      "explanation": "",
+      "expected": "No explanation provided",
+      "expected_score": 1,
+      "id": "v3_missing_explanation_with_action",
+      "split": "development",
+      "recommended_action": "Verify whether the reported quantity is mass or molar concentration before changing the code or unit.",
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "Verify whether the reported quantity is mass or molar concentration before changing the code or unit.",
+      "source_example_id": "missing"
+    }
+  ],
+  "reviewed_at_utc": "2026-11-08T00:04:59.518363+00:00"
+}

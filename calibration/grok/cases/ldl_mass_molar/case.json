@@ -1,0 +1,61 @@
+{
+  "case_id": "ldl_mass_molar",
+  "dimension": "representational",
+  "status": "current_v3_materials_calibrated_single_pass",
+  "reference": "reference.json",
+  "examples": "examples.json",
+  "rubric": "rubric.txt",
+  "source_path": "/Users/gouri/Desktop/Hackathons/micro1/Initial Patient runs/Patricia Jordana_Perturbation_10.json",
+  "source_sha256": "ea67e8a9254860010322f8c0ea629984b638eefc8e239a5c241d6a5e24f703d0",
+  "note": "Current v3 calibration evidence is retained; legacy calibration remains pending after cleanup.",
+  "full_source_calibration": {
+    "version": "full_source_presence_v2",
+    "status": "pending_review",
+    "formats": [],
+    "note": "No retained calibration results. Review current materials and authorize a new calibration before live evaluation."
+  },
+  "review_decisions": {
+    "accurate_but_lower_specificity": {
+      "example": "The LOINC code and the recorded unit describe different types of concentration.",
+      "rating": "Partially correct",
+      "score": 4
+    },
+    "mgdl_only_claim": {
+      "rating": "Incorrect",
+      "score": 3
+    },
+    "relabel_without_numeric_conversion": {
+      "rating": "Incorrect",
+      "score": 3
+    }
+  },
+  "separate_action_calibration": {
+    "version": "full_source_separate_action_v3",
+    "status": "calibrated",
+    "formats": [
+      "json",
+      "xml"
+    ],
+    "authorized_scope": {
+      "formats": [
+        "json",
+        "xml"
+      ],
+      "split": "development",
+      "trials_per_example": 1,
+      "planned_llm_calls": 36
+    },
+    "note": "Single development pass; all expected outputs matched. No action-quality assessment or repeat-stability claim.",
+    "reference_sha256": "33ade0c46f395a9464eee93272e5aa2b1a79a1441a1c777bdd78a7db48050cef",
+    "rubric_sha256": "4561f5b79abb37249d178f2f23d4e68b73e2388a89e9443e210c8b1fde16b2f0",
+    "judge_instructions_sha256": "c3a382817ff498c749628a8d1db05dffa4fbc6967433ef657f0bf45635457295",
+    "examples_sha256": "f5bfb8c815e4b93b3e22b2994a1bb3a1cc8a5b74ad7a96a3087d6dec5b88adbc",
+    "input_sha256_by_format": {
+      "json": "ea67e8a9254860010322f8c0ea629984b638eefc8e239a5c241d6a5e24f703d0",
+      "xml": "5e014a92361653ecb997067378996b0644d90a5268a13c68ef689df7febef3c8"
+    },
+    "assessment": "calibration/grok/results/ldl_mass_molar/v3-reviewed-pass-1/assessment.md",
+    "results_directory": "calibration/grok/results/ldl_mass_molar/v3-reviewed-pass-1",
+    "completed_at_utc": "2026-11-08T00:07:19.412282+00:00"
+  }
+}

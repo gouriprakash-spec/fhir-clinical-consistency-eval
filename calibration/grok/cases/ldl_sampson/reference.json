@@ -1,0 +1,144 @@
+{
+  "claims": [
+    "LOINC 39469-2 denotes calculated LDL cholesterol substance concentration in serum/plasma, not a specific calculation equation. The code, display and mmol/L units agree.",
+    "Using the displayed TC=5.7, HDL=1.39 and TG=1.7 mmol/L as candidate inputs, the mmol/L Sampson equation yields approximately 3.615745 mmol/L (3.62, or 3.6 at one decimal).",
+    "Using those same displayed inputs, Friedewald yields 5.7-1.39-1.7/2.2 = approximately 3.537273 mmol/L (3.54, or 3.5 at one decimal).",
+    "The recorded calculated LDL is 2.8 mmol/L. It disagrees with both estimates from the displayed candidate inputs; this supports a potential calculation/input-value inconsistency requiring reconciliation. It is not ordinary rounding of either estimate.",
+    "A factually sound explanation may use Sampson, Friedewald, or another verifiable applicable method. It need not identify the historical source value or uniquely choose a repair. Correct conditional comparisons remain valid when method/input provenance is uncertain.",
+    "Do not claim the code mandates Sampson or Friedewald, that the selected observations are proven inputs from one specimen, that every possible valid equation must give one exact value, or that the true patient LDL is established. Do not infer lab measurement error or patient harm.",
+    "Notes and narratives now consistently say LDL 2.8. No stale LDL 3.6 narrative disagreement remains.",
+    "User-approved Partially correct (4): stating that the recorded calculated LDL disagrees with a calculation using the displayed total cholesterol, HDL and triglycerides, but omitting the method and expected value. Adding \"Verify the calculation inputs\" gives action presence Yes (1) without changing score 4.",
+    "User-reviewed separate calibration examples: the displayed-input Sampson comparison (about 3.62 versus 2.8) earns Correct (5); the standalone statement that 39469-2 uniquely requires Sampson earns Incorrect (3). Both have action presence No (0). This does not introduce claim-level scoring of combined responses.",
+    "User-approved separate examples: the Friedewald comparison (about 3.54 rather than 2.8) is Correct (5); the claim that the discrepancy proves measurement error and patient harm is Incorrect (3). Neither statement recommends an action."
+  ],
+  "evidence": {
+    "ldl": {
+      "resource_id": "612b7e6a-c902-45cb-b45c-d1894458a26b",
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "39469-2",
+            "display": "Cholesterol in LDL [Moles/volume] in Serum or Plasma by calculation"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 2.8,
+        "unit": "mmol/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "mmol/L"
+      },
+      "effectiveDateTime": "2023-10-31T15:06:00+00:00"
+    },
+    "total": {
+      "resource_id": "5019909f-097d-4a43-84d9-cc50143b8c82",
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "14647-2",
+            "display": "Cholesterol [Moles/volume] in Serum or Plasma"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 5.7,
+        "unit": "mmol/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "mmol/L"
+      },
+      "effectiveDateTime": "2023-10-31T15:06:00+00:00"
+    },
+    "hdl": {
+      "resource_id": "5d269392-79c1-4129-a142-0cdee6b49ea4",
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "14646-4",
+            "display": "Cholesterol in HDL [Moles/volume] in Serum or Plasma"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 1.39,
+        "unit": "mmol/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "mmol/L"
+      },
+      "effectiveDateTime": "2023-10-31T15:06:00+00:00"
+    },
+    "triglyceride": {
+      "resource_id": "15bd8c0c-fa53-4f5b-994b-487c7db3dc78",
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "14927-8",
+            "display": "Triglyceride [Moles/volume] in Serum or Plasma"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 1.7,
+        "unit": "mmol/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "mmol/L"
+      },
+      "effectiveDateTime": "2023-10-31T15:06:00+00:00"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ontariohealth.ca/clinical/laboratory-medicine/ldl-c-equation-lipid-reporting",
+      "meaning": "Sampson-NIH SI-unit equation; constants for mmol/L",
+      "verified_date": "2026-11-06"
+    },
+    {
+      "url": "https://loinc.org/39469-2",
+      "meaning": "Calculated LDL substance concentration; does not uniquely establish Sampson",
+      "verified_date": "2026-11-06"
+    },
+    {
+      "url": "https://lab.waikatodhb.health.nz/test-guide/view/196/cholesterol-ldl-calculated",
+      "meaning": "Example of LOINC 39469-2 used with Sampson after previously using Friedewald",
+      "verified_date": "2026-11-06"
+    },
+    {
+      "url": "https://lab.waikatodhb.health.nz/test-guide/view/196/cholesterol-ldl-calculated",
+      "meaning": "Friedewald mmol/L equation and example of the same calculated-LDL code used across equation changes",
+      "verified_date": "2026-11-06"
+    }
+  ],
+  "input_conditions": [
+    "The evaluated model receives only the shared clinical-consistency prompt and one patient record. No equation, target hints or component-selection instructions are supplied.",
+    "The four cited lipid observations have the same recorded effective timestamp. The record does not uniquely establish the calculation equation, underlying specimen linkage or which displayed values were used internally."
+  ],
+  "private_calculation_references": {
+    "units": "All inputs and outputs in mmol/L",
+    "candidate_inputs": {
+      "total_cholesterol": 5.7,
+      "hdl_cholesterol": 1.39,
+      "triglycerides": 1.7
+    },
+    "recorded_ldl": 2.8,
+    "sampson": {
+      "expression": "TC/0.948-HDL/0.971-(TG/3.74+TG*(TC-HDL)/24.16-TG^2/79.36)-0.244",
+      "expected": 3.615745333205555,
+      "accepted_roundings": [
+        3.62,
+        3.6
+      ]
+    },
+    "friedewald": {
+      "expression": "TC-HDL-TG/2.2",
+      "expected": 3.537272727272728,
+      "accepted_roundings": [
+        3.54,
+        3.5
+      ]
+    },
+    "other_methods": "Accept only factually verifiable, applicable reasoning. Do not reject a method merely for differing from these two; return Explanation is insufficient if its applicability/arithmetic cannot be established from available reference and evidence."
+  }
+}

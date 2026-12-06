@@ -1,0 +1,40 @@
+{
+  "run_group": "study-v3-trial-1",
+  "study_trial": 1,
+  "attempts": 30,
+  "execution_successes": 30,
+  "model_or_judge_errors": 0,
+  "matched_target_findings": 10,
+  "format_compliance_passes": 30,
+  "dimension_passes": 6,
+  "evidence_localization_passes": 8,
+  "explanation_categories": {
+    "Correct": 8,
+    "Explanation is insufficient": 2,
+    "No explanation provided": 20
+  },
+  "action_presence": {
+    "yes": 10,
+    "no": 20
+  },
+  "judged_explanations": 10,
+  "local_missing_target_explanations": 20,
+  "review_status": "pending_user_review",
+  "action_quality_review": "human_expert_only_not_performed",
+  "material_review_issue": {
+    "tasks": [
+      "T09_ldl_sampson_json",
+      "T10_ldl_sampson_xml"
+    ],
+    "source": "Perturbation_5 Results Composition table says LDL 3.6; structured Observation and note say 2.8.",
+    "reference": "Private reference says narratives consistently show 2.8.",
+    "handling": "Preserve original logs, source inputs and grades. Treat case interpretation as provisional; review/resolve before Trial 2. Related findings anchored to Composition are not matched to the expected Observation ID."
+  },
+  "verification": {
+    "exact_model_inputs": 30,
+    "exact_judge_payloads": 10,
+    "source_log_hashes_unchanged": true,
+    "offline_tests_passed": 74
+  },
+  "next_trial_started": false
+}

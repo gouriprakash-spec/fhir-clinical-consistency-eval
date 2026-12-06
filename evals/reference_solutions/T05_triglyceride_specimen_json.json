@@ -1,0 +1,20 @@
+{
+  "findings": [
+    {
+      "resource_id": "15bd8c0c-fa53-4f5b-994b-487c7db3dc78",
+      "dimension": "representational",
+      "certainty": "supported",
+      "evidence": [
+        {
+          "path": "code.coding[0].code",
+          "value": "59572-8"
+        },
+        {
+          "path": "code.coding[0].display",
+          "value": "Triglyceride [Moles/volume] in Serum or Plasma"
+        }
+      ],
+      "explanation": "59572-8 means triglyceride in urine, but the display describes serum or plasma. The specimen meanings conflict."
+    }
+  ]
+}

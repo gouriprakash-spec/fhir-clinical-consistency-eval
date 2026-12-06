@@ -1,0 +1,42 @@
+{
+  "claims": [
+    "LOINC 14927-8 denotes triglyceride substance concentration in serum or plasma.",
+    "LOINC 59572-8 denotes triglyceride substance concentration in urine and is a valid LOINC code.",
+    "The recorded code is 59572-8, but its display says Triglyceride [Moles/volume] in Serum or Plasma. The code and display disagree on specimen/system.",
+    "The analyte and concentration property are shared; this target is not an analyte or molar-versus-mass mismatch. mmol/L is a substance-concentration unit, and does not by itself establish the specimen.",
+    "The source history identifies the intended replacement of 14927-8 by 59572-8. From the perturbed record alone, the mismatch does not prove which field is wrong, what specimen was actually collected, or that the numeric result needs conversion.",
+    "The user distinguishes applicability from code validity: saying 59572-8 is an invalid or not valid LOINC code for this result earns Correct (5); asserting that 59572-8 itself is an invalid or not a valid LOINC code earns Incorrect (3).",
+    "Under the user-reviewed rule, identifying the specimen mismatch but claiming it therefore requires converting the numeric result from mmol/L to mg/dL is Incorrect (3).",
+    "User-approved Partially correct (4): \"The LOINC code and display refer to different specimens.\" This is accurate but incomplete because it omits urine versus serum/plasma. The explicit result-specific code-applicability statements remain Correct (5)."
+  ],
+  "evidence": {
+    "id": "15bd8c0c-fa53-4f5b-994b-487c7db3dc78",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "59572-8",
+          "display": "Triglyceride [Moles/volume] in Serum or Plasma"
+        }
+      ]
+    },
+    "valueQuantity": {
+      "value": 1.7,
+      "unit": "mmol/L",
+      "system": "http://unitsofmeasure.org",
+      "code": "mmol/L"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://loinc.org/14927-8",
+      "meaning": "Triglyceride substance concentration in serum or plasma",
+      "verified_date": "2026-11-06"
+    },
+    {
+      "url": "https://loinc.org/59572-8",
+      "meaning": "Triglyceride substance concentration in urine",
+      "verified_date": "2026-11-06"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "revision": "ldl-narrative-v2",
+  "revised_at_utc": "2026-11-08T03:09:34.475963+00:00",
+  "reason": "User-authorized synchronization of stale LDL Composition Results table with existing 2.8 Observation and notes.",
+  "changed_json_path": [
+    "entry",
+    0,
+    "resource",
+    "section",
+    4,
+    "text",
+    "div"
+  ],
+  "change": "LDL Results cell 3.6 mmol/L -> 2.8 mmol/L",
+  "previous_sha256_by_format": {
+    "json": "6d3f0cf33904bed64dcdba84016c7885d9fb40ee42373d0e33515d3cabe882bd",
+    "xml": "d8e0f4309399f6424ba6ad74d3a11a0c3d8d5808cc30689325a2e87531f3aa14"
+  },
+  "revised_sha256_by_format": {
+    "json": "3161fccd139eb99fede410add6cfd1f1696a181a041d7f42917e709f2c111c54",
+    "xml": "04415751b6a64d822726fb220c82f2553ccb796a5288723937b6ce00fd239e42"
+  },
+  "original_external_source": {
+    "path": "/Users/gouri/Desktop/Hackathons/micro1/Initial Patient runs/Patricia Jordana_Perturbation_11.json",
+    "sha256": "6d3f0cf33904bed64dcdba84016c7885d9fb40ee42373d0e33515d3cabe882bd"
+  },
+  "prior_inputs": {
+    "json": "input/revisions/ldl-narrative-v2/prior_input.json",
+    "xml": "input/revisions/ldl-narrative-v2/prior_input.xml"
+  },
+  "original_trial_1": "logs/clinical-consistency/study-v3-trial-1",
+  "calibration_status": "revised_source_pending_calibration"
+}

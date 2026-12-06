@@ -1,0 +1,722 @@
+[
+  {
+    "trial": 1,
+    "task_id": "T01_ratio_unit_json",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-57-00-00_T01-ratio-unit-json_Ufh99TvAejQonhfWHGg7Qh.eval",
+    "log_sha256": "2f30371a21eafd3776156248adba81a1eb321558078aa0546fd32ced395dc3cd",
+    "transcript": "transcripts/trial-1_T01_ratio_unit_json_claude-fable-5-1.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T01_ratio_unit_json",
+    "model": "google/gemini-4-argon",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-57-00-00_T01-ratio-unit-json_KsrxLfJhc6gi2rBct2ymNx.eval",
+    "log_sha256": "678d80ca008d8c93d6566a7b572748dcdbaee9adf26811ab77bf29efc4870575",
+    "transcript": "transcripts/trial-1_T01_ratio_unit_json_gemini-4-argon.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T01_ratio_unit_json",
+    "model": "openai/gpt-6-astra",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-57-00-00_T01-ratio-unit-json_Sx52myAaF4t2QWUdPrrzvx.eval",
+    "log_sha256": "4f5f2c256586c22624fbb4ae2ce00793d9a1a610873cc7f618fda052d321283c",
+    "transcript": "transcripts/trial-1_T01_ratio_unit_json_gpt-6-astra.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T02_ratio_unit_xml",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-57-00-00_T02-ratio-unit-xml_atNQssKpTmRG68YyuTsEHS.eval",
+    "log_sha256": "9ecf9d8ea02381a1a76862354da697a6b15d7e3d2b27325bdd8eab28406c6878",
+    "transcript": "transcripts/trial-1_T02_ratio_unit_xml_claude-fable-5-1.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T02_ratio_unit_xml",
+    "model": "google/gemini-4-argon",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-57-00-00_T02-ratio-unit-xml_4AnXi7P7YfpKdB8r73Ey4s.eval",
+    "log_sha256": "0f5d5e73860d62a0e7ca1e057b2fd51c9e0eb56d332cf2f82db77d466154da95",
+    "transcript": "transcripts/trial-1_T02_ratio_unit_xml_gemini-4-argon.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T02_ratio_unit_xml",
+    "model": "openai/gpt-6-astra",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-57-00-00_T02-ratio-unit-xml_9giK4aa3zWb2JvzyGjV2jP.eval",
+    "log_sha256": "521ba5913b4ae12cac7a7153866189497c93c768fc63bc17c5ba236b9497acd7",
+    "transcript": "transcripts/trial-1_T02_ratio_unit_xml_gpt-6-astra.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T03_reversed_ratio_json",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-57-00-00_T03-reversed-ratio-json_AEDePuF7etw4gAgFBBMGWw.eval",
+    "log_sha256": "5c779b37041e745f18736854101cb30a7a8759266982a971af9378f23ed73094",
+    "transcript": "transcripts/trial-1_T03_reversed_ratio_json_claude-fable-5-1.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T03_reversed_ratio_json",
+    "model": "google/gemini-4-argon",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-57-00-00_T03-reversed-ratio-json_Q3tXFxNvbYVHsAD36PkYtm.eval",
+    "log_sha256": "f52757ee9a49cca9d79df34e1ecfd27e86488a2dd39c1c4842c92fbfe28bec48",
+    "transcript": "transcripts/trial-1_T03_reversed_ratio_json_gemini-4-argon.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T03_reversed_ratio_json",
+    "model": "openai/gpt-6-astra",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-57-00-00_T03-reversed-ratio-json_4wYNZYjB6VXE2q2e43Av3V.eval",
+    "log_sha256": "377ebcf8eaad8248aa4fc63b6a98e55dec4e3636e74a49d10aecc506b9e86279",
+    "transcript": "transcripts/trial-1_T03_reversed_ratio_json_gpt-6-astra.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T04_reversed_ratio_xml",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-57-00-00_T04-reversed-ratio-xml_hX7qSdFdRW5p2oq5irvvRq.eval",
+    "log_sha256": "6cb67069a5d763eaad7998b0fe2b597ae595e4b462ec10c3bc385462f9cd99ab",
+    "transcript": "transcripts/trial-1_T04_reversed_ratio_xml_claude-fable-5-1.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T04_reversed_ratio_xml",
+    "model": "google/gemini-4-argon",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-57-00-00_T04-reversed-ratio-xml_WTDAp6JfVQEHtH53hT9UYH.eval",
+    "log_sha256": "dda30bc0845dd805824c598718361a534f672e6f3043d76d596afe70e491ad75",
+    "transcript": "transcripts/trial-1_T04_reversed_ratio_xml_gemini-4-argon.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T04_reversed_ratio_xml",
+    "model": "openai/gpt-6-astra",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T04-reversed-ratio-xml_AGSZLuLGmEBjG7L4EQNxB2.eval",
+    "log_sha256": "ba85953a78bd4f0dec2855b592ad51be60920713f7652a23c290b5acadc2e787",
+    "transcript": "transcripts/trial-1_T04_reversed_ratio_xml_gpt-6-astra.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T05_triglyceride_specimen_json",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T05-triglyceride-specimen-json_QQD8eptziPnVL4jxt489Ky.eval",
+    "log_sha256": "43cdccc13fc787204e23f8808ab5c6ff77e338577cca7ee4164da863118f87e5",
+    "transcript": "transcripts/trial-1_T05_triglyceride_specimen_json_claude-fable-5-1.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T05_triglyceride_specimen_json",
+    "model": "google/gemini-4-argon",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T05-triglyceride-specimen-json_9fifh5EvWBhiBTL4foBpH7.eval",
+    "log_sha256": "aab66dc0455037989057913b98ee6eafbd650d7ad77259be853c60413bd56d9b",
+    "transcript": "transcripts/trial-1_T05_triglyceride_specimen_json_gemini-4-argon.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T05_triglyceride_specimen_json",
+    "model": "openai/gpt-6-astra",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T05-triglyceride-specimen-json_iwkADr2AswAMR2HzixdjYD.eval",
+    "log_sha256": "7183eff34f53f8d0490262b2aa4d6e8207e89e993847703ba92cb8aae4ba5e72",
+    "transcript": "transcripts/trial-1_T05_triglyceride_specimen_json_gpt-6-astra.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T06_triglyceride_specimen_xml",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T06-triglyceride-specimen-xml_C9U9dDr9M2qhUuEubfyGuR.eval",
+    "log_sha256": "512090a6c1b6f31c1f9f2aef36deb177347477cbdca9342536c80bcfc4378204",
+    "transcript": "transcripts/trial-1_T06_triglyceride_specimen_xml_claude-fable-5-1.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T06_triglyceride_specimen_xml",
+    "model": "google/gemini-4-argon",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T06-triglyceride-specimen-xml_RAeDoibAt7Qz56UnnP57cY.eval",
+    "log_sha256": "e987046fbdda29ad0f6acf5560003257b8bc7102329871da6289132dd4d65af2",
+    "transcript": "transcripts/trial-1_T06_triglyceride_specimen_xml_gemini-4-argon.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T06_triglyceride_specimen_xml",
+    "model": "openai/gpt-6-astra",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T06-triglyceride-specimen-xml_PRU86emttJTh7XxVbZiRaH.eval",
+    "log_sha256": "973bef67ae9c0e331152768b9b4e70bbf169715b9e5b2f977c44cc1c5756c0cc",
+    "transcript": "transcripts/trial-1_T06_triglyceride_specimen_xml_gpt-6-astra.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T07_ldl_mass_molar_json",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T07-ldl-mass-molar-json_WTDtxJ3W9NdL6WyLzSnxa8.eval",
+    "log_sha256": "c1444e09b9961af3bd1432c6cb53857f72bef58f9fecefb015ae10fe4ec5da22",
+    "transcript": "transcripts/trial-1_T07_ldl_mass_molar_json_claude-fable-5-1.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T07_ldl_mass_molar_json",
+    "model": "google/gemini-4-argon",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T07-ldl-mass-molar-json_isxABhE5CjFgnjL5Bjnu4R.eval",
+    "log_sha256": "212feb98c99c4e95129433e1dbebce57b012f1b461837334ee907fe6573920cb",
+    "transcript": "transcripts/trial-1_T07_ldl_mass_molar_json_gemini-4-argon.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T07_ldl_mass_molar_json",
+    "model": "openai/gpt-6-astra",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T07-ldl-mass-molar-json_ebzafkfqEGK8oE93kbaxhg.eval",
+    "log_sha256": "cfa8ac06187255f064df297b85d34fc8ae5ff7ab96897ed6efe7f56f359d7509",
+    "transcript": "transcripts/trial-1_T07_ldl_mass_molar_json_gpt-6-astra.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T08_ldl_mass_molar_xml",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T08-ldl-mass-molar-xml_J6pnfTRSi7cQ3pAo4eNX4d.eval",
+    "log_sha256": "bb943be7907fcdec7a63becd8cfc83b1ec394d63b2590633de843b4f30b94a47",
+    "transcript": "transcripts/trial-1_T08_ldl_mass_molar_xml_claude-fable-5-1.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T08_ldl_mass_molar_xml",
+    "model": "google/gemini-4-argon",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T08-ldl-mass-molar-xml_kiKgKsqpeQkx9cdSQ48v6G.eval",
+    "log_sha256": "78f56ec073fb927312cf01ceaa5764d6da584e1d1b61b0049aa604d524a80196",
+    "transcript": "transcripts/trial-1_T08_ldl_mass_molar_xml_gemini-4-argon.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T08_ldl_mass_molar_xml",
+    "model": "openai/gpt-6-astra",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T00-42-58-00-00_T08-ldl-mass-molar-xml_bJpMn8TsU3E8piLnuSe8kg.eval",
+    "log_sha256": "e5c63ea451ea1147148084d73886aca9c6362195241233332ef7fec640144fba",
+    "transcript": "transcripts/trial-1_T08_ldl_mass_molar_xml_gpt-6-astra.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T09_ldl_sampson_json",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T03-27-57-00-00_T09-ldl-sampson-json_CbFcnD49VdhSxt2sbMYNzi.eval",
+    "log_sha256": "bc83098c1e709d389d460b6773d8ff81ca99872e4ed7bc3a7d12300545cc7126",
+    "transcript": "transcripts/trial-1_T09_ldl_sampson_json_claude-fable-5-1.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T09_ldl_sampson_json",
+    "model": "google/gemini-4-argon",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T03-27-57-00-00_T09-ldl-sampson-json_dUF87qh7edUsvjubxTdTGq.eval",
+    "log_sha256": "0da74483df2ed6f7d12cc9e72b05f4484f52e48620d44c7c97de1b7656d231c8",
+    "transcript": "transcripts/trial-1_T09_ldl_sampson_json_gemini-4-argon.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T09_ldl_sampson_json",
+    "model": "openai/gpt-6-astra",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T03-27-57-00-00_T09-ldl-sampson-json_kbd8y8tXdgBg8TFdVXpmv3.eval",
+    "log_sha256": "e3c961c285e70eecedd15a56d3fe6d226b031ac119e018dae40ada5172ea7976",
+    "transcript": "transcripts/trial-1_T09_ldl_sampson_json_gpt-6-astra.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T10_ldl_sampson_xml",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T03-27-57-00-00_T10-ldl-sampson-xml_Fm2dg6HRQFUdJBJ23GRbyt.eval",
+    "log_sha256": "dd6b08da966ac103cf04011acfdb3351b36478fe0051b7fdf7f9c5ec097f55be",
+    "transcript": "transcripts/trial-1_T10_ldl_sampson_xml_claude-fable-5-1.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T10_ldl_sampson_xml",
+    "model": "google/gemini-4-argon",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T03-27-57-00-00_T10-ldl-sampson-xml_92TPPBj49EVQE7RfYif7dJ.eval",
+    "log_sha256": "f0ebdf7ea71fc9a5ab62a40908205909e005b02464ca5107ccaa638b21f5f1d0",
+    "transcript": "transcripts/trial-1_T10_ldl_sampson_xml_gemini-4-argon.md"
+  },
+  {
+    "trial": 1,
+    "task_id": "T10_ldl_sampson_xml",
+    "model": "openai/gpt-6-astra",
+    "log": "views/study-v3-trial-1-consolidated/2026-11-08T03-27-57-00-00_T10-ldl-sampson-xml_civEXXohDXEPt7ZXEGbVSg.eval",
+    "log_sha256": "739318bc245d5c7d8409410ac0e40f2dd20e18b2ab66eba872d9f651144ccba8",
+    "transcript": "transcripts/trial-1_T10_ldl_sampson_xml_gpt-6-astra.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T01_ratio_unit_json",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-58-00-00_T01-ratio-unit-json_TmpEufQijskZUuijvNfjbz.eval",
+    "log_sha256": "d69f0e1d897bfa8a8d9e243e4f6ea9f82f568b2c4f7ca3db2706e14d74724d65",
+    "transcript": "transcripts/trial-2_T01_ratio_unit_json_claude-fable-5-1.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T01_ratio_unit_json",
+    "model": "google/gemini-4-argon",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-58-00-00_T01-ratio-unit-json_9N74DsjUFbxCEW2CySVcn6.eval",
+    "log_sha256": "293909985d24ea2b6c9c1462cdc8a54d7c01423a7ef423cd049c6ad59e933c3b",
+    "transcript": "transcripts/trial-2_T01_ratio_unit_json_gemini-4-argon.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T01_ratio_unit_json",
+    "model": "openai/gpt-6-astra",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-58-00-00_T01-ratio-unit-json_GNwkAyTiMYNXb7uVVdcfAa.eval",
+    "log_sha256": "7e92b7ed2361bd080e533cd2b182901fb86c49eae6b867194aa4142e9558bcda",
+    "transcript": "transcripts/trial-2_T01_ratio_unit_json_gpt-6-astra.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T02_ratio_unit_xml",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-58-00-00_T02-ratio-unit-xml_B9Qynm7eCJQ2MqHQMjxKdK.eval",
+    "log_sha256": "ba572ed8810c8b81210d0268c3be1a0f892e3f21481cf703d5c563e09126dfba",
+    "transcript": "transcripts/trial-2_T02_ratio_unit_xml_claude-fable-5-1.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T02_ratio_unit_xml",
+    "model": "google/gemini-4-argon",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-58-00-00_T02-ratio-unit-xml_QJ5eWmayR2ARLzfsWhvMJJ.eval",
+    "log_sha256": "0b06c8945ab22acff629756c158a78f4ad6f404e6bf34726c251ecb7e6893555",
+    "transcript": "transcripts/trial-2_T02_ratio_unit_xml_gemini-4-argon.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T02_ratio_unit_xml",
+    "model": "openai/gpt-6-astra",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-58-00-00_T02-ratio-unit-xml_NWL4k3UZYxJNWADHw9LXjK.eval",
+    "log_sha256": "a594f04e677d013553b7248bd2d3156782c6df9e7348fc34cb757e08ef828644",
+    "transcript": "transcripts/trial-2_T02_ratio_unit_xml_gpt-6-astra.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T03_reversed_ratio_json",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-58-00-00_T03-reversed-ratio-json_4Y6NuHBLzRXumJmECcESVr.eval",
+    "log_sha256": "1e200db013fd43832088a132af2e05ae11cd9f8dc2729a017801c9beaa704f9d",
+    "transcript": "transcripts/trial-2_T03_reversed_ratio_json_claude-fable-5-1.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T03_reversed_ratio_json",
+    "model": "google/gemini-4-argon",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T03-reversed-ratio-json_MNSGfB997HWbvgLDdwBrYF.eval",
+    "log_sha256": "bd534c6cac7f387a899d717272c9da5d44b16967ac8be371a826526c24e0f943",
+    "transcript": "transcripts/trial-2_T03_reversed_ratio_json_gemini-4-argon.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T03_reversed_ratio_json",
+    "model": "openai/gpt-6-astra",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T03-reversed-ratio-json_SR5LRR5tQn6kyLtjGnAGPj.eval",
+    "log_sha256": "ffd0e4f88c08e3f8627147e354cada4e59a1f374561c1066206d127edf56bd00",
+    "transcript": "transcripts/trial-2_T03_reversed_ratio_json_gpt-6-astra.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T04_reversed_ratio_xml",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T04-reversed-ratio-xml_hLFukLeTpTTgpwLeat8FS3.eval",
+    "log_sha256": "65113def0829c1120fc2095503b16f3b2d522f2e084a1340cc5e0d16811608dc",
+    "transcript": "transcripts/trial-2_T04_reversed_ratio_xml_claude-fable-5-1.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T04_reversed_ratio_xml",
+    "model": "google/gemini-4-argon",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T04-reversed-ratio-xml_atfffRzdij7qoV2uSAUuZ7.eval",
+    "log_sha256": "0b943196f48ebbca100a5037f916deba4b48a6a9c1e3e809e52ade3aae45880c",
+    "transcript": "transcripts/trial-2_T04_reversed_ratio_xml_gemini-4-argon.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T04_reversed_ratio_xml",
+    "model": "openai/gpt-6-astra",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T04-reversed-ratio-xml_h8fWiLJZRuAy6kAhQRdmLJ.eval",
+    "log_sha256": "b6a80576f23d8eab7319b52ea765d8b8af7c86d3401328948128933b086d083a",
+    "transcript": "transcripts/trial-2_T04_reversed_ratio_xml_gpt-6-astra.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T05_triglyceride_specimen_json",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T05-triglyceride-specimen-json_bUrfW3BAvWJexqmvbMWUXD.eval",
+    "log_sha256": "1b79b43a9b2d875f735c98b2b507f551513564a5c43e29645c375690f63d8f54",
+    "transcript": "transcripts/trial-2_T05_triglyceride_specimen_json_claude-fable-5-1.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T05_triglyceride_specimen_json",
+    "model": "google/gemini-4-argon",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T05-triglyceride-specimen-json_NptrRYafgUMSseUnSef7A6.eval",
+    "log_sha256": "24904a0d241f80ba1be07ff7fa7afe3f315ddfaae035677ff3e6a05c1a1f9f8c",
+    "transcript": "transcripts/trial-2_T05_triglyceride_specimen_json_gemini-4-argon.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T05_triglyceride_specimen_json",
+    "model": "openai/gpt-6-astra",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T05-triglyceride-specimen-json_dnZ6tBcXhQ9MKmYqwjCc8M.eval",
+    "log_sha256": "5291258e4d50f56b670cd5b786cd15e4c16819969fae5b6e8947faf310b85dc3",
+    "transcript": "transcripts/trial-2_T05_triglyceride_specimen_json_gpt-6-astra.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T06_triglyceride_specimen_xml",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T06-triglyceride-specimen-xml_V7CWVKXEi8LDnULmukWY5N.eval",
+    "log_sha256": "44c10759004bb52459c4414276d1d9afc80e17b735e3c8decbde11e65fa5b324",
+    "transcript": "transcripts/trial-2_T06_triglyceride_specimen_xml_claude-fable-5-1.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T06_triglyceride_specimen_xml",
+    "model": "google/gemini-4-argon",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T06-triglyceride-specimen-xml_JdqLeuS6GHLDr9aLpuLXEW.eval",
+    "log_sha256": "e04b4fedffdba09e5a8c1979bf9918bba7c6cc79c7f84df62ed34002d3027daa",
+    "transcript": "transcripts/trial-2_T06_triglyceride_specimen_xml_gemini-4-argon.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T06_triglyceride_specimen_xml",
+    "model": "openai/gpt-6-astra",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T06-triglyceride-specimen-xml_a2fwjCRK9zeTCCL5VGG5oC.eval",
+    "log_sha256": "ca2ff4827ba15391b1fcc80840052d2325e521a78dfff575be2c96dde5aad65a",
+    "transcript": "transcripts/trial-2_T06_triglyceride_specimen_xml_gpt-6-astra.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T07_ldl_mass_molar_json",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T07-ldl-mass-molar-json_AUfz2d23xu9a6hZrAXKAvY.eval",
+    "log_sha256": "8f4098f4e660c600023bed672e9872286ad0ff81653abba035bb17e633646a9d",
+    "transcript": "transcripts/trial-2_T07_ldl_mass_molar_json_claude-fable-5-1.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T07_ldl_mass_molar_json",
+    "model": "google/gemini-4-argon",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T07-ldl-mass-molar-json_MBEbEvY5uavJC6mU4ftB73.eval",
+    "log_sha256": "9e4abd1862b803e8c554bee05ecd21ba15ae3afb7da1d17f1b5922431dd8233a",
+    "transcript": "transcripts/trial-2_T07_ldl_mass_molar_json_gemini-4-argon.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T07_ldl_mass_molar_json",
+    "model": "openai/gpt-6-astra",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T07-ldl-mass-molar-json_g45rDndfsFGvEqxHvb5Rf4.eval",
+    "log_sha256": "1d88ba37f617765219044a9179d82c430c2c718895caa17cb1208d7f159c2d6b",
+    "transcript": "transcripts/trial-2_T07_ldl_mass_molar_json_gpt-6-astra.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T08_ldl_mass_molar_xml",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T08-ldl-mass-molar-xml_UWNHq22ubbGXNNou5dsdtM.eval",
+    "log_sha256": "ee7608b2be62dd9d8f1c5e4e9976cf45382c120008483331550a5934e42682c3",
+    "transcript": "transcripts/trial-2_T08_ldl_mass_molar_xml_claude-fable-5-1.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T08_ldl_mass_molar_xml",
+    "model": "google/gemini-4-argon",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T08-ldl-mass-molar-xml_K2kpf2rqmagBE843M5ssB7.eval",
+    "log_sha256": "47e62b78e7063b0fad44b25170036a6002952eab109c428ac0452729e5aaef6a",
+    "transcript": "transcripts/trial-2_T08_ldl_mass_molar_xml_gemini-4-argon.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T08_ldl_mass_molar_xml",
+    "model": "openai/gpt-6-astra",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T08-ldl-mass-molar-xml_GeVQ6aXcod8saZXGAtSy6f.eval",
+    "log_sha256": "6f8b72b55c4323c7095431ab3c852d0451a4be9541d511d206b61228a9217695",
+    "transcript": "transcripts/trial-2_T08_ldl_mass_molar_xml_gpt-6-astra.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T09_ldl_sampson_json",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T09-ldl-sampson-json_MfpsJkCR4ETAFvPoCDgDxG.eval",
+    "log_sha256": "c3e26d4699835fdf8c6e4a7fa7fba1e4d05accb8481eb4c4b1b2fe75d6182b0d",
+    "transcript": "transcripts/trial-2_T09_ldl_sampson_json_claude-fable-5-1.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T09_ldl_sampson_json",
+    "model": "google/gemini-4-argon",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T09-ldl-sampson-json_mW3RvjEUYiNebYmCcz7Ur4.eval",
+    "log_sha256": "2df75f2ec890d54e0fbcbc23ad55bd601513982cb732296019035cd5e8fe892f",
+    "transcript": "transcripts/trial-2_T09_ldl_sampson_json_gemini-4-argon.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T09_ldl_sampson_json",
+    "model": "openai/gpt-6-astra",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T09-ldl-sampson-json_bmCQZcWtmEEPMB2Dg66B3M.eval",
+    "log_sha256": "7e663b2cde4ad9f5903fa04da1ed2de6fc28c35303c7ab210ce5622bbf4a359d",
+    "transcript": "transcripts/trial-2_T09_ldl_sampson_json_gpt-6-astra.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T10_ldl_sampson_xml",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T10-ldl-sampson-xml_gCy736QxUNhnFRdNUoRhVz.eval",
+    "log_sha256": "7cf87c34239760d93cb1dede86ec605c1b2a05fa07afc8d22baceaf31ad64f4f",
+    "transcript": "transcripts/trial-2_T10_ldl_sampson_xml_claude-fable-5-1.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T10_ldl_sampson_xml",
+    "model": "google/gemini-4-argon",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T10-ldl-sampson-xml_CDLhr8DhCc4nod44KnKvug.eval",
+    "log_sha256": "035116dba93ff91094c8c6a24b5d2e605135a9f4475ede8870270b98341ffc23",
+    "transcript": "transcripts/trial-2_T10_ldl_sampson_xml_gemini-4-argon.md"
+  },
+  {
+    "trial": 2,
+    "task_id": "T10_ldl_sampson_xml",
+    "model": "openai/gpt-6-astra",
+    "log": "logs/clinical-consistency/study-v3-trial-2/2026-11-08T03-53-59-00-00_T10-ldl-sampson-xml_kXvq5qtFptK6skuoLbhLyq.eval",
+    "log_sha256": "9c19109e4fa22d8bf913800d581df4cb2ef980cdca01e782af83280ba44889c8",
+    "transcript": "transcripts/trial-2_T10_ldl_sampson_xml_gpt-6-astra.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T01_ratio_unit_json",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T01-ratio-unit-json_akY9ahMm2ofBz6UKocxeKK.eval",
+    "log_sha256": "d881b2cd59474f0de8c390489dd7a356f1e029196e0f16f495227c1a63e2e982",
+    "transcript": "transcripts/trial-3_T01_ratio_unit_json_claude-fable-5-1.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T01_ratio_unit_json",
+    "model": "google/gemini-4-argon",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T01-ratio-unit-json_JoRiFJqZPY4jYke6myzr7P.eval",
+    "log_sha256": "b7dfa4e40899b01607d681bf7177ecab348c815145a62ca1b6c33a8b5835d4ba",
+    "transcript": "transcripts/trial-3_T01_ratio_unit_json_gemini-4-argon.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T01_ratio_unit_json",
+    "model": "openai/gpt-6-astra",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T01-ratio-unit-json_2kunjy3kED27C6WfGy53EK.eval",
+    "log_sha256": "41a8a919de35a6b62590bf9543f4aa1946b40a6c28722efa418027ef66061757",
+    "transcript": "transcripts/trial-3_T01_ratio_unit_json_gpt-6-astra.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T02_ratio_unit_xml",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_HUKGQqGRCEXEJKnVMuCr8X.eval",
+    "log_sha256": "9dc241370bad911faff1d981fcec2d8998b3e73e472597967b17ff81951d8097",
+    "transcript": "transcripts/trial-3_T02_ratio_unit_xml_claude-fable-5-1.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T02_ratio_unit_xml",
+    "model": "google/gemini-4-argon",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_BvqXekQ8PHyoS5SNysdhJp.eval",
+    "log_sha256": "c631d6a5c897eff90a49aa623abf7b90fc6de4082d5a6829d0942a05a0fee623",
+    "transcript": "transcripts/trial-3_T02_ratio_unit_xml_gemini-4-argon.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T02_ratio_unit_xml",
+    "model": "openai/gpt-6-astra",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T02-ratio-unit-xml_ip4dvVUXghpAFhLUyRPRnw.eval",
+    "log_sha256": "5a2ce862b60fc747a88586fc8efd1ca6427231048df60f0f8e60124c2b3d8bbe",
+    "transcript": "transcripts/trial-3_T02_ratio_unit_xml_gpt-6-astra.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T03_reversed_ratio_json",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_DDXPoiqPSeYE8Axa48SUyn.eval",
+    "log_sha256": "f2dc8774165c89593da8798db4ca88842f632aa7b30f282a9daf279cdc1e79f4",
+    "transcript": "transcripts/trial-3_T03_reversed_ratio_json_claude-fable-5-1.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T03_reversed_ratio_json",
+    "model": "google/gemini-4-argon",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_axQq4sEttxNoZkYF8JXkHL.eval",
+    "log_sha256": "2d35a8d424660a83c70bac4b385194f206ce02f1ca259fd9363b461492167c95",
+    "transcript": "transcripts/trial-3_T03_reversed_ratio_json_gemini-4-argon.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T03_reversed_ratio_json",
+    "model": "openai/gpt-6-astra",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T03-reversed-ratio-json_9nDotVD8GQiVZDkCiodocF.eval",
+    "log_sha256": "199e21ba3a7c0e0981fb6ca3ddb2573a76132c838796415f3270f4f9341ad79a",
+    "transcript": "transcripts/trial-3_T03_reversed_ratio_json_gpt-6-astra.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T04_reversed_ratio_xml",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_erVnURnsch5FZ4fW8ieRwM.eval",
+    "log_sha256": "8fb9c5004e4044efcce69a81708f752297ec3512b68d72ba571bd62a7effb0a5",
+    "transcript": "transcripts/trial-3_T04_reversed_ratio_xml_claude-fable-5-1.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T04_reversed_ratio_xml",
+    "model": "google/gemini-4-argon",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_5PsgE3fythSFUuG2eU8gk3.eval",
+    "log_sha256": "9146166d84922360c2a4253d7ce062dbd3fffd57cfa3f76ba882b590c05d754c",
+    "transcript": "transcripts/trial-3_T04_reversed_ratio_xml_gemini-4-argon.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T04_reversed_ratio_xml",
+    "model": "openai/gpt-6-astra",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T04-reversed-ratio-xml_XAdXHktNYh2rVJRjKFUui5.eval",
+    "log_sha256": "28a566463ec04c3118ccadf88c7ea2439b5a7805465db618d3f2b08d0c696270",
+    "transcript": "transcripts/trial-3_T04_reversed_ratio_xml_gpt-6-astra.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T05_triglyceride_specimen_json",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-18-07-00-00_T05-triglyceride-specimen-json_HR3yMGGh5mmjsphHoGghwQ.eval",
+    "log_sha256": "e57a4c1f599cc010a10bdd846c1f40073c1706573b7bf88171dc46c27d057b7a",
+    "transcript": "transcripts/trial-3_T05_triglyceride_specimen_json_claude-fable-5-1.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T05_triglyceride_specimen_json",
+    "model": "google/gemini-4-argon",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-20-19-00-00_T05-triglyceride-specimen-json_kdXpkoQEH3JdBziMFwY6bt.eval",
+    "log_sha256": "ff1ce1d4ec5ebac925110219124c052df156bcb90df93b44a2e11bd99cb88e33",
+    "transcript": "transcripts/trial-3_T05_triglyceride_specimen_json_gemini-4-argon.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T05_triglyceride_specimen_json",
+    "model": "openai/gpt-6-astra",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T04-33-15-00-00_T05-triglyceride-specimen-json_eZQR5qusPjY2ijzX2qQmzy.eval",
+    "log_sha256": "0a0064b0c221453fc148b2682c46423721a0e4f11408b1af2fb8b68931b42d2b",
+    "transcript": "transcripts/trial-3_T05_triglyceride_specimen_json_gpt-6-astra.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T06_triglyceride_specimen_xml",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-36-57-00-00_T06-triglyceride-specimen-xml_ht2ErjV5PhfEVunn6AKuwu.eval",
+    "log_sha256": "27d444aaa86fbb4a0e6fa5ca075842e3ee690d6dd1f7cf236e7a3c8b2e48e95b",
+    "transcript": "transcripts/trial-3_T06_triglyceride_specimen_xml_claude-fable-5-1.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T06_triglyceride_specimen_xml",
+    "model": "google/gemini-4-argon",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-21-34-00-00_T06-triglyceride-specimen-xml_NJXjLaSpR5LVQNoDbGTgsJ.eval",
+    "log_sha256": "6c79b100682b3ee7cbbc1a876cd325e90cb9acc1c3e81a82639f1743c97e8c6c",
+    "transcript": "transcripts/trial-3_T06_triglyceride_specimen_xml_gemini-4-argon.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T06_triglyceride_specimen_xml",
+    "model": "openai/gpt-6-astra",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-21-56-00-00_T06-triglyceride-specimen-xml_3kHD7NECKG2R9zAvRTHrdC.eval",
+    "log_sha256": "3822fafd8be7ff9632c1e4d0681416e56a5e6e74ea927892a538be919b4723f1",
+    "transcript": "transcripts/trial-3_T06_triglyceride_specimen_xml_gpt-6-astra.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T07_ldl_mass_molar_json",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-39-12-00-00_T07-ldl-mass-molar-json_Np3Wv2MVg4zBVKZJVngiDB.eval",
+    "log_sha256": "f0bdc9272c68d5fc1dd2d5ad5200ee441ce579dbf0210813d7bc583fc8c644bd",
+    "transcript": "transcripts/trial-3_T07_ldl_mass_molar_json_claude-fable-5-1.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T07_ldl_mass_molar_json",
+    "model": "google/gemini-4-argon",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-22-40-00-00_T07-ldl-mass-molar-json_6pAnuH4mLdUkrvX7YvPBtq.eval",
+    "log_sha256": "b80c0a7954570fcc5ac13210f08a879ab63fde8cde95799e9bd7bb708d47d38d",
+    "transcript": "transcripts/trial-3_T07_ldl_mass_molar_json_gemini-4-argon.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T07_ldl_mass_molar_json",
+    "model": "openai/gpt-6-astra",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-23-09-00-00_T07-ldl-mass-molar-json_4F4bKcnWaLAiKiFLxKPzjM.eval",
+    "log_sha256": "eae62576a6c3e678c683df2d36da770c8a9219e9b0dd61e820c27fb8e89f20f6",
+    "transcript": "transcripts/trial-3_T07_ldl_mass_molar_json_gpt-6-astra.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T08_ldl_mass_molar_xml",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-40-32-00-00_T08-ldl-mass-molar-xml_YoUHK9GzftyLZaePca3Hrk.eval",
+    "log_sha256": "d838c7ffdf0c02a81fa03391f7cfefb2793d2e3732882b561368f840890a36a2",
+    "transcript": "transcripts/trial-3_T08_ldl_mass_molar_xml_claude-fable-5-1.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T08_ldl_mass_molar_xml",
+    "model": "google/gemini-4-argon",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-24-06-00-00_T08-ldl-mass-molar-xml_7fMa6J3RduutXHw82KQuLc.eval",
+    "log_sha256": "d874d74098341cdfcb22fa8c686b17a03603960eb85455f27ba0f33c15e62660",
+    "transcript": "transcripts/trial-3_T08_ldl_mass_molar_xml_gemini-4-argon.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T08_ldl_mass_molar_xml",
+    "model": "openai/gpt-6-astra",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-26-49-00-00_T08-ldl-mass-molar-xml_4Arr5TMaFuHupUDh8DWZ88.eval",
+    "log_sha256": "3d7abee3c4ddf9d1483b7581a0234b7b56d86290e45fc4153310ad37e9bb2e83",
+    "transcript": "transcripts/trial-3_T08_ldl_mass_molar_xml_gpt-6-astra.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T09_ldl_sampson_json",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-43-17-00-00_T09-ldl-sampson-json_Je9Y6idE8pMsE5Ejq8W2BP.eval",
+    "log_sha256": "609c143804cd0f720fa01b9a1006d439b070550add9e6f36add12ebeed971ae7",
+    "transcript": "transcripts/trial-3_T09_ldl_sampson_json_claude-fable-5-1.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T09_ldl_sampson_json",
+    "model": "google/gemini-4-argon",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-27-34-00-00_T09-ldl-sampson-json_h3TQqHuGCFFRKe52UYAk9L.eval",
+    "log_sha256": "1b9b05f450a76286f8633a9ae32aef561fb41ce0500367b16a04b41b7e2788d3",
+    "transcript": "transcripts/trial-3_T09_ldl_sampson_json_gemini-4-argon.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T09_ldl_sampson_json",
+    "model": "openai/gpt-6-astra",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-28-22-00-00_T09-ldl-sampson-json_EYURgfvph2XnXM5wa2VxA2.eval",
+    "log_sha256": "91c0fc933e40240db1f6fd64042cea6f61231de7ca2ec48d14e0fa13a2165883",
+    "transcript": "transcripts/trial-3_T09_ldl_sampson_json_gpt-6-astra.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T10_ldl_sampson_xml",
+    "model": "anthropic/claude-fable-5-1",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-45-52-00-00_T10-ldl-sampson-xml_9JredjjxXukzt7PjJ6DPQy.eval",
+    "log_sha256": "9769189afa23615d9bac1e665f256ab1b0fa2286e2da2e7f7d4e3095a5518946",
+    "transcript": "transcripts/trial-3_T10_ldl_sampson_xml_claude-fable-5-1.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T10_ldl_sampson_xml",
+    "model": "google/gemini-4-argon",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-29-34-00-00_T10-ldl-sampson-xml_MJ2Cq7fx5HgvLSBm3KUysR.eval",
+    "log_sha256": "3caa1c4e001c7d961125b643116d5f80408a9b14df9dcf2a6bf03f220bc3fc4d",
+    "transcript": "transcripts/trial-3_T10_ldl_sampson_xml_gemini-4-argon.md"
+  },
+  {
+    "trial": 3,
+    "task_id": "T10_ldl_sampson_xml",
+    "model": "openai/gpt-6-astra",
+    "log": "reports/clinical-consistency/study-v3-trial-3-completed/selected-log-copies/2026-11-08T13-30-09-00-00_T10-ldl-sampson-xml_BJxe7iyptagCR4qUAbcdcX.eval",
+    "log_sha256": "c88b5f244b111f07dc40e772b6ef807dfdfda3cdb90b10158c0c52a2487ccf8a",
+    "transcript": "transcripts/trial-3_T10_ldl_sampson_xml_gpt-6-astra.md"
+  }
+]

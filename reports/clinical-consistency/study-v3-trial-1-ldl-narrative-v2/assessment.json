@@ -1,0 +1,33 @@
+{
+  "run_group": "study-v3-trial-1-ldl-narrative-v2",
+  "condition": "ldl-narrative-v2",
+  "revised_from": "study-v3-trial-1",
+  "model_attempts": 6,
+  "successful_model_responses": 5,
+  "model_errors": 1,
+  "judge_calls": 3,
+  "valid_judge_responses": 2,
+  "judge_protocol_errors": 1,
+  "explanation_categories": {
+    "Correct": 2,
+    "No explanation provided": 2,
+    "Judge error": 1,
+    "Unassessed model error": 1
+  },
+  "outstanding": [
+    {
+      "task": "T10_ldl_sampson_xml",
+      "model": "anthropic/claude-fable-5-1",
+      "issue": "Anthropic insufficient credit; no model response"
+    },
+    {
+      "task": "T10_ldl_sampson_xml",
+      "model": "openai/gpt-6-astra",
+      "issue": "Existing model response; Grok grading returned invalid schema"
+    }
+  ],
+  "original_trial_1_unchanged": true,
+  "review_status": "pending_user_review",
+  "trial_2_started": false,
+  "action_quality_review": "human_expert_only_not_performed"
+}

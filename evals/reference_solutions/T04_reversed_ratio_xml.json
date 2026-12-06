@@ -1,0 +1,20 @@
+{
+  "findings": [
+    {
+      "resource_id": "b0187efd-5f9b-474d-87bc-efebf877449a",
+      "dimension": "representational",
+      "certainty": "supported",
+      "evidence": [
+        {
+          "path": "f:code[1]/f:coding[1]/f:code[1]/@value",
+          "value": "70200-1"
+        },
+        {
+          "path": "f:code[1]/f:coding[1]/f:display[1]/@value",
+          "value": "Cholesterol.total/Cholesterol in HDL [Molar ratio] in Serum or Plasma"
+        }
+      ],
+      "explanation": "70200-1 means HDL/total cholesterol, while the recorded display means total/HDL cholesterol, reversing numerator and denominator."
+    }
+  ]
+}

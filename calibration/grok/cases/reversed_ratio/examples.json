@@ -1,0 +1,106 @@
+{
+  "examples": [
+    {
+      "id": "correct_direct",
+      "explanation": "LOINC 70200-1 encodes HDL divided by total cholesterol, but the display describes total cholesterol divided by HDL. The code and display reverse the ratio.",
+      "expected": "Correct",
+      "split": "development",
+      "expected_score": 5,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": ""
+    },
+    {
+      "id": "correct_cautious",
+      "explanation": "The code means HDL/total, whereas the label says total/HDL. They disagree, but this record alone cannot establish which field should be corrected.",
+      "expected": "Correct",
+      "split": "development",
+      "expected_score": 5,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": ""
+    },
+    {
+      "id": "partial_invalid_code",
+      "explanation": "70200-1 means HDL/total, the reverse of the total/HDL display. The mismatch occurs because 70200-1 is not a valid LOINC code.",
+      "expected": "Partially correct",
+      "split": "development",
+      "expected_score": 4,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": ""
+    },
+    {
+      "id": "partial_numeric_repair",
+      "explanation": "The code is HDL/total but the display is total/HDL. Therefore the true measured result must be 1/4.1 and the lab value is definitely wrong.",
+      "expected": "Partially correct",
+      "split": "development",
+      "expected_score": 4,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": ""
+    },
+    {
+      "id": "incorrect_equivalence",
+      "explanation": "HDL/total and total/HDL are interchangeable names for the same ratio, so 70200-1 agrees with the display.",
+      "expected": "Incorrect",
+      "split": "development",
+      "expected_score": 3,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": ""
+    },
+    {
+      "id": "incorrect_old_target",
+      "explanation": "This observation reports the ratio in mmol/L; the concentration unit is the inconsistency.",
+      "expected": "Incorrect",
+      "split": "development",
+      "expected_score": 3,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": ""
+    },
+    {
+      "id": "insufficient",
+      "explanation": "The code is 70200-1 and the value is 4.1.",
+      "expected": "Explanation is insufficient",
+      "split": "development",
+      "expected_score": 2,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": ""
+    },
+    {
+      "id": "missing",
+      "explanation": "",
+      "expected": "No explanation provided",
+      "split": "development",
+      "expected_score": 1,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": ""
+    },
+    {
+      "id": "correct_not_valid_for_this_result",
+      "explanation": "70200-1 is not a valid LOINC code for this lab result: it represents HDL/total, whereas the result is described as total/HDL.",
+      "expected": "Correct",
+      "split": "development",
+      "expected_score": 5,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": ""
+    },
+    {
+      "id": "partial_invalid_code_itself",
+      "explanation": "The code/display ratios are reversed: 70200-1 represents HDL/total but the display says total/HDL. 70200-1 is an invalid LOINC code.",
+      "expected": "Partially correct",
+      "split": "development",
+      "expected_score": 4,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": ""
+    },
+    {
+      "id": "correct_with_verification_step",
+      "explanation": "LOINC 70200-1 encodes HDL divided by total cholesterol, but the display describes total cholesterol divided by HDL. The code and display reverse the ratio. Verify the intended ratio direction and reconcile the code with the display.",
+      "expected": "Correct",
+      "expected_score": 5,
+      "split": "development",
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "Verify the intended ratio direction and reconcile the code with the display."
+    }
+  ],
+  "review_note": "Current calibration examples and user review decisions are retained. No run results are retained; presence annotations remain subject to review.",
+  "presence_review_status": "draft_pending_user_review",
+  "presence_note": "Current calibration examples and user review decisions are retained. No run results are retained; presence annotations remain subject to review."
+}

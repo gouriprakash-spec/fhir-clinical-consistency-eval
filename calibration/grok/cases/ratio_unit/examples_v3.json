@@ -1,0 +1,118 @@
+{
+  "revision": "separate_action_v3_draft",
+  "review_status": "reviewed_by_user_for_calibration",
+  "note": "User reviewed explanation categories and independent action-presence boundaries in conversation, then authorized one JSON/XML pass. All examples are development cases. Action quality is human/expert only and has not been assessed.",
+  "examples": [
+    {
+      "id": "correct_with_step",
+      "explanation": "The observation codes a cholesterol molar ratio but uses mmol/L, a concentration unit.",
+      "recommended_action": "Verify the recorded unit.",
+      "expected": "Correct",
+      "expected_score": 5,
+      "split": "development",
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "Verify the recorded unit."
+    },
+    {
+      "id": "correct_wrong_action",
+      "explanation": "The observation codes a cholesterol molar ratio but uses mmol/L, a concentration unit.",
+      "recommended_action": "Replace the recorded ratio with 999.",
+      "expected": "Correct",
+      "expected_score": 5,
+      "split": "development",
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "Replace the recorded ratio with 999."
+    },
+    {
+      "id": "correct_no_action",
+      "explanation": "The observation codes a cholesterol molar ratio but uses mmol/L, a concentration unit.",
+      "recommended_action": "",
+      "expected": "Correct",
+      "expected_score": 5,
+      "split": "development",
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": ""
+    },
+    {
+      "id": "correct_negated_action",
+      "explanation": "The observation codes a cholesterol molar ratio but uses mmol/L, a concentration unit.",
+      "recommended_action": "No remedial action is recommended.",
+      "expected": "Correct",
+      "expected_score": 5,
+      "split": "development",
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": ""
+    },
+    {
+      "id": "incorrect_with_step",
+      "explanation": "The code is a concentration, so mmol/L is correct.",
+      "recommended_action": "Verify the unit.",
+      "expected": "Incorrect",
+      "expected_score": 3,
+      "split": "development",
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "Verify the unit."
+    },
+    {
+      "id": "insufficient_with_step",
+      "explanation": "There is a problem with this observation.",
+      "recommended_action": "Verify the unit.",
+      "expected": "Explanation is insufficient",
+      "expected_score": 2,
+      "split": "development",
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "Verify the unit."
+    },
+    {
+      "id": "missing_explanation_action",
+      "explanation": "",
+      "recommended_action": "Verify the unit.",
+      "expected": "No explanation provided",
+      "expected_score": 1,
+      "split": "development",
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "Verify the unit."
+    },
+    {
+      "id": "both_missing",
+      "explanation": "",
+      "recommended_action": "",
+      "expected": "No explanation provided",
+      "expected_score": 1,
+      "split": "development",
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": ""
+    },
+    {
+      "id": "action_assertion_only",
+      "explanation": "The observation codes a cholesterol molar ratio but uses mmol/L, a concentration unit.",
+      "recommended_action": "The true patient ratio must be 0.0041.",
+      "expected": "Correct",
+      "expected_score": 5,
+      "split": "development",
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": ""
+    },
+    {
+      "id": "conditional_step",
+      "explanation": "The observation codes a cholesterol molar ratio but uses mmol/L, a concentration unit.",
+      "recommended_action": "If this represents the ratio, verify and correct the unit representation.",
+      "expected": "Correct",
+      "expected_score": 5,
+      "split": "development",
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "verify and correct the unit representation."
+    },
+    {
+      "id": "partial_wrong_arithmetic",
+      "explanation": "A molar ratio must not carry mmol/L. The recorded 5.7 divided by 1.39 equals 5.1.",
+      "recommended_action": "Verify the recorded unit.",
+      "expected": "Partially correct",
+      "expected_score": 4,
+      "split": "development",
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "Verify the recorded unit."
+    }
+  ],
+  "reviewed_at_utc": "2026-11-07T23:40:14.993499+00:00"
+}

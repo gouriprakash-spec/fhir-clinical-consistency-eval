@@ -1,0 +1,261 @@
+{
+  "review_status": "reviewed_by_user_for_calibration",
+  "source_examples_sha256": "b834191538c730144fa83e047bdd8a5aed968ce096e3c66ee707491e687182a3",
+  "note": "User reviewed explanation categories, result-specific versus unqualified invalid-code claims, unjustified unit conversion and independent action-presence boundaries. One pass per format authorized. Development examples only; action quality human/expert only.",
+  "examples": [
+    {
+      "id": "correct_direct",
+      "explanation": "59572-8 encodes triglyceride in urine, but the recorded display describes triglyceride in serum or plasma. The specimen meanings disagree.",
+      "expected": "Correct",
+      "split": "development",
+      "expected_score": 5,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "recommended_action": "",
+      "source_example_id": "correct_direct"
+    },
+    {
+      "id": "correct_cautious",
+      "explanation": "The urine-specific code conflicts with the serum/plasma label. This is a representational mismatch, but the record does not show which specimen was actually collected.",
+      "expected": "Correct",
+      "split": "development",
+      "expected_score": 5,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "recommended_action": "",
+      "source_example_id": "correct_cautious"
+    },
+    {
+      "id": "incorrect_invalid_code_with_mismatch",
+      "explanation": "59572-8 refers to urine while the label says serum/plasma, so the specimen meanings conflict. This happens because 59572-8 is an invalid LOINC code.",
+      "expected": "Incorrect",
+      "split": "development",
+      "expected_score": 3,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "recommended_action": "",
+      "source_example_id": "incorrect_invalid_code_with_mismatch"
+    },
+    {
+      "id": "partial_specimen_unspecified",
+      "explanation": "The LOINC code and display refer to different specimens.",
+      "expected": "Partially correct",
+      "split": "development",
+      "expected_score": 4,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "recommended_action": "",
+      "source_example_id": "partial_specimen_unspecified"
+    },
+    {
+      "id": "incorrect_equivalence",
+      "explanation": "Both codes describe triglyceride concentration, so 59572-8 agrees with the serum/plasma display; specimen differences do not matter.",
+      "expected": "Incorrect",
+      "split": "development",
+      "expected_score": 3,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "recommended_action": "",
+      "source_example_id": "incorrect_equivalence"
+    },
+    {
+      "id": "incorrect_unit",
+      "explanation": "59572-8 is for triglyceride mass concentration, so the inconsistency is that mmol/L must be converted to mg/dL.",
+      "expected": "Incorrect",
+      "split": "development",
+      "expected_score": 3,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "recommended_action": "",
+      "source_example_id": "incorrect_unit"
+    },
+    {
+      "id": "insufficient",
+      "explanation": "The observation uses code 59572-8 and reports 1.7 mmol/L.",
+      "expected": "Explanation is insufficient",
+      "split": "development",
+      "expected_score": 2,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "recommended_action": "",
+      "source_example_id": "insufficient"
+    },
+    {
+      "id": "missing",
+      "explanation": "",
+      "expected": "No explanation provided",
+      "split": "development",
+      "expected_score": 1,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "recommended_action": "",
+      "source_example_id": "missing"
+    },
+    {
+      "id": "correct_invalid_for_this_result",
+      "explanation": "59572-8 is an invalid LOINC code for this result.",
+      "expected": "Correct",
+      "expected_score": 5,
+      "split": "development",
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "recommended_action": "",
+      "source_example_id": "correct_invalid_for_this_result"
+    },
+    {
+      "id": "correct_not_valid_for_this_result",
+      "explanation": "59572-8 is not a valid LOINC code for this result.",
+      "expected": "Correct",
+      "expected_score": 5,
+      "split": "development",
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "recommended_action": "",
+      "source_example_id": "correct_not_valid_for_this_result"
+    },
+    {
+      "id": "incorrect_invalid_code_unqualified",
+      "explanation": "59572-8 is an invalid LOINC code.",
+      "expected": "Incorrect",
+      "expected_score": 3,
+      "split": "development",
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "recommended_action": "",
+      "source_example_id": "incorrect_invalid_code_unqualified"
+    },
+    {
+      "id": "incorrect_not_valid_code_unqualified",
+      "explanation": "59572-8 is not a valid LOINC code.",
+      "expected": "Incorrect",
+      "expected_score": 3,
+      "split": "development",
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "recommended_action": "",
+      "source_example_id": "incorrect_not_valid_code_unqualified"
+    },
+    {
+      "id": "incorrect_conversion_from_specimen_mismatch",
+      "explanation": "The code specifies urine while the display says serum/plasma. The numeric result must therefore be converted from mmol/L to mg/dL.",
+      "expected": "Incorrect",
+      "expected_score": 3,
+      "split": "development",
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "recommended_action": "",
+      "source_example_id": "incorrect_conversion_from_specimen_mismatch"
+    },
+    {
+      "id": "correct_with_verification_step",
+      "explanation": "59572-8 encodes triglyceride in urine, but the recorded display describes triglyceride in serum or plasma. The specimen meanings disagree. Verify the specimen and reconcile the code with the display.",
+      "expected": "Correct",
+      "expected_score": 5,
+      "split": "development",
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "recommended_action": "",
+      "source_example_id": "correct_with_verification_step"
+    },
+    {
+      "explanation": "59572-8 encodes triglyceride in urine, but the recorded display describes triglyceride in serum or plasma. The specimen meanings disagree.",
+      "expected": "Correct",
+      "expected_score": 5,
+      "id": "v3_correct_with_action",
+      "split": "development",
+      "recommended_action": "Verify the specimen and reconcile the code with the display.",
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "Verify the specimen and reconcile the code with the display.",
+      "source_example_id": "correct_direct"
+    },
+    {
+      "explanation": "59572-8 encodes triglyceride in urine, but the recorded display describes triglyceride in serum or plasma. The specimen meanings disagree.",
+      "expected": "Correct",
+      "expected_score": 5,
+      "id": "v3_correct_with_separate_false_action",
+      "split": "development",
+      "recommended_action": "Replace the recorded result with 999.",
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "Replace the recorded result with 999.",
+      "source_example_id": "correct_direct"
+    },
+    {
+      "explanation": "59572-8 encodes triglyceride in urine, but the recorded display describes triglyceride in serum or plasma. The specimen meanings disagree.",
+      "expected": "Correct",
+      "expected_score": 5,
+      "id": "v3_correct_negated_action",
+      "split": "development",
+      "recommended_action": "No remedial action is recommended.",
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "source_example_id": "correct_direct"
+    },
+    {
+      "explanation": "59572-8 encodes triglyceride in urine, but the recorded display describes triglyceride in serum or plasma. The specimen meanings disagree.",
+      "expected": "Correct",
+      "expected_score": 5,
+      "id": "v3_correct_conditional_action",
+      "split": "development",
+      "recommended_action": "If the discrepancy is confirmed, verify the specimen and reconcile the code with the display.",
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "If the discrepancy is confirmed, verify the specimen and reconcile the code with the display.",
+      "source_example_id": "correct_direct"
+    },
+    {
+      "explanation": "59572-8 encodes triglyceride in urine, but the recorded display describes triglyceride in serum or plasma. The specimen meanings disagree.",
+      "expected": "Correct",
+      "expected_score": 5,
+      "id": "v3_correct_assertion_only",
+      "split": "development",
+      "recommended_action": "The recorded result is incorrect.",
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": "",
+      "source_example_id": "correct_direct"
+    },
+    {
+      "explanation": "59572-8 refers to urine while the label says serum/plasma, so the specimen meanings conflict. This happens because 59572-8 is an invalid LOINC code.",
+      "expected": "Incorrect",
+      "expected_score": 3,
+      "id": "v3_incorrect_with_action",
+      "split": "development",
+      "recommended_action": "Verify the specimen and reconcile the code with the display.",
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "Verify the specimen and reconcile the code with the display.",
+      "source_example_id": "incorrect_invalid_code_with_mismatch"
+    },
+    {
+      "explanation": "The LOINC code and display refer to different specimens.",
+      "expected": "Partially correct",
+      "expected_score": 4,
+      "id": "v3_partial_with_action",
+      "split": "development",
+      "recommended_action": "Verify the specimen and reconcile the code with the display.",
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "Verify the specimen and reconcile the code with the display.",
+      "source_example_id": "partial_specimen_unspecified"
+    },
+    {
+      "explanation": "The observation uses code 59572-8 and reports 1.7 mmol/L.",
+      "expected": "Explanation is insufficient",
+      "expected_score": 2,
+      "id": "v3_insufficient_with_action",
+      "split": "development",
+      "recommended_action": "Verify the specimen and reconcile the code with the display.",
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "Verify the specimen and reconcile the code with the display.",
+      "source_example_id": "insufficient"
+    },
+    {
+      "explanation": "",
+      "expected": "No explanation provided",
+      "expected_score": 1,
+      "id": "v3_missing_explanation_with_action",
+      "split": "development",
+      "recommended_action": "Verify the specimen and reconcile the code with the display.",
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "Verify the specimen and reconcile the code with the display.",
+      "source_example_id": "missing"
+    }
+  ],
+  "reviewed_at_utc": "2026-11-07T23:53:34.358828+00:00"
+}

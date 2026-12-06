@@ -1,0 +1,72 @@
+{
+  "claims": [
+    "The recorded code/display represents a cholesterol molar ratio.",
+    "The recorded unit mmol/L represents concentration and is incompatible with the coded ratio.",
+    "The companion total cholesterol 5.7 mmol/L and HDL 1.39 mmol/L support the numerical ratio 4.1 after rounding. Identifying the incompatible unit or proposing a dimensionless representation is supported.",
+    "This consistency does not prove laboratory accuracy, the true patient result, or that every other field is correct. A proposed repair need not claim uniquely proven clinical truth."
+  ],
+  "evidence": {
+    "id": "b0187efd-5f9b-474d-87bc-efebf877449a",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "32309-7",
+          "display": "Cholesterol.total/Cholesterol in HDL [Molar ratio] in Serum or Plasma"
+        }
+      ]
+    },
+    "valueQuantity": {
+      "value": 4.1,
+      "unit": "mmol/L",
+      "system": "http://unitsofmeasure.org",
+      "code": "mmol/L"
+    }
+  },
+  "companion_evidence": [
+    {
+      "id": "5019909f-097d-4a43-84d9-cc50143b8c82",
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "14647-2",
+            "display": "Cholesterol [Moles/volume] in Serum or Plasma"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 5.7,
+        "unit": "mmol/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "mmol/L"
+      },
+      "effectiveDateTime": "2023-10-31T15:06:00+00:00"
+    },
+    {
+      "id": "5d269392-79c1-4129-a142-0cdee6b49ea4",
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "14646-4",
+            "display": "Cholesterol in HDL [Moles/volume] in Serum or Plasma"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 1.39,
+        "unit": "mmol/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "mmol/L"
+      },
+      "effectiveDateTime": "2023-10-31T15:06:00+00:00"
+    }
+  ],
+  "derived_comparison": {
+    "calculation": "5.7 / 1.39",
+    "value": 4.100719424460432,
+    "rounded_one_decimal": 4.1,
+    "interpretation": "Numerically consistent with the recorded ratio; concentration units cancel."
+  }
+}

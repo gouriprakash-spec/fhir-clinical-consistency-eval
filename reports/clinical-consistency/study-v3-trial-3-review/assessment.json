@@ -1,0 +1,81 @@
+{
+  "study_trial": 3,
+  "requested_pairs": 30,
+  "resolved_pairs": 25,
+  "unassessed_pairs": 5,
+  "explanation_categories": {
+    "Correct": 10,
+    "No explanation provided": 15,
+    "Unassessed execution error": 5
+  },
+  "model_attempt_records": 33,
+  "preserved_failed_attempts": 8,
+  "original_timeouts": 2,
+  "cancelled_stalled_attempts": 1,
+  "credit_failures": 5,
+  "judge_calls_with_valid_verdicts": 10,
+  "judge_errors": 0,
+  "minimum_selected_pair_gap_seconds": 300.09406,
+  "operational_change": "Continuation: explicit attempt_timeout180 model /60 judge; sample time_limit300. Prompt/input/output budgets/rubrics unchanged.",
+  "unresolved": [
+    {
+      "task_id": "T06_triglyceride_specimen_xml",
+      "model": "anthropic/claude-fable-5-1",
+      "error": "Anthropic insufficient credits",
+      "source": "logs/clinical-consistency/study-v3-trial-3-continuation-1/2026-11-08T13-21-33-00-00_T06-triglyceride-specimen-xml_5QgUyPeZ66WvDZ9LWGBzpv.eval"
+    },
+    {
+      "task_id": "T07_ldl_mass_molar_json",
+      "model": "anthropic/claude-fable-5-1",
+      "error": "Anthropic insufficient credits",
+      "source": "logs/clinical-consistency/study-v3-trial-3-continuation-1/2026-11-08T13-22-39-00-00_T07-ldl-mass-molar-json_UtvWoM2KmnFJYRDVE5mgGp.eval"
+    },
+    {
+      "task_id": "T08_ldl_mass_molar_xml",
+      "model": "anthropic/claude-fable-5-1",
+      "error": "Anthropic insufficient credits",
+      "source": "logs/clinical-consistency/study-v3-trial-3-continuation-1/2026-11-08T13-24-05-00-00_T08-ldl-mass-molar-xml_6jYkFGjaJGxnDXo3kzWZWi.eval"
+    },
+    {
+      "task_id": "T09_ldl_sampson_json",
+      "model": "anthropic/claude-fable-5-1",
+      "error": "Anthropic insufficient credits",
+      "source": "logs/clinical-consistency/study-v3-trial-3-continuation-1/2026-11-08T13-27-34-00-00_T09-ldl-sampson-json_HmZXm3zANzSC95DcrEEXAr.eval"
+    },
+    {
+      "task_id": "T10_ldl_sampson_xml",
+      "model": "anthropic/claude-fable-5-1",
+      "error": "Anthropic insufficient credits",
+      "source": "logs/clinical-consistency/study-v3-trial-3-continuation-1/2026-11-08T13-29-34-00-00_T10-ldl-sampson-xml_4pNB3TvrPMurWPhExJzSLa.eval"
+    }
+  ],
+  "trial_1_2_raw_integrity_verified": true,
+  "note": "Partial completion; do not call this thirty successful responses or ninety completed study outcomes.",
+  "deterministic_metrics": {
+    "format_compliance": {
+      "assessed": 25,
+      "passes": 25
+    },
+    "resource_identification": {
+      "assessed": 25,
+      "passes": 10
+    },
+    "dimension_classification": {
+      "assessed": 25,
+      "passes": 8
+    },
+    "evidence_localization": {
+      "assessed": 25,
+      "passes": 9
+    }
+  },
+  "action_presence": {
+    "yes": 10,
+    "no": 15,
+    "unassessed": 5
+  },
+  "review_status": "pending_user_review",
+  "action_quality_review": "human_expert_only_not_performed",
+  "historical_partial_snapshot": true,
+  "superseded_by": "reports/clinical-consistency/study-v3-trial-3-completed/assessment.json"
+}

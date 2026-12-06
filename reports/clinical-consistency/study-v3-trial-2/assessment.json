@@ -1,0 +1,41 @@
+{
+  "run_group": "study-v3-trial-2",
+  "study_trial": 2,
+  "attempts": 30,
+  "successful_model_responses": 30,
+  "model_errors": 0,
+  "judge_calls": 12,
+  "judge_errors": 0,
+  "local_unmatched_target_results": 18,
+  "explanation_categories": {
+    "Correct": 12,
+    "No explanation provided": 18
+  },
+  "deterministic_passes": {
+    "format_compliance": 30,
+    "resource_identification": 12,
+    "dimension_classification": 9,
+    "evidence_localization": 9
+  },
+  "action_presence": {
+    "yes": 12,
+    "no": 18
+  },
+  "previous_review": "views/study-v3-trial-1-consolidated",
+  "ldl_input_revision": "ldl-narrative-v2",
+  "prior_log_integrity_verified": true,
+  "cross_run_gaps_verified": 30,
+  "minimum_observed_cross_run_gap_seconds": 2715,
+  "model_attempt_window_seconds": 2034,
+  "offline_tests_passed": 84,
+  "credits_before_trial_2_user_reported_usd": {
+    "Claude": 22.79,
+    "OpenAI": 25.0,
+    "Google": 21.98,
+    "Grok": 36.75
+  },
+  "billed_cost": null,
+  "review_status": "pending_user_review",
+  "action_quality_review": "human_expert_only_not_performed",
+  "trial_3_started": false
+}

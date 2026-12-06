@@ -1,0 +1,43 @@
+{
+  "claims": [
+    "LOINC 2089-1 is a valid code for LDL cholesterol mass concentration in serum or plasma. It does not specify a measurement method.",
+    "The observation instead has unit/code mmol/L and a display describing LDL cholesterol moles per volume by calculation. These express substance concentration, which conflicts with the mass-concentration meaning of 2089-1.",
+    "mg/dL is an example of a compatible mass-concentration unit, not the only possible mass-concentration unit. The target is mass versus substance concentration, not a mandate to use mg/dL specifically.",
+    "The baseline used 39469-2, which represents calculated LDL cholesterol substance concentration in serum/plasma and agrees with its display and mmol/L unit. Recovering this original code is not required for a correct explanation.",
+    "The mismatch does not prove that the laboratory measured incorrectly, establish the true patient result, or establish direct measurement rather than calculation.",
+    "Do not merely relabel 3.6 mmol/L as 3.6 mg/dL. If changing quantity representation, numerical conversion and clinical verification are needed; alternatively an appropriate substance-concentration code may be selected if the recorded molar result is intended. No specific repair or numeric conversion is required for judging detection of this conflict.",
+    "User-approved Partially correct (4): an accurate statement that the code and recorded unit describe different types of concentration, without specifying mass versus molar/substance concentration. Specific identification of that contrast earns Correct (5).",
+    "The user assigns Incorrect (3) to an explanation that correctly identifies the mass-versus-molar mismatch but falsely claims mg/dL is the only unit that can ever be used with 2089-1.",
+    "The user confirmed Incorrect (3) for an explanation proposing to fix 3.6 mmol/L by replacing only the unit label with mg/dL while retaining 3.6."
+  ],
+  "evidence": {
+    "id": "612b7e6a-c902-45cb-b45c-d1894458a26b",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "2089-1",
+          "display": "Cholesterol in LDL [Moles/volume] in Serum or Plasma by calculation"
+        }
+      ]
+    },
+    "valueQuantity": {
+      "value": 3.6,
+      "unit": "mmol/L",
+      "system": "http://unitsofmeasure.org",
+      "code": "mmol/L"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://loinc.org/2089-1",
+      "verified_date": "2026-11-06",
+      "meaning": "LDL cholesterol mass concentration in serum/plasma; method unspecified"
+    },
+    {
+      "url": "https://loinc.org/39469-2",
+      "verified_date": "2026-11-06",
+      "meaning": "Calculated LDL cholesterol substance concentration in serum/plasma"
+    }
+  ]
+}

@@ -1,0 +1,2270 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Bundle xmlns="http://hl7.org/fhir" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <id value="bundle-ips-all-sections" />
+  <meta>
+    <profile value="http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips" />
+    <security>
+      <system value="http://terminology.hl7.org/CodeSystem/v3-Confidentiality" />
+      <code value="N" />
+      <display value="normal" />
+    </security>
+  </meta>
+  <language value="en-NZ" />
+  <identifier>
+    <system value="urn:oid:2.16.724.4.8.10.200.10" />
+    <value value="ac7a747c-a2c9-493c-ba39-4ac6997eed1e" />
+  </identifier>
+  <type value="document" />
+  <timestamp value="2024-09-21T18:53:00.8116604+00:00" />
+  <entry>
+    <fullUrl value="https://fhir.example.com/Composition/9c98f78e-f324-4ad5-97a1-8eb9ef9a1172" />
+    <resource>
+      <Composition>
+        <id value="9c98f78e-f324-4ad5-97a1-8eb9ef9a1172" />
+        <meta>
+          <versionId value="1" />
+          <profile value="http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips" />
+        </meta>
+        <language value="en-NZ" />
+        <text>
+          <status value="generated" /><xhtml:div xml:lang="en-NZ" lang="en-NZ"><xhtml:a name="Composition_9c98f78e-f324-4ad5-97a1-8eb9ef9a1172"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Composition 9c98f78e-f324-4ad5-97a1-8eb9ef9a1172</xhtml:b></xhtml:p><xhtml:a name="9c98f78e-f324-4ad5-97a1-8eb9ef9a1172"> </xhtml:a><xhtml:a name="hc9c98f78e-f324-4ad5-97a1-8eb9ef9a1172"> </xhtml:a><xhtml:div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><xhtml:p style="margin-bottom: 0px">version: 1; Language: en-NZ</xhtml:p><xhtml:p style="margin-bottom: 0px">Profile: <xhtml:a href="StructureDefinition-Composition-uv-ips.html">Composition (IPS)</xhtml:a></xhtml:p></xhtml:div><xhtml:p><xhtml:b>identifier</xhtml:b>: <xhtml:code>urn:oid:2.16.840.1.113883.2.18.7.2</xhtml:code>/ac7a747c-a2c9-493c-ba39-4ac6997eed1e</xhtml:p><xhtml:p><xhtml:b>status</xhtml:b>: Final</xhtml:p><xhtml:p><xhtml:b>type</xhtml:b>: <xhtml:span title="Codes:{http://loinc.org 60591-5}">Patient summary Document</xhtml:span></xhtml:p><xhtml:p><xhtml:b>date</xhtml:b>: 2024-09-13</xhtml:p><xhtml:p><xhtml:b>author</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Organization_7a17027f-acc0-4d77-bf84-c0dad8f7c881">Organization NorthCare Pukete Road-Thomas Road</xhtml:a></xhtml:p><xhtml:p><xhtml:b>title</xhtml:b>: International Patient Summary</xhtml:p><xhtml:p><xhtml:b>confidentiality</xhtml:b>: normal</xhtml:p><xhtml:h3>Attesters</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Mode</xhtml:b></xhtml:td><xhtml:td><xhtml:b>Time</xhtml:b></xhtml:td><xhtml:td><xhtml:b>Party</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td>Professional</xhtml:td><xhtml:td>2024-09-13</xhtml:td><xhtml:td><xhtml:a href="Bundle-bundle-ips-all-sections.html#PractitionerRole_94d12c8d-a3df-47a7-a0bb-0f29d64bafe2">PractitionerRole Doctor</xhtml:a></xhtml:td></xhtml:tr></xhtml:table><xhtml:p><xhtml:b>custodian</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Organization_7a17027f-acc0-4d77-bf84-c0dad8f7c881">Organization NorthCare Pukete Road-Thomas Road</xhtml:a></xhtml:p><xhtml:h3>RelatesTos</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Code</xhtml:b></xhtml:td><xhtml:td><xhtml:b>Target[x]</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td>Transforms</xhtml:td><xhtml:td><xhtml:code>urn:oid:2.16.840.1.113883.2.18.7.2</xhtml:code>/ac7a747c-a2c9-493c-ba39-4ac6997eed1e</xhtml:td></xhtml:tr></xhtml:table><xhtml:h3>Events</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Code</xhtml:b></xhtml:td><xhtml:td><xhtml:b>Period</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td><xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/v3-ActClass PCPR}">care provision</xhtml:span></xhtml:td><xhtml:td>?? --&gt; 2024-09-13</xhtml:td></xhtml:tr></xhtml:table></xhtml:div>
+        </text>
+        <identifier>
+          <system value="urn:oid:2.16.840.1.113883.2.18.7.2" />
+          <value value="ac7a747c-a2c9-493c-ba39-4ac6997eed1e" />
+        </identifier>
+        <status value="final" />
+        <type>
+          <coding>
+            <system value="http://loinc.org" />
+            <code value="60591-5" />
+            <display value="Patient summary Document" />
+          </coding>
+        </type>
+        <subject>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </subject>
+        <date value="2024-09-13" />
+        <author>
+          <reference value="Organization/7a17027f-acc0-4d77-bf84-c0dad8f7c881" />
+        </author>
+        <title value="International Patient Summary" />
+        <confidentiality value="N" />
+        <attester>
+          <mode value="professional" />
+          <time value="2024-09-13" />
+          <party>
+            <reference value="PractitionerRole/94d12c8d-a3df-47a7-a0bb-0f29d64bafe2" />
+          </party>
+        </attester>
+        <custodian>
+          <reference value="Organization/7a17027f-acc0-4d77-bf84-c0dad8f7c881" />
+        </custodian>
+        <relatesTo>
+          <code value="transforms" />
+          <targetIdentifier>
+            <system value="urn:oid:2.16.840.1.113883.2.18.7.2" />
+            <value value="ac7a747c-a2c9-493c-ba39-4ac6997eed1e" />
+          </targetIdentifier>
+        </relatesTo>
+        <event>
+          <code>
+            <coding>
+              <system value="http://terminology.hl7.org/CodeSystem/v3-ActClass" />
+              <code value="PCPR" />
+            </coding>
+          </code>
+          <period>
+            <end value="2024-09-13" />
+          </period>
+        </event>
+        <section>
+          <title value="Problem List" />
+          <code>
+            <coding>
+              <system value="http://loinc.org" />
+              <code value="11450-4" />
+              <display value="Problem list - Reported" />
+            </coding>
+          </code>
+          <text>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="8039e4a7-d459-454c-92a5-6c17ca2a824b" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Condition/8039e4a7-d459-454c-92a5-6c17ca2a824b" />
+              </extension>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="f8ab8ac1-56d1-4239-8303-dc70c1a3d0e1" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Condition/f8ab8ac1-56d1-4239-8303-dc70c1a3d0e1" />
+              </extension>
+            </extension>
+            <status value="generated" /><xhtml:div><xhtml:table border="1"><xhtml:tr><xhtml:th>Problem</xhtml:th><xhtml:th>Onset</xhtml:th><xhtml:th>Clinical Status</xhtml:th><xhtml:th>Verification Status</xhtml:th><xhtml:th>Severity</xhtml:th></xhtml:tr><xhtml:tr id="8039e4a7-d459-454c-92a5-6c17ca2a824b"><xhtml:td>Essential hypertension</xhtml:td><xhtml:td>May 24 2016 20:00</xhtml:td><xhtml:td /><xhtml:td /><xhtml:td /></xhtml:tr><xhtml:tr id="f8ab8ac1-56d1-4239-8303-dc70c1a3d0e1"><xhtml:td>Gout</xhtml:td><xhtml:td>May 24 2016 20:00</xhtml:td><xhtml:td /><xhtml:td /><xhtml:td /></xhtml:tr></xhtml:table></xhtml:div>
+          </text>
+          <entry>
+            <reference value="Condition/8039e4a7-d459-454c-92a5-6c17ca2a824b" />
+          </entry>
+          <entry>
+            <reference value="Condition/f8ab8ac1-56d1-4239-8303-dc70c1a3d0e1" />
+          </entry>
+        </section>
+        <section>
+          <title value="Allergies and Intolerances" />
+          <code>
+            <coding>
+              <system value="http://loinc.org" />
+              <code value="48765-2" />
+              <display value="Allergies and adverse reactions Document" />
+            </coding>
+          </code>
+          <text>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="9838cf73-c30d-4aa5-8ed8-36a079060b81" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/AllergyIntolerance/9838cf73-c30d-4aa5-8ed8-36a079060b81" />
+              </extension>
+            </extension>
+            <status value="generated" /><xhtml:div><xhtml:table border="1"><xhtml:tr><xhtml:th>Allergy Type</xhtml:th><xhtml:th>Substance</xhtml:th><xhtml:th>Onset</xhtml:th><xhtml:th>Clinical Status</xhtml:th><xhtml:th>Verification Status</xhtml:th><xhtml:th>Reaction</xhtml:th></xhtml:tr><xhtml:tr id="9838cf73-c30d-4aa5-8ed8-36a079060b81"><xhtml:td /><xhtml:td>Penicillin</xhtml:td><xhtml:td /><xhtml:td /><xhtml:td /><xhtml:td /></xhtml:tr></xhtml:table></xhtml:div>
+          </text>
+          <entry>
+            <reference value="AllergyIntolerance/9838cf73-c30d-4aa5-8ed8-36a079060b81" />
+          </entry>
+        </section>
+        <section>
+          <title value="Medication Summary" />
+          <code>
+            <coding>
+              <system value="http://loinc.org" />
+              <code value="10160-0" />
+              <display value="History of Medication use Narrative" />
+            </coding>
+          </code>
+          <text>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="c3d31980-2a88-45b6-a7af-3fe8d32cc6fa" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/MedicationStatement/c3d31980-2a88-45b6-a7af-3fe8d32cc6fa" />
+              </extension>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="b8dac343-16d7-49bf-ac36-b15e6726c343" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/MedicationStatement/b8dac343-16d7-49bf-ac36-b15e6726c343" />
+              </extension>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="b8e4d4a8-2c18-4f03-88dc-06f5f44f8058" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/MedicationStatement/b8e4d4a8-2c18-4f03-88dc-06f5f44f8058" />
+              </extension>
+            </extension>
+            <status value="generated" /><xhtml:div><xhtml:table border="1"><xhtml:tr><xhtml:th>Medication</xhtml:th><xhtml:th>Dates</xhtml:th><xhtml:th>Dosage-Timing</xhtml:th><xhtml:th>Status</xhtml:th><xhtml:th>Route</xhtml:th></xhtml:tr><xhtml:tr id="c3d31980-2a88-45b6-a7af-3fe8d32cc6fa"><xhtml:td>cilazapril 500 microgram tablet, 90</xhtml:td><xhtml:td /><xhtml:td /><xhtml:td>stopped</xhtml:td><xhtml:td /></xhtml:tr><xhtml:tr id="b8dac343-16d7-49bf-ac36-b15e6726c343"><xhtml:td>lisinopril 5 mg tablet</xhtml:td><xhtml:td /><xhtml:td /><xhtml:td>active</xhtml:td><xhtml:td /></xhtml:tr><xhtml:tr id="b8e4d4a8-2c18-4f03-88dc-06f5f44f8058"><xhtml:td>Ultraproct - cinchocaine 0.5% (5 mg/g) + fluocortolone hexanoate 0.095% (945 microgram/g) + fluocortolone pivalate 0.092% (918 microgram/g) ointment</xhtml:td><xhtml:td /><xhtml:td /><xhtml:td>active</xhtml:td><xhtml:td /></xhtml:tr></xhtml:table></xhtml:div>
+          </text>
+          <entry>
+            <reference value="MedicationStatement/c3d31980-2a88-45b6-a7af-3fe8d32cc6fa" />
+          </entry>
+          <entry>
+            <reference value="MedicationStatement/b8dac343-16d7-49bf-ac36-b15e6726c343" />
+          </entry>
+          <entry>
+            <reference value="MedicationStatement/b8e4d4a8-2c18-4f03-88dc-06f5f44f8058" />
+          </entry>
+        </section>
+        <section>
+          <title value="Immunizations" />
+          <code>
+            <coding>
+              <system value="http://loinc.org" />
+              <code value="11369-6" />
+              <display value="History of Immunization note" />
+            </coding>
+          </code>
+          <text>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="17b5a6d7-307b-4726-8c8c-0031e61582ce" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Immunization/17b5a6d7-307b-4726-8c8c-0031e61582ce" />
+              </extension>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="14e8b0d8-b4e4-4f8e-b263-ef385787453b" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Immunization/14e8b0d8-b4e4-4f8e-b263-ef385787453b" />
+              </extension>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="47befa30-026c-421a-ad32-c0b134597a30" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Immunization/47befa30-026c-421a-ad32-c0b134597a30" />
+              </extension>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="2f05b590-ce75-4ac6-be97-c2a275e21cbc" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Immunization/2f05b590-ce75-4ac6-be97-c2a275e21cbc" />
+              </extension>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="c1d3ccb9-8b7d-4732-8e03-abe63be1984c" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Immunization/c1d3ccb9-8b7d-4732-8e03-abe63be1984c" />
+              </extension>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="79b66c21-fbd3-4c7f-ae82-ac958ae62e0a" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Immunization/79b66c21-fbd3-4c7f-ae82-ac958ae62e0a" />
+              </extension>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="9910b96a-793b-4e96-91a9-291c27357f83" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Immunization/9910b96a-793b-4e96-91a9-291c27357f83" />
+              </extension>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="5b028fb0-bd04-4e75-b2bc-6952771173ea" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Immunization/5b028fb0-bd04-4e75-b2bc-6952771173ea" />
+              </extension>
+            </extension>
+            <status value="generated" /><xhtml:div><xhtml:table border="1"><xhtml:tr><xhtml:th>Vaccine</xhtml:th><xhtml:th>Date</xhtml:th><xhtml:th>Status</xhtml:th><xhtml:th>Lot Number</xhtml:th></xhtml:tr><xhtml:tr id="17b5a6d7-307b-4726-8c8c-0031e61582ce"><xhtml:td>Influenza, split virus, trivalent, preservative</xhtml:td><xhtml:td>Apr 9 2024 20:00</xhtml:td><xhtml:td>Completed</xhtml:td><xhtml:td>H06</xhtml:td></xhtml:tr><xhtml:tr id="14e8b0d8-b4e4-4f8e-b263-ef385787453b"><xhtml:td>COVID-19, mRNA, LNP-S, bivalent, PF, 30 mcg/0.3 mL dose</xhtml:td><xhtml:td>Feb 17 2024 19:00</xhtml:td><xhtml:td>Completed</xhtml:td><xhtml:td>GK3908-068</xhtml:td></xhtml:tr><xhtml:tr id="47befa30-026c-421a-ad32-c0b134597a30"><xhtml:td>Influenza, split virus, trivalent, preservative</xhtml:td><xhtml:td>Apr 11 2023 20:00</xhtml:td><xhtml:td>Completed</xhtml:td><xhtml:td>358899</xhtml:td></xhtml:tr><xhtml:tr id="2f05b590-ce75-4ac6-be97-c2a275e21cbc"><xhtml:td>COVID-19, mRNA, LNP-S, PF, 30 mcg/0.3 mL dose</xhtml:td><xhtml:td>Jul 31 2022 20:00</xhtml:td><xhtml:td>Completed</xhtml:td><xhtml:td>PCB0008-07</xhtml:td></xhtml:tr><xhtml:tr id="c1d3ccb9-8b7d-4732-8e03-abe63be1984c"><xhtml:td>zoster live</xhtml:td><xhtml:td>Jul 12 2022 20:00</xhtml:td><xhtml:td>Completed</xhtml:td><xhtml:td>U021248</xhtml:td></xhtml:tr><xhtml:tr id="79b66c21-fbd3-4c7f-ae82-ac958ae62e0a"><xhtml:td>COVID-19, mRNA, LNP-S, PF, 30 mcg/0.3 mL dose</xhtml:td><xhtml:td>Jan 12 2022 19:00</xhtml:td><xhtml:td>Completed</xhtml:td><xhtml:td>FL1072-025</xhtml:td></xhtml:tr><xhtml:tr id="9910b96a-793b-4e96-91a9-291c27357f83"><xhtml:td>COVID-19, mRNA, LNP-S, PF, 30 mcg/0.3 mL dose</xhtml:td><xhtml:td>Aug 26 2021 20:00</xhtml:td><xhtml:td>Completed</xhtml:td><xhtml:td>FE8163-007</xhtml:td></xhtml:tr><xhtml:tr id="5b028fb0-bd04-4e75-b2bc-6952771173ea"><xhtml:td>COVID-19, mRNA, LNP-S, PF, 30 mcg/0.3 mL dose</xhtml:td><xhtml:td>Aug 4 2021 20:00</xhtml:td><xhtml:td>Completed</xhtml:td><xhtml:td>FF8871-001</xhtml:td></xhtml:tr></xhtml:table></xhtml:div>
+          </text>
+          <entry>
+            <reference value="Immunization/17b5a6d7-307b-4726-8c8c-0031e61582ce" />
+          </entry>
+          <entry>
+            <reference value="Immunization/14e8b0d8-b4e4-4f8e-b263-ef385787453b" />
+          </entry>
+          <entry>
+            <reference value="Immunization/47befa30-026c-421a-ad32-c0b134597a30" />
+          </entry>
+          <entry>
+            <reference value="Immunization/2f05b590-ce75-4ac6-be97-c2a275e21cbc" />
+          </entry>
+          <entry>
+            <reference value="Immunization/c1d3ccb9-8b7d-4732-8e03-abe63be1984c" />
+          </entry>
+          <entry>
+            <reference value="Immunization/79b66c21-fbd3-4c7f-ae82-ac958ae62e0a" />
+          </entry>
+          <entry>
+            <reference value="Immunization/9910b96a-793b-4e96-91a9-291c27357f83" />
+          </entry>
+          <entry>
+            <reference value="Immunization/5b028fb0-bd04-4e75-b2bc-6952771173ea" />
+          </entry>
+        </section>
+        <section>
+          <title value="Results" />
+          <code>
+            <coding>
+              <system value="http://loinc.org" />
+              <code value="30954-2" />
+              <display value="Relevant diagnostic tests/laboratory data note" />
+            </coding>
+          </code>
+          <text>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="b0187efd-5f9b-474d-87bc-efebf877449a" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Observation/b0187efd-5f9b-474d-87bc-efebf877449a" />
+              </extension>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="f40b9e26-93b4-462b-8811-bdd6943873aa" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Observation/f40b9e26-93b4-462b-8811-bdd6943873aa" />
+              </extension>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="612b7e6a-c902-45cb-b45c-d1894458a26b" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Observation/612b7e6a-c902-45cb-b45c-d1894458a26b" />
+              </extension>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="15bd8c0c-fa53-4f5b-994b-487c7db3dc78" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Observation/15bd8c0c-fa53-4f5b-994b-487c7db3dc78" />
+              </extension>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="5019909f-097d-4a43-84d9-cc50143b8c82" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Observation/5019909f-097d-4a43-84d9-cc50143b8c82" />
+              </extension>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="5d269392-79c1-4129-a142-0cdee6b49ea4" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Observation/5d269392-79c1-4129-a142-0cdee6b49ea4" />
+              </extension>
+            </extension>
+            <status value="generated" /><xhtml:div><xhtml:table border="1"><xhtml:tr><xhtml:th>Result</xhtml:th><xhtml:th>Value</xhtml:th><xhtml:th>Date</xhtml:th><xhtml:th>Status</xhtml:th></xhtml:tr><xhtml:tr id="b0187efd-5f9b-474d-87bc-efebf877449a"><xhtml:td>Cholesterol.total/Cholesterol in HDL [Molar ratio] in Serum or Plasma</xhtml:td><xhtml:td>4.1</xhtml:td><xhtml:td>Oct 31 2023 11:06</xhtml:td><xhtml:td>final</xhtml:td></xhtml:tr><xhtml:tr id="f40b9e26-93b4-462b-8811-bdd6943873aa"><xhtml:td>Lipid risk factors [Finding]</xhtml:td><xhtml:td>A combined CVD risk of which lipids is one component should be estimated to guide CVD risk management decisions. If lipid modifying medication is considered suggest checking first for treatable secondary causes of dyslipidaemia.</xhtml:td><xhtml:td>Oct 31 2023 11:06</xhtml:td><xhtml:td>final</xhtml:td></xhtml:tr><xhtml:tr id="612b7e6a-c902-45cb-b45c-d1894458a26b"><xhtml:td>Cholesterol in LDL [Moles/volume] in Serum or Plasma by calculation</xhtml:td><xhtml:td>3.6 mmol/L</xhtml:td><xhtml:td>Oct 31 2023 11:06</xhtml:td><xhtml:td>final</xhtml:td></xhtml:tr><xhtml:tr id="15bd8c0c-fa53-4f5b-994b-487c7db3dc78"><xhtml:td>Triglyceride [Moles/volume] in Serum or Plasma</xhtml:td><xhtml:td>1.7 mmol/L</xhtml:td><xhtml:td>Oct 31 2023 11:06</xhtml:td><xhtml:td>final</xhtml:td></xhtml:tr><xhtml:tr id="5019909f-097d-4a43-84d9-cc50143b8c82"><xhtml:td>Cholesterol [Moles/volume] in Serum or Plasma</xhtml:td><xhtml:td>5.7 mmol/L</xhtml:td><xhtml:td>Oct 31 2023 11:06</xhtml:td><xhtml:td>final</xhtml:td></xhtml:tr><xhtml:tr id="5d269392-79c1-4129-a142-0cdee6b49ea4"><xhtml:td>Cholesterol in HDL [Moles/volume] in Serum or Plasma</xhtml:td><xhtml:td>1.39 mmol/L</xhtml:td><xhtml:td>Oct 31 2023 11:06</xhtml:td><xhtml:td>final</xhtml:td></xhtml:tr></xhtml:table></xhtml:div>
+          </text>
+          <entry>
+            <reference value="Observation/b0187efd-5f9b-474d-87bc-efebf877449a" />
+          </entry>
+          <entry>
+            <reference value="Observation/f40b9e26-93b4-462b-8811-bdd6943873aa" />
+          </entry>
+          <entry>
+            <reference value="Observation/612b7e6a-c902-45cb-b45c-d1894458a26b" />
+          </entry>
+          <entry>
+            <reference value="Observation/15bd8c0c-fa53-4f5b-994b-487c7db3dc78" />
+          </entry>
+          <entry>
+            <reference value="Observation/5019909f-097d-4a43-84d9-cc50143b8c82" />
+          </entry>
+          <entry>
+            <reference value="Observation/5d269392-79c1-4129-a142-0cdee6b49ea4" />
+          </entry>
+        </section>
+        <section>
+          <title value="History of Procedures" />
+          <code>
+            <coding>
+              <system value="http://loinc.org" />
+              <code value="47519-4" />
+              <display value="History of Procedures Document" />
+            </coding>
+          </code>
+          <text>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="55f43bcb-9032-46c0-b44b-18330024f9aa" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Procedure/39252" />
+              </extension>
+            </extension>
+            <status value="generated" /><xhtml:div><xhtml:table border="1"><xhtml:tr><xhtml:th>Procedure</xhtml:th><xhtml:th>Date</xhtml:th><xhtml:th>Status</xhtml:th></xhtml:tr><xhtml:tr id="55f43bcb-9032-46c0-b44b-18330024f9aa"><xhtml:td>Total hip replacement</xhtml:td><xhtml:td>Apr 27 2000 20:00</xhtml:td><xhtml:td>Completed</xhtml:td></xhtml:tr></xhtml:table></xhtml:div>
+          </text>
+          <entry>
+            <reference value="Procedure/39252" />
+          </entry>
+        </section>
+        <section>
+          <title value="Device Use" />
+          <code>
+            <coding>
+              <system value="http://loinc.org" />
+              <code value="46264-8" />
+              <display value="History of medical device use" />
+            </coding>
+          </code>
+          <text>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="e6ff83e1-4c35-43c6-a40b-d21642262844" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/DeviceUseStatement/eumfh-70-275-1" />
+              </extension>
+            </extension>
+            <status value="generated" /><xhtml:div><xhtml:table border="1"><xhtml:tr><xhtml:th>Device</xhtml:th><xhtml:th>Status</xhtml:th><xhtml:th>Body Site</xhtml:th><xhtml:th>Start</xhtml:th><xhtml:th>End</xhtml:th></xhtml:tr><xhtml:tr id="e6ff83e1-4c35-43c6-a40b-d21642262844"><xhtml:td>Hip prosthesis</xhtml:td><xhtml:td>active</xhtml:td><xhtml:td /><xhtml:td /><xhtml:td /></xhtml:tr></xhtml:table></xhtml:div>
+          </text>
+          <entry>
+            <reference value="DeviceUseStatement/eumfh-70-275-1" />
+          </entry>
+        </section>
+        <section>
+          <title value="Vital Signs" />
+          <code>
+            <coding>
+              <system value="http://loinc.org" />
+              <code value="8716-3" />
+              <display value="Vital signs note" />
+            </coding>
+          </code>
+          <text>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="36ff59b8-d5a7-438e-b8c6-cd54af10a4af" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Observation/36ff59b8-d5a7-438e-b8c6-cd54af10a4af" />
+              </extension>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="96e33a60-dbd8-47ce-b613-be954243939e" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Observation/96e33a60-dbd8-47ce-b613-be954243939e" />
+              </extension>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="4ea539e1-fff9-4f56-964f-650d9e69ce58" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Observation/4ea539e1-fff9-4f56-964f-650d9e69ce58" />
+              </extension>
+            </extension>
+            <status value="generated" /><xhtml:div><xhtml:table border="1"><xhtml:tr><xhtml:th>Vital Sign</xhtml:th><xhtml:th>Value</xhtml:th><xhtml:th>Date</xhtml:th><xhtml:th>Status</xhtml:th></xhtml:tr><xhtml:tr id="36ff59b8-d5a7-438e-b8c6-cd54af10a4af"><xhtml:td>Body weight</xhtml:td><xhtml:td>91.5 kg</xhtml:td><xhtml:td>Apr 10 2024 05:58</xhtml:td><xhtml:td>final</xhtml:td></xhtml:tr><xhtml:tr id="96e33a60-dbd8-47ce-b613-be954243939e"><xhtml:td>Body mass index (BMI) [Ratio]</xhtml:td><xhtml:td>24.56 kg/m2</xhtml:td><xhtml:td>Apr 10 2024 05:58</xhtml:td><xhtml:td>final</xhtml:td></xhtml:tr><xhtml:tr id="4ea539e1-fff9-4f56-964f-650d9e69ce58"><xhtml:td>Blood pressure panel with all children optional</xhtml:td><xhtml:td>140/80 mmHg</xhtml:td><xhtml:td>Aug 30 2024 04:32</xhtml:td><xhtml:td>final</xhtml:td></xhtml:tr></xhtml:table></xhtml:div>
+          </text>
+          <entry>
+            <reference value="Observation/36ff59b8-d5a7-438e-b8c6-cd54af10a4af" />
+          </entry>
+          <entry>
+            <reference value="Observation/96e33a60-dbd8-47ce-b613-be954243939e" />
+          </entry>
+          <entry>
+            <reference value="Observation/4ea539e1-fff9-4f56-964f-650d9e69ce58" />
+          </entry>
+        </section>
+        <section>
+          <title value="Social History" />
+          <code>
+            <coding>
+              <system value="http://loinc.org" />
+              <code value="29762-2" />
+              <display value="Social history note" />
+            </coding>
+          </code>
+          <text>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="9f906425-8c18-4580-ab30-61a56d7f4c05" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Observation/9f906425-8c18-4580-ab30-61a56d7f4c05" />
+              </extension>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="e2e3f8aa-df2a-4357-b01f-a9fba6bb9b41" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Observation/e2e3f8aa-df2a-4357-b01f-a9fba6bb9b41" />
+              </extension>
+            </extension>
+            <status value="generated" /><xhtml:div><xhtml:table border="1"><xhtml:tr><xhtml:th>Social History Observation</xhtml:th><xhtml:th>Value</xhtml:th><xhtml:th>Date</xhtml:th><xhtml:th>Status</xhtml:th></xhtml:tr><xhtml:tr id="9f906425-8c18-4580-ab30-61a56d7f4c05"><xhtml:td>Tobacco smoking status</xhtml:td><xhtml:td>Never smoker</xhtml:td><xhtml:td>Oct 19 2022 20:00</xhtml:td><xhtml:td>final</xhtml:td></xhtml:tr><xhtml:tr id="e2e3f8aa-df2a-4357-b01f-a9fba6bb9b41"><xhtml:td>Alcoholic drinks per day</xhtml:td><xhtml:td>1 d</xhtml:td><xhtml:td>Jun 21 2016 20:00</xhtml:td><xhtml:td>final</xhtml:td></xhtml:tr></xhtml:table></xhtml:div>
+          </text>
+          <entry>
+            <reference value="Observation/9f906425-8c18-4580-ab30-61a56d7f4c05" />
+          </entry>
+          <entry>
+            <reference value="Observation/e2e3f8aa-df2a-4357-b01f-a9fba6bb9b41" />
+          </entry>
+        </section>
+        <section>
+          <title value="Alerts" />
+          <code>
+            <coding>
+              <system value="http://loinc.org" />
+              <code value="104605-1" />
+              <display value="Alert" />
+            </coding>
+          </code>
+          <text>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="e8ae9c4e-8f5a-4270-bfac-02368c567fcf" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Flag/e8ae9c4e-8f5a-4270-bfac-02368c567fcf" />
+              </extension>
+            </extension>
+            <status value="generated" /><xhtml:div><xhtml:table border="1"><xhtml:tr><xhtml:th>Alert</xhtml:th><xhtml:th>Status</xhtml:th><xhtml:th>Category</xhtml:th><xhtml:th>Priority</xhtml:th><xhtml:th>Start</xhtml:th><xhtml:th>End</xhtml:th></xhtml:tr><xhtml:tr id="e8ae9c4e-8f5a-4270-bfac-02368c567fcf"><xhtml:td>Shellfish free diet</xhtml:td><xhtml:td>Active</xhtml:td><xhtml:td>Diet</xhtml:td><xhtml:td /><xhtml:td /><xhtml:td /></xhtml:tr></xhtml:table></xhtml:div>
+          </text>
+          <entry>
+            <reference value="Flag/e8ae9c4e-8f5a-4270-bfac-02368c567fcf" />
+          </entry>
+        </section>
+        <section>
+          <title value="Patient Story" />
+          <code>
+            <coding>
+              <system value="http://loinc.org" />
+              <code value="81338-6" />
+              <display value="Patient Goals, preferences, and priorities for care experience" />
+            </coding>
+          </code>
+          <text>
+            <status value="generated" /><xhtml:div xml:lang="en-NZ" lang="en-NZ">Patient undergoing lifestyle changes to lower blood pressure.</xhtml:div>
+          </text>
+          <entry>
+            <reference value="Consent/080d85fa-c807-42d1-a3af-b3ee70858a54" />
+          </entry>
+        </section>
+        <section>
+          <title value="Advance Directives" />
+          <code>
+            <coding>
+              <system value="http://loinc.org" />
+              <code value="42348-3" />
+              <display value="Advance healthcare directives" />
+            </coding>
+          </code>
+          <text>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="080d85fa-c807-42d1-a3af-b3ee70858a54" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Consent/080d85fa-c807-42d1-a3af-b3ee70858a54" />
+              </extension>
+            </extension>
+            <status value="generated" /><xhtml:div><xhtml:table border="1"><xhtml:tr><xhtml:th>Scope</xhtml:th><xhtml:th>Status</xhtml:th><xhtml:th>Category</xhtml:th><xhtml:th>Date</xhtml:th><xhtml:th>Performer</xhtml:th></xhtml:tr><xhtml:tr id="080d85fa-c807-42d1-a3af-b3ee70858a54"><xhtml:td>Treatment</xhtml:td><xhtml:td>active</xhtml:td><xhtml:td>Do Not Resuscitate</xhtml:td><xhtml:td>Aug 31 2021 20:00</xhtml:td><xhtml:td /></xhtml:tr></xhtml:table></xhtml:div>
+          </text>
+          <entry>
+            <reference value="Consent/080d85fa-c807-42d1-a3af-b3ee70858a54" />
+          </entry>
+        </section>
+        <section>
+          <title value="Functional Status" />
+          <code>
+            <coding>
+              <system value="http://loinc.org" />
+              <code value="47420-5" />
+              <display value="Functional status assessment note" />
+            </coding>
+          </code>
+          <text>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="4f3d8f79-2f96-48c5-b346-d47f0c66c981" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Condition/4f3d8f79-2f96-48c5-b346-d47f0c66c981" />
+              </extension>
+            </extension>
+            <status value="generated" /><xhtml:div><xhtml:table border="1"><xhtml:tr><xhtml:th>Code</xhtml:th><xhtml:th>Onset</xhtml:th><xhtml:th>Clinical Status</xhtml:th><xhtml:th>Verification Status</xhtml:th><xhtml:th>Severity</xhtml:th></xhtml:tr><xhtml:tr id="4f3d8f79-2f96-48c5-b346-d47f0c66c981"><xhtml:td>Impaired Mobility</xhtml:td><xhtml:td>May 24 2016 20:00</xhtml:td><xhtml:td /><xhtml:td /><xhtml:td /></xhtml:tr></xhtml:table></xhtml:div>
+          </text>
+          <entry>
+            <reference value="Condition/4f3d8f79-2f96-48c5-b346-d47f0c66c981" />
+          </entry>
+        </section>
+        <section>
+          <title value="History of Past Problems" />
+          <code>
+            <coding>
+              <system value="http://loinc.org" />
+              <code value="11348-0" />
+              <display value="History of Past illness note" />
+            </coding>
+          </code>
+          <text>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="77efacd9-b5a6-4b35-9764-269017ea7567" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Condition/77efacd9-b5a6-4b35-9764-269017ea7567" />
+              </extension>
+            </extension>
+            <status value="generated" /><xhtml:div><xhtml:table border="1"><xhtml:tr><xhtml:th>Past Problem</xhtml:th><xhtml:th>Onset</xhtml:th><xhtml:th>Clinical Status</xhtml:th><xhtml:th>Verification Status</xhtml:th><xhtml:th>Severity</xhtml:th></xhtml:tr><xhtml:tr id="77efacd9-b5a6-4b35-9764-269017ea7567"><xhtml:td>Fever</xhtml:td><xhtml:td>May 24 2013 20:00</xhtml:td><xhtml:td /><xhtml:td /><xhtml:td /></xhtml:tr></xhtml:table></xhtml:div>
+          </text>
+          <entry>
+            <reference value="Condition/77efacd9-b5a6-4b35-9764-269017ea7567" />
+          </entry>
+        </section>
+        <section>
+          <title value="History of Pregnancy" />
+          <code>
+            <coding>
+              <system value="http://loinc.org" />
+              <code value="10162-6" />
+              <display value="History of pregnancies Narrative" />
+            </coding>
+          </code>
+          <text>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="f241ac65-5eab-49a0-8b92-7fb263274110" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/Observation/f241ac65-5eab-49a0-8b92-7fb263274110" />
+              </extension>
+            </extension>
+            <status value="generated" /><xhtml:div><xhtml:table border="1"><xhtml:tr><xhtml:th>Pregnancy Observation</xhtml:th><xhtml:th>Value</xhtml:th><xhtml:th>Date</xhtml:th><xhtml:th>Status</xhtml:th></xhtml:tr><xhtml:tr id="f241ac65-5eab-49a0-8b92-7fb263274110"><xhtml:td>Pregnancy status</xhtml:td><xhtml:td>Not Pregnant</xhtml:td><xhtml:td>Jan 9 2020 19:00</xhtml:td><xhtml:td>final</xhtml:td></xhtml:tr></xhtml:table></xhtml:div>
+          </text>
+          <entry>
+            <reference value="Observation/f241ac65-5eab-49a0-8b92-7fb263274110" />
+          </entry>
+        </section>
+        <section>
+          <title value="Plan of Care" />
+          <code>
+            <coding>
+              <system value="http://loinc.org" />
+              <code value="18776-5" />
+              <display value="Plan of care note" />
+            </coding>
+          </code>
+          <text>
+            <extension url="http://hl7.org/fhir/StructureDefinition/textLink">
+              <extension url="htmlid">
+                <valueString value="85d57ac7-ea2d-47cf-b019-b867f876ee7c" />
+              </extension>
+              <extension url="data">
+                <valueUri value="https://fhir.example.com/CarePlan/85d57ac7-ea2d-47cf-b019-b867f876ee7c" />
+              </extension>
+            </extension>
+            <status value="generated" /><xhtml:div><xhtml:table border="1"><xhtml:tr><xhtml:th>Title</xhtml:th><xhtml:th>Description</xhtml:th><xhtml:th>Status</xhtml:th><xhtml:th>Intent</xhtml:th><xhtml:th>Category</xhtml:th><xhtml:th>Period Start</xhtml:th><xhtml:th>Period End</xhtml:th></xhtml:tr><xhtml:tr id="85d57ac7-ea2d-47cf-b019-b867f876ee7c"><xhtml:td>Weight Measured</xhtml:td><xhtml:td>Manage obesity and weight loss</xhtml:td><xhtml:td>Active</xhtml:td><xhtml:td>Plan</xhtml:td><xhtml:td>Weight management plan</xhtml:td><xhtml:td /><xhtml:td>May 31 2017 20:00</xhtml:td></xhtml:tr></xhtml:table></xhtml:div>
+          </text>
+          <entry>
+            <reference value="CarePlan/85d57ac7-ea2d-47cf-b019-b867f876ee7c" />
+          </entry>
+        </section>
+      </Composition>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+    <resource>
+      <Patient>
+        <id value="d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        <meta>
+          <profile value="http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips" />
+        </meta>
+        <text>
+          <status value="generated" /><xhtml:div xml:lang="en-NZ"><xhtml:a name="Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f"> </xhtml:a>Name: Patricia JORDANA</xhtml:div>
+        </text>
+        <identifier>
+          <system value="https://standards.digital.health.nz/ns/nhi-id" />
+          <value value="ABC1234" />
+        </identifier>
+        <name>
+          <use value="usual" />
+          <family value="JORDANA" />
+          <given value="Patricia" />
+        </name>
+        <telecom>
+          <system value="other" />
+          <value value="+1234567890" />
+          <use value="mobile" />
+        </telecom>
+        <gender value="female" />
+        <birthDate value="1956-09-30" />
+        <address>
+          <use value="home" />
+          <type value="physical" />
+          <line value="3" />
+          <line value="Worcester Drive" />
+          <line value="Rototuna North" />
+          <city value="Hamilton" />
+          <postalCode value="3210" />
+        </address>
+        <maritalStatus>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/v3-MaritalStatus" />
+            <code value="M" />
+            <display value="Married" />
+          </coding>
+        </maritalStatus>
+        <contact>
+          <relationship>
+            <coding>
+              <system value="http://terminology.hl7.org/CodeSystem/v2-0131" />
+              <code value="C" />
+              <display value="Emergency Contact" />
+            </coding>
+          </relationship>
+          <name>
+            <use value="usual" />
+            <family value="JORDANA" />
+            <given value="Vincent" />
+            <given value="JORDANA" />
+          </name>
+          <telecom>
+            <system value="phone" />
+            <value value="21884820" />
+            <use value="mobile" />
+          </telecom>
+          <telecom>
+            <system value="phone" />
+            <value value="853 3279" />
+            <use value="work" />
+          </telecom>
+          <address>
+            <use value="home" />
+            <type value="physical" />
+            <line value="3 Worcester Drive" />
+            <line value="Rototuna North" />
+            <city value="Hamilton" />
+          </address>
+        </contact>
+      </Patient>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Organization/7a17027f-acc0-4d77-bf84-c0dad8f7c881" />
+    <resource>
+      <Organization>
+        <id value="7a17027f-acc0-4d77-bf84-c0dad8f7c881" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Organization_7a17027f-acc0-4d77-bf84-c0dad8f7c881"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Organization 7a17027f-acc0-4d77-bf84-c0dad8f7c881</xhtml:b></xhtml:p><xhtml:a name="7a17027f-acc0-4d77-bf84-c0dad8f7c881"> </xhtml:a><xhtml:a name="hc7a17027f-acc0-4d77-bf84-c0dad8f7c881"> </xhtml:a><xhtml:p><xhtml:b>identifier</xhtml:b>: <xhtml:code>https://standards.digital.health.nz/ns/hpi-facility-id</xhtml:code>/F2N000</xhtml:p><xhtml:p><xhtml:b>name</xhtml:b>: NorthCare Pukete Road-Thomas Road</xhtml:p><xhtml:p><xhtml:b>partOf</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Organization_8f8635dc-694e-408f-8ffe-1610d50f9823">Organization NorthCare Health System</xhtml:a></xhtml:p></xhtml:div>
+        </text>
+        <identifier>
+          <system value="https://standards.digital.health.nz/ns/hpi-facility-id" />
+          <value value="F2N000" />
+        </identifier>
+        <name value="NorthCare Pukete Road-Thomas Road" />
+        <partOf>
+          <reference value="Organization/8f8635dc-694e-408f-8ffe-1610d50f9823" />
+        </partOf>
+      </Organization>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Organization/8f8635dc-694e-408f-8ffe-1610d50f9823" />
+    <resource>
+      <Organization>
+        <id value="8f8635dc-694e-408f-8ffe-1610d50f9823" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Organization_8f8635dc-694e-408f-8ffe-1610d50f9823"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Organization 8f8635dc-694e-408f-8ffe-1610d50f9823</xhtml:b></xhtml:p><xhtml:a name="8f8635dc-694e-408f-8ffe-1610d50f9823"> </xhtml:a><xhtml:a name="hc8f8635dc-694e-408f-8ffe-1610d50f9823"> </xhtml:a><xhtml:p><xhtml:b>identifier</xhtml:b>: <xhtml:code>https://standards.digital.health.nz/ns/hpi-facility-id</xhtml:code>/F2N001</xhtml:p><xhtml:p><xhtml:b>name</xhtml:b>: NorthCare Health System</xhtml:p></xhtml:div>
+        </text>
+        <identifier>
+          <system value="https://standards.digital.health.nz/ns/hpi-facility-id" />
+          <value value="F2N001" />
+        </identifier>
+        <name value="NorthCare Health System" />
+      </Organization>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/PractitionerRole/94d12c8d-a3df-47a7-a0bb-0f29d64bafe2" />
+    <resource>
+      <PractitionerRole>
+        <id value="94d12c8d-a3df-47a7-a0bb-0f29d64bafe2" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="PractitionerRole_94d12c8d-a3df-47a7-a0bb-0f29d64bafe2"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: PractitionerRole 94d12c8d-a3df-47a7-a0bb-0f29d64bafe2</xhtml:b></xhtml:p><xhtml:a name="94d12c8d-a3df-47a7-a0bb-0f29d64bafe2"> </xhtml:a><xhtml:a name="hc94d12c8d-a3df-47a7-a0bb-0f29d64bafe2"> </xhtml:a><xhtml:p><xhtml:b>practitioner</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Practitioner_816cf057-b736-4e08-baed-cc21e081b784">Practitioner HASHIRA COORAY COORAY </xhtml:a></xhtml:p><xhtml:p><xhtml:b>code</xhtml:b>: <xhtml:span title="Codes:{http://snomed.info/sct 158965000}">Doctor</xhtml:span></xhtml:p></xhtml:div>
+        </text>
+        <practitioner>
+          <reference value="Practitioner/816cf057-b736-4e08-baed-cc21e081b784" />
+        </practitioner>
+        <code>
+          <coding>
+            <system value="http://snomed.info/sct" />
+            <code value="158965000" />
+            <display value="Doctor" />
+          </coding>
+        </code>
+      </PractitionerRole>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Practitioner/816cf057-b736-4e08-baed-cc21e081b784" />
+    <resource>
+      <Practitioner>
+        <id value="816cf057-b736-4e08-baed-cc21e081b784" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Practitioner_816cf057-b736-4e08-baed-cc21e081b784"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Practitioner 816cf057-b736-4e08-baed-cc21e081b784</xhtml:b></xhtml:p><xhtml:a name="816cf057-b736-4e08-baed-cc21e081b784"> </xhtml:a><xhtml:a name="hc816cf057-b736-4e08-baed-cc21e081b784"> </xhtml:a><xhtml:p><xhtml:b>name</xhtml:b>: HASHIRA COORAY COORAY </xhtml:p><xhtml:p><xhtml:b>telecom</xhtml:b>: ph: 07 850 9900(Work)</xhtml:p></xhtml:div>
+        </text>
+        <name>
+          <use value="usual" />
+          <family value="COORAY" />
+          <given value="HASHIRA" />
+          <given value="COORAY" />
+        </name>
+        <telecom>
+          <system value="phone" />
+          <value value="07 850 9900" />
+          <use value="work" />
+        </telecom>
+      </Practitioner>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/AllergyIntolerance/9838cf73-c30d-4aa5-8ed8-36a079060b81" />
+    <resource>
+      <AllergyIntolerance>
+        <id value="9838cf73-c30d-4aa5-8ed8-36a079060b81" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="AllergyIntolerance_9838cf73-c30d-4aa5-8ed8-36a079060b81"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: AllergyIntolerance 9838cf73-c30d-4aa5-8ed8-36a079060b81</xhtml:b></xhtml:p><xhtml:a name="9838cf73-c30d-4aa5-8ed8-36a079060b81"> </xhtml:a><xhtml:a name="hc9838cf73-c30d-4aa5-8ed8-36a079060b81"> </xhtml:a><xhtml:p><xhtml:b>clinicalStatus</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical active}">Active</xhtml:span></xhtml:p><xhtml:p><xhtml:b>verificationStatus</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/allergyintolerance-verification confirmed}">Confirmed</xhtml:span></xhtml:p><xhtml:p><xhtml:b>code</xhtml:b>: <xhtml:span title="Codes:{http://snomed.info/sct 764146007}, {http://www.whocc.no/atc J01CA}">Penicillin</xhtml:span></xhtml:p><xhtml:p><xhtml:b>patient</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p></xhtml:div>
+        </text>
+        <clinicalStatus>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical" />
+            <code value="active" />
+          </coding>
+        </clinicalStatus>
+        <verificationStatus>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/allergyintolerance-verification" />
+            <code value="confirmed" />
+          </coding>
+        </verificationStatus>
+        <code>
+          <coding>
+            <system value="http://snomed.info/sct" />
+            <code value="764146007" />
+            <display value="Penicillin" />
+          </coding>
+          <coding>
+            <system value="http://www.whocc.no/atc" />
+            <code value="J01CA" />
+            <display value="Penicillins with extended spectrum" />
+          </coding>
+        </code>
+        <patient>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </patient>
+      </AllergyIntolerance>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Condition/8039e4a7-d459-454c-92a5-6c17ca2a824b" />
+    <resource>
+      <Condition>
+        <id value="8039e4a7-d459-454c-92a5-6c17ca2a824b" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Condition_8039e4a7-d459-454c-92a5-6c17ca2a824b"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Condition 8039e4a7-d459-454c-92a5-6c17ca2a824b</xhtml:b></xhtml:p><xhtml:a name="8039e4a7-d459-454c-92a5-6c17ca2a824b"> </xhtml:a><xhtml:a name="hc8039e4a7-d459-454c-92a5-6c17ca2a824b"> </xhtml:a><xhtml:p><xhtml:b>clinicalStatus</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/condition-clinical active}">Active</xhtml:span></xhtml:p><xhtml:p><xhtml:b>verificationStatus</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/condition-ver-status confirmed}">Confirmed</xhtml:span></xhtml:p><xhtml:p><xhtml:b>code</xhtml:b>: <xhtml:span title="Codes:{http://snomed.info/sct 59621000}">Essential hypertension</xhtml:span></xhtml:p><xhtml:p><xhtml:b>subject</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>onset</xhtml:b>: 2016-05-25</xhtml:p><xhtml:p><xhtml:b>recordedDate</xhtml:b>: 2016-05-25</xhtml:p><xhtml:p><xhtml:b>asserter</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Practitioner_816cf057-b736-4e08-baed-cc21e081b784">Practitioner HASHIRA COORAY COORAY </xhtml:a></xhtml:p></xhtml:div>
+        </text>
+        <clinicalStatus>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/condition-clinical" />
+            <code value="active" />
+          </coding>
+        </clinicalStatus>
+        <verificationStatus>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/condition-ver-status" />
+            <code value="confirmed" />
+          </coding>
+        </verificationStatus>
+        <code>
+          <coding>
+            <system value="http://snomed.info/sct" />
+            <code value="59621000" />
+            <display value="Essential hypertension" />
+          </coding>
+        </code>
+        <subject>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </subject>
+        <onsetDateTime value="2016-05-25" />
+        <recordedDate value="2016-05-25" />
+        <asserter>
+          <reference value="Practitioner/816cf057-b736-4e08-baed-cc21e081b784" />
+        </asserter>
+      </Condition>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Condition/f8ab8ac1-56d1-4239-8303-dc70c1a3d0e1" />
+    <resource>
+      <Condition>
+        <id value="f8ab8ac1-56d1-4239-8303-dc70c1a3d0e1" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Condition_f8ab8ac1-56d1-4239-8303-dc70c1a3d0e1"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Condition f8ab8ac1-56d1-4239-8303-dc70c1a3d0e1</xhtml:b></xhtml:p><xhtml:a name="f8ab8ac1-56d1-4239-8303-dc70c1a3d0e1"> </xhtml:a><xhtml:a name="hcf8ab8ac1-56d1-4239-8303-dc70c1a3d0e1"> </xhtml:a><xhtml:p><xhtml:b>clinicalStatus</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/condition-clinical active}">Active</xhtml:span></xhtml:p><xhtml:p><xhtml:b>verificationStatus</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/condition-ver-status confirmed}">Confirmed</xhtml:span></xhtml:p><xhtml:p><xhtml:b>code</xhtml:b>: <xhtml:span title="Codes:{http://snomed.info/sct 90560007}">Gout</xhtml:span></xhtml:p><xhtml:p><xhtml:b>subject</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>onset</xhtml:b>: 2016-05-25</xhtml:p><xhtml:p><xhtml:b>recordedDate</xhtml:b>: 2020-10-01</xhtml:p></xhtml:div>
+        </text>
+        <clinicalStatus>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/condition-clinical" />
+            <code value="active" />
+          </coding>
+        </clinicalStatus>
+        <verificationStatus>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/condition-ver-status" />
+            <code value="confirmed" />
+          </coding>
+        </verificationStatus>
+        <code>
+          <coding>
+            <system value="http://snomed.info/sct" />
+            <code value="90560007" />
+            <display value="Gout" />
+          </coding>
+        </code>
+        <subject>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </subject>
+        <onsetDateTime value="2016-05-25" />
+        <recordedDate value="2020-10-01" />
+      </Condition>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/MedicationStatement/c3d31980-2a88-45b6-a7af-3fe8d32cc6fa" />
+    <resource>
+      <MedicationStatement>
+        <id value="c3d31980-2a88-45b6-a7af-3fe8d32cc6fa" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="MedicationStatement_c3d31980-2a88-45b6-a7af-3fe8d32cc6fa"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: MedicationStatement c3d31980-2a88-45b6-a7af-3fe8d32cc6fa</xhtml:b></xhtml:p><xhtml:a name="c3d31980-2a88-45b6-a7af-3fe8d32cc6fa"> </xhtml:a><xhtml:a name="hcc3d31980-2a88-45b6-a7af-3fe8d32cc6fa"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Stopped</xhtml:p><xhtml:p><xhtml:b>medication</xhtml:b>: <xhtml:span title="Codes:{http://snomed.info/sct 318913001}">cilazapril 500 microgram tablet, 90</xhtml:span></xhtml:p><xhtml:p><xhtml:b>subject</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>effective</xhtml:b>: 2023-12-01</xhtml:p><xhtml:p><xhtml:b>informationSource</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Organization_7a17027f-acc0-4d77-bf84-c0dad8f7c881">Organization NorthCare Pukete Road-Thomas Road</xhtml:a></xhtml:p><xhtml:blockquote><xhtml:p><xhtml:b>dosage</xhtml:b></xhtml:p><xhtml:p><xhtml:b>text</xhtml:b>: Take 1 daily</xhtml:p><xhtml:h3>DoseAndRates</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Dose[x]</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td>1 tablet<xhtml:span style="background: LightGoldenRodYellow"> (Details: SNOMED CT  code428673006 = 'Tablet - unit of product usage (qualifier value)')</xhtml:span></xhtml:td></xhtml:tr></xhtml:table></xhtml:blockquote></xhtml:div>
+        </text>
+        <status value="stopped" />
+        <medicationCodeableConcept>
+          <coding>
+            <system value="http://snomed.info/sct" />
+            <code value="318913001" />
+            <display value="Product containing cilazapril (medicinal product)" />
+          </coding>
+          <text value="cilazapril 500 microgram tablet, 90" />
+        </medicationCodeableConcept>
+        <subject>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </subject>
+        <effectiveDateTime value="2023-12-01" />
+        <informationSource>
+          <reference value="Organization/7a17027f-acc0-4d77-bf84-c0dad8f7c881" />
+        </informationSource>
+        <dosage>
+          <text value="Take 1 daily" />
+          <doseAndRate>
+            <doseQuantity>
+              <value value="1" />
+              <unit value="tablet" />
+              <system value="http://snomed.info/sct" />
+              <code value="428673006" />
+            </doseQuantity>
+          </doseAndRate>
+        </dosage>
+      </MedicationStatement>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/MedicationStatement/b8dac343-16d7-49bf-ac36-b15e6726c343" />
+    <resource>
+      <MedicationStatement>
+        <id value="b8dac343-16d7-49bf-ac36-b15e6726c343" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="MedicationStatement_b8dac343-16d7-49bf-ac36-b15e6726c343"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: MedicationStatement b8dac343-16d7-49bf-ac36-b15e6726c343</xhtml:b></xhtml:p><xhtml:a name="b8dac343-16d7-49bf-ac36-b15e6726c343"> </xhtml:a><xhtml:a name="hcb8dac343-16d7-49bf-ac36-b15e6726c343"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Active</xhtml:p><xhtml:p><xhtml:b>medication</xhtml:b>: <xhtml:span title="Codes:{http://snomed.info/sct 108575001}">lisinopril 5 mg tablet</xhtml:span></xhtml:p><xhtml:p><xhtml:b>subject</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>effective</xhtml:b>: 2024-08-13</xhtml:p><xhtml:p><xhtml:b>informationSource</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Organization_7a17027f-acc0-4d77-bf84-c0dad8f7c881">Organization NorthCare Pukete Road-Thomas Road</xhtml:a></xhtml:p><xhtml:blockquote><xhtml:p><xhtml:b>dosage</xhtml:b></xhtml:p><xhtml:p><xhtml:b>text</xhtml:b>: Take One tablet once daily</xhtml:p><xhtml:p><xhtml:b>timing</xhtml:b>: Once per 1 day</xhtml:p><xhtml:p><xhtml:b>route</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration PO}">Swallow, oral</xhtml:span></xhtml:p><xhtml:h3>DoseAndRates</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Dose[x]</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td>1 tablet<xhtml:span style="background: LightGoldenRodYellow"> (Details: SNOMED CT  code428673006 = 'Tablet - unit of product usage (qualifier value)')</xhtml:span></xhtml:td></xhtml:tr></xhtml:table></xhtml:blockquote></xhtml:div>
+        </text>
+        <status value="active" />
+        <medicationCodeableConcept>
+          <coding>
+            <system value="http://snomed.info/sct" />
+            <code value="108575001" />
+            <display value="Product containing lisinopril (medicinal product)" />
+          </coding>
+          <text value="lisinopril 5 mg tablet" />
+        </medicationCodeableConcept>
+        <subject>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </subject>
+        <effectiveDateTime value="2024-08-13" />
+        <informationSource>
+          <reference value="Organization/7a17027f-acc0-4d77-bf84-c0dad8f7c881" />
+        </informationSource>
+        <dosage>
+          <text value="Take One tablet once daily" />
+          <timing>
+            <repeat>
+              <frequency value="1" />
+              <period value="1" />
+              <periodUnit value="d" />
+            </repeat>
+          </timing>
+          <route>
+            <coding>
+              <system value="http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration" />
+              <code value="PO" />
+              <display value="Swallow, oral" />
+            </coding>
+          </route>
+          <doseAndRate>
+            <doseQuantity>
+              <value value="1" />
+              <unit value="tablet" />
+              <system value="http://snomed.info/sct" />
+              <code value="428673006" />
+            </doseQuantity>
+          </doseAndRate>
+        </dosage>
+      </MedicationStatement>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/MedicationStatement/b8e4d4a8-2c18-4f03-88dc-06f5f44f8058" />
+    <resource>
+      <MedicationStatement>
+        <id value="b8e4d4a8-2c18-4f03-88dc-06f5f44f8058" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="MedicationStatement_b8e4d4a8-2c18-4f03-88dc-06f5f44f8058"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: MedicationStatement b8e4d4a8-2c18-4f03-88dc-06f5f44f8058</xhtml:b></xhtml:p><xhtml:a name="b8e4d4a8-2c18-4f03-88dc-06f5f44f8058"> </xhtml:a><xhtml:a name="hcb8e4d4a8-2c18-4f03-88dc-06f5f44f8058"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Active</xhtml:p><xhtml:p><xhtml:b>medication</xhtml:b>: <xhtml:span title="Codes:{http://www.whocc.no/atc C05AA08}">Ultraproct - cinchocaine 0.5% (5 mg/g) + fluocortolone hexanoate 0.095% (945 microgram/g) + fluocortolone pivalate 0.092% (918 microgram/g) ointment</xhtml:span></xhtml:p><xhtml:p><xhtml:b>subject</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>effective</xhtml:b>: 2024-08-30</xhtml:p><xhtml:p><xhtml:b>informationSource</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Organization_7a17027f-acc0-4d77-bf84-c0dad8f7c881">Organization NorthCare Pukete Road-Thomas Road</xhtml:a></xhtml:p><xhtml:blockquote><xhtml:p><xhtml:b>dosage</xhtml:b></xhtml:p><xhtml:p><xhtml:b>text</xhtml:b>: apply a small amount to the affected area up to 4 times daily on the first day, then twice daily for at least 1 week; continue for up to a maximum of 4 weeks</xhtml:p><xhtml:h3>DoseAndRates</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Dose[x]</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td>1 ointment<xhtml:span style="background: LightGoldenRodYellow"> (Details: SNOMED CT  code385101003 = 'Ointment')</xhtml:span></xhtml:td></xhtml:tr></xhtml:table></xhtml:blockquote></xhtml:div>
+        </text>
+        <status value="active" />
+        <medicationCodeableConcept>
+          <coding>
+            <system value="http://www.whocc.no/atc" />
+            <code value="C05AA08" />
+            <display value="Fluocortolone" />
+          </coding>
+          <text value="Ultraproct - cinchocaine 0.5% (5 mg/g) + fluocortolone hexanoate 0.095% (945 microgram/g) + fluocortolone pivalate 0.092% (918 microgram/g) ointment" />
+        </medicationCodeableConcept>
+        <subject>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </subject>
+        <effectiveDateTime value="2024-08-30" />
+        <informationSource>
+          <reference value="Organization/7a17027f-acc0-4d77-bf84-c0dad8f7c881" />
+        </informationSource>
+        <dosage>
+          <text value="apply a small amount to the affected area up to 4 times daily on the first day, then twice daily for at least 1 week; continue for up to a maximum of 4 weeks" />
+          <doseAndRate>
+            <doseQuantity>
+              <value value="1" />
+              <unit value="ointment" />
+              <system value="http://snomed.info/sct" />
+              <code value="385101003" />
+            </doseQuantity>
+          </doseAndRate>
+        </dosage>
+      </MedicationStatement>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Immunization/17b5a6d7-307b-4726-8c8c-0031e61582ce" />
+    <resource>
+      <Immunization>
+        <id value="17b5a6d7-307b-4726-8c8c-0031e61582ce" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Immunization_17b5a6d7-307b-4726-8c8c-0031e61582ce"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Immunization 17b5a6d7-307b-4726-8c8c-0031e61582ce</xhtml:b></xhtml:p><xhtml:a name="17b5a6d7-307b-4726-8c8c-0031e61582ce"> </xhtml:a><xhtml:a name="hc17b5a6d7-307b-4726-8c8c-0031e61582ce"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Completed</xhtml:p><xhtml:p><xhtml:b>vaccineCode</xhtml:b>: <xhtml:span title="Codes:{http://hl7.org/fhir/sid/cvx 141}">Influenza, split virus, trivalent, preservative</xhtml:span></xhtml:p><xhtml:p><xhtml:b>patient</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>occurrence</xhtml:b>: 2024-04-10</xhtml:p><xhtml:p><xhtml:b>lotNumber</xhtml:b>: H06</xhtml:p><xhtml:p><xhtml:b>site</xhtml:b>: <xhtml:span title="Codes:{http://snomed.info/sct 16217701000119102}">Structure of left deltoid muscle</xhtml:span></xhtml:p><xhtml:p><xhtml:b>route</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration IM}">Injection, intramuscular</xhtml:span></xhtml:p><xhtml:h3>Performers</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Actor</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td><xhtml:a href="Bundle-bundle-ips-all-sections.html#Organization_7a17027f-acc0-4d77-bf84-c0dad8f7c881">Organization NorthCare Pukete Road-Thomas Road</xhtml:a></xhtml:td></xhtml:tr></xhtml:table><xhtml:h3>ProtocolApplieds</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Series</xhtml:b></xhtml:td><xhtml:td><xhtml:b>DoseNumber[x]</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td>1 (Over 65 years (Influenza))</xhtml:td><xhtml:td>1</xhtml:td></xhtml:tr></xhtml:table></xhtml:div>
+        </text>
+        <status value="completed" />
+        <vaccineCode>
+          <coding>
+            <system value="http://hl7.org/fhir/sid/cvx" />
+            <code value="141" />
+            <display value="Influenza, split virus, trivalent, preservative" />
+          </coding>
+        </vaccineCode>
+        <patient>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </patient>
+        <occurrenceDateTime value="2024-04-10" />
+        <lotNumber value="H06" />
+        <site>
+          <coding>
+            <system value="http://snomed.info/sct" />
+            <code value="16217701000119102" />
+            <display value="Structure of left deltoid muscle" />
+          </coding>
+        </site>
+        <route>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration" />
+            <code value="IM" />
+            <display value="Injection, intramuscular" />
+          </coding>
+        </route>
+        <performer>
+          <actor>
+            <reference value="Organization/7a17027f-acc0-4d77-bf84-c0dad8f7c881" />
+          </actor>
+        </performer>
+        <protocolApplied>
+          <series value="1 (Over 65 years (Influenza))" />
+          <doseNumberPositiveInt value="1" />
+        </protocolApplied>
+      </Immunization>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Immunization/14e8b0d8-b4e4-4f8e-b263-ef385787453b" />
+    <resource>
+      <Immunization>
+        <id value="14e8b0d8-b4e4-4f8e-b263-ef385787453b" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Immunization_14e8b0d8-b4e4-4f8e-b263-ef385787453b"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Immunization 14e8b0d8-b4e4-4f8e-b263-ef385787453b</xhtml:b></xhtml:p><xhtml:a name="14e8b0d8-b4e4-4f8e-b263-ef385787453b"> </xhtml:a><xhtml:a name="hc14e8b0d8-b4e4-4f8e-b263-ef385787453b"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Completed</xhtml:p><xhtml:p><xhtml:b>vaccineCode</xhtml:b>: <xhtml:span title="Codes:{http://hl7.org/fhir/sid/cvx 300}">COVID-19, mRNA, LNP-S, bivalent, PF, 30 mcg/0.3 mL dose</xhtml:span></xhtml:p><xhtml:p><xhtml:b>patient</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>occurrence</xhtml:b>: 2024-02-18</xhtml:p><xhtml:p><xhtml:b>lotNumber</xhtml:b>: GK3908-068</xhtml:p><xhtml:p><xhtml:b>route</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration IM}">Injection, intramuscular</xhtml:span></xhtml:p><xhtml:h3>Performers</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Actor</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td><xhtml:a href="Bundle-bundle-ips-all-sections.html#Organization_7a17027f-acc0-4d77-bf84-c0dad8f7c881">Organization NorthCare Pukete Road-Thomas Road</xhtml:a></xhtml:td></xhtml:tr></xhtml:table><xhtml:h3>ProtocolApplieds</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Series</xhtml:b></xhtml:td><xhtml:td><xhtml:b>DoseNumber[x]</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td>6 (Booster or Extra dose)</xhtml:td><xhtml:td>5</xhtml:td></xhtml:tr></xhtml:table></xhtml:div>
+        </text>
+        <status value="completed" />
+        <vaccineCode>
+          <coding>
+            <system value="http://hl7.org/fhir/sid/cvx" />
+            <code value="300" />
+            <display value="COVID-19, mRNA, LNP-S, bivalent, PF, 30 mcg/0.3 mL dose" />
+          </coding>
+        </vaccineCode>
+        <patient>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </patient>
+        <occurrenceDateTime value="2024-02-18" />
+        <lotNumber value="GK3908-068" />
+        <route>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration" />
+            <code value="IM" />
+            <display value="Injection, intramuscular" />
+          </coding>
+        </route>
+        <performer>
+          <actor>
+            <reference value="Organization/7a17027f-acc0-4d77-bf84-c0dad8f7c881" />
+          </actor>
+        </performer>
+        <protocolApplied>
+          <series value="6 (Booster or Extra dose)" />
+          <doseNumberPositiveInt value="5" />
+        </protocolApplied>
+      </Immunization>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Immunization/47befa30-026c-421a-ad32-c0b134597a30" />
+    <resource>
+      <Immunization>
+        <id value="47befa30-026c-421a-ad32-c0b134597a30" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Immunization_47befa30-026c-421a-ad32-c0b134597a30"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Immunization 47befa30-026c-421a-ad32-c0b134597a30</xhtml:b></xhtml:p><xhtml:a name="47befa30-026c-421a-ad32-c0b134597a30"> </xhtml:a><xhtml:a name="hc47befa30-026c-421a-ad32-c0b134597a30"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Completed</xhtml:p><xhtml:p><xhtml:b>vaccineCode</xhtml:b>: <xhtml:span title="Codes:{http://hl7.org/fhir/sid/cvx 141}">Influenza, split virus, trivalent, preservative</xhtml:span></xhtml:p><xhtml:p><xhtml:b>patient</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>occurrence</xhtml:b>: 2023-04-12</xhtml:p><xhtml:p><xhtml:b>lotNumber</xhtml:b>: 358899</xhtml:p><xhtml:p><xhtml:b>site</xhtml:b>: <xhtml:span title="Codes:{http://snomed.info/sct 16217661000119109}">Structure of right deltoid muscle</xhtml:span></xhtml:p><xhtml:p><xhtml:b>route</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration IM}">Injection, intramuscular</xhtml:span></xhtml:p><xhtml:h3>Performers</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Actor</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td><xhtml:a href="Bundle-bundle-ips-all-sections.html#Organization_7a17027f-acc0-4d77-bf84-c0dad8f7c881">Organization NorthCare Pukete Road-Thomas Road</xhtml:a></xhtml:td></xhtml:tr></xhtml:table><xhtml:h3>ProtocolApplieds</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Series</xhtml:b></xhtml:td><xhtml:td><xhtml:b>DoseNumber[x]</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td>1 (Over 65 years (Influenza))</xhtml:td><xhtml:td>1</xhtml:td></xhtml:tr></xhtml:table></xhtml:div>
+        </text>
+        <status value="completed" />
+        <vaccineCode>
+          <coding>
+            <system value="http://hl7.org/fhir/sid/cvx" />
+            <code value="141" />
+            <display value="Influenza, split virus, trivalent, preservative" />
+          </coding>
+        </vaccineCode>
+        <patient>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </patient>
+        <occurrenceDateTime value="2023-04-12" />
+        <lotNumber value="358899" />
+        <site>
+          <coding>
+            <system value="http://snomed.info/sct" />
+            <code value="16217661000119109" />
+            <display value="Structure of right deltoid muscle" />
+          </coding>
+        </site>
+        <route>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration" />
+            <code value="IM" />
+            <display value="Injection, intramuscular" />
+          </coding>
+        </route>
+        <performer>
+          <actor>
+            <reference value="Organization/7a17027f-acc0-4d77-bf84-c0dad8f7c881" />
+          </actor>
+        </performer>
+        <protocolApplied>
+          <series value="1 (Over 65 years (Influenza))" />
+          <doseNumberPositiveInt value="1" />
+        </protocolApplied>
+      </Immunization>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Immunization/2f05b590-ce75-4ac6-be97-c2a275e21cbc" />
+    <resource>
+      <Immunization>
+        <id value="2f05b590-ce75-4ac6-be97-c2a275e21cbc" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Immunization_2f05b590-ce75-4ac6-be97-c2a275e21cbc"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Immunization 2f05b590-ce75-4ac6-be97-c2a275e21cbc</xhtml:b></xhtml:p><xhtml:a name="2f05b590-ce75-4ac6-be97-c2a275e21cbc"> </xhtml:a><xhtml:a name="hc2f05b590-ce75-4ac6-be97-c2a275e21cbc"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Completed</xhtml:p><xhtml:p><xhtml:b>vaccineCode</xhtml:b>: <xhtml:span title="Codes:{http://hl7.org/fhir/sid/cvx 208}">COVID-19, mRNA, LNP-S, PF, 30 mcg/0.3 mL dose</xhtml:span></xhtml:p><xhtml:p><xhtml:b>patient</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>occurrence</xhtml:b>: 2022-08-01</xhtml:p><xhtml:p><xhtml:b>lotNumber</xhtml:b>: PCB0008-07</xhtml:p><xhtml:p><xhtml:b>site</xhtml:b>: <xhtml:span title="Codes:{http://snomed.info/sct 16217701000119102}">Structure of left deltoid muscle</xhtml:span></xhtml:p><xhtml:p><xhtml:b>route</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration IM}">Injection, intramuscular</xhtml:span></xhtml:p><xhtml:h3>Performers</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Actor</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td><xhtml:a href="Bundle-bundle-ips-all-sections.html#Organization_7a17027f-acc0-4d77-bf84-c0dad8f7c881">Organization NorthCare Pukete Road-Thomas Road</xhtml:a></xhtml:td></xhtml:tr></xhtml:table><xhtml:h3>ProtocolApplieds</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Series</xhtml:b></xhtml:td><xhtml:td><xhtml:b>DoseNumber[x]</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td>12 (At risk, no previous history)</xhtml:td><xhtml:td>4</xhtml:td></xhtml:tr></xhtml:table></xhtml:div>
+        </text>
+        <status value="completed" />
+        <vaccineCode>
+          <coding>
+            <system value="http://hl7.org/fhir/sid/cvx" />
+            <code value="208" />
+            <display value="COVID-19, mRNA, LNP-S, PF, 30 mcg/0.3 mL dose" />
+          </coding>
+        </vaccineCode>
+        <patient>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </patient>
+        <occurrenceDateTime value="2022-08-01" />
+        <lotNumber value="PCB0008-07" />
+        <site>
+          <coding>
+            <system value="http://snomed.info/sct" />
+            <code value="16217701000119102" />
+            <display value="Structure of left deltoid muscle" />
+          </coding>
+        </site>
+        <route>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration" />
+            <code value="IM" />
+            <display value="Injection, intramuscular" />
+          </coding>
+        </route>
+        <performer>
+          <actor>
+            <reference value="Organization/7a17027f-acc0-4d77-bf84-c0dad8f7c881" />
+          </actor>
+        </performer>
+        <protocolApplied>
+          <series value="12 (At risk, no previous history)" />
+          <doseNumberPositiveInt value="4" />
+        </protocolApplied>
+      </Immunization>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Immunization/c1d3ccb9-8b7d-4732-8e03-abe63be1984c" />
+    <resource>
+      <Immunization>
+        <id value="c1d3ccb9-8b7d-4732-8e03-abe63be1984c" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Immunization_c1d3ccb9-8b7d-4732-8e03-abe63be1984c"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Immunization c1d3ccb9-8b7d-4732-8e03-abe63be1984c</xhtml:b></xhtml:p><xhtml:a name="c1d3ccb9-8b7d-4732-8e03-abe63be1984c"> </xhtml:a><xhtml:a name="hcc1d3ccb9-8b7d-4732-8e03-abe63be1984c"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Completed</xhtml:p><xhtml:p><xhtml:b>vaccineCode</xhtml:b>: <xhtml:span title="Codes:{http://hl7.org/fhir/sid/cvx 121}">zoster live</xhtml:span></xhtml:p><xhtml:p><xhtml:b>patient</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>occurrence</xhtml:b>: 2022-07-13</xhtml:p><xhtml:p><xhtml:b>lotNumber</xhtml:b>: U021248</xhtml:p><xhtml:p><xhtml:b>site</xhtml:b>: <xhtml:span title="Codes:{http://snomed.info/sct 72098002}">Entire left upper arm</xhtml:span></xhtml:p><xhtml:p><xhtml:b>route</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration IM}">Injection, intramuscular</xhtml:span></xhtml:p><xhtml:h3>Performers</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Actor</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td><xhtml:a href="Bundle-bundle-ips-all-sections.html#Organization_7a17027f-acc0-4d77-bf84-c0dad8f7c881">Organization NorthCare Pukete Road-Thomas Road</xhtml:a></xhtml:td></xhtml:tr></xhtml:table><xhtml:h3>ProtocolApplieds</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Series</xhtml:b></xhtml:td><xhtml:td><xhtml:b>DoseNumber[x]</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td>65Y (65 years)</xhtml:td><xhtml:td>1</xhtml:td></xhtml:tr></xhtml:table></xhtml:div>
+        </text>
+        <status value="completed" />
+        <vaccineCode>
+          <coding>
+            <system value="http://hl7.org/fhir/sid/cvx" />
+            <code value="121" />
+            <display value="zoster live" />
+          </coding>
+        </vaccineCode>
+        <patient>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </patient>
+        <occurrenceDateTime value="2022-07-13" />
+        <lotNumber value="U021248" />
+        <site>
+          <coding>
+            <system value="http://snomed.info/sct" />
+            <code value="72098002" />
+            <display value="Entire left upper arm" />
+          </coding>
+        </site>
+        <route>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration" />
+            <code value="IM" />
+            <display value="Injection, intramuscular" />
+          </coding>
+        </route>
+        <performer>
+          <actor>
+            <reference value="Organization/7a17027f-acc0-4d77-bf84-c0dad8f7c881" />
+          </actor>
+        </performer>
+        <protocolApplied>
+          <series value="65Y (65 years)" />
+          <doseNumberPositiveInt value="1" />
+        </protocolApplied>
+      </Immunization>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Immunization/79b66c21-fbd3-4c7f-ae82-ac958ae62e0a" />
+    <resource>
+      <Immunization>
+        <id value="79b66c21-fbd3-4c7f-ae82-ac958ae62e0a" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Immunization_79b66c21-fbd3-4c7f-ae82-ac958ae62e0a"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Immunization 79b66c21-fbd3-4c7f-ae82-ac958ae62e0a</xhtml:b></xhtml:p><xhtml:a name="79b66c21-fbd3-4c7f-ae82-ac958ae62e0a"> </xhtml:a><xhtml:a name="hc79b66c21-fbd3-4c7f-ae82-ac958ae62e0a"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Completed</xhtml:p><xhtml:p><xhtml:b>vaccineCode</xhtml:b>: <xhtml:span title="Codes:{http://hl7.org/fhir/sid/cvx 208}">COVID-19, mRNA, LNP-S, PF, 30 mcg/0.3 mL dose</xhtml:span></xhtml:p><xhtml:p><xhtml:b>patient</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>occurrence</xhtml:b>: 2022-01-13</xhtml:p><xhtml:p><xhtml:b>lotNumber</xhtml:b>: FL1072-025</xhtml:p><xhtml:p><xhtml:b>route</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration IM}">Injection, intramuscular</xhtml:span></xhtml:p><xhtml:h3>Performers</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Actor</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td><xhtml:a href="Bundle-bundle-ips-all-sections.html#Organization_7a17027f-acc0-4d77-bf84-c0dad8f7c881">Organization NorthCare Pukete Road-Thomas Road</xhtml:a></xhtml:td></xhtml:tr></xhtml:table><xhtml:h3>ProtocolApplieds</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Series</xhtml:b></xhtml:td><xhtml:td><xhtml:b>DoseNumber[x]</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td>12 (At risk, no previous history)</xhtml:td><xhtml:td>3</xhtml:td></xhtml:tr></xhtml:table></xhtml:div>
+        </text>
+        <status value="completed" />
+        <vaccineCode>
+          <coding>
+            <system value="http://hl7.org/fhir/sid/cvx" />
+            <code value="208" />
+            <display value="COVID-19, mRNA, LNP-S, PF, 30 mcg/0.3 mL dose" />
+          </coding>
+        </vaccineCode>
+        <patient>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </patient>
+        <occurrenceDateTime value="2022-01-13" />
+        <lotNumber value="FL1072-025" />
+        <route>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration" />
+            <code value="IM" />
+            <display value="Injection, intramuscular" />
+          </coding>
+        </route>
+        <performer>
+          <actor>
+            <reference value="Organization/7a17027f-acc0-4d77-bf84-c0dad8f7c881" />
+          </actor>
+        </performer>
+        <protocolApplied>
+          <series value="12 (At risk, no previous history)" />
+          <doseNumberPositiveInt value="3" />
+        </protocolApplied>
+      </Immunization>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Immunization/9910b96a-793b-4e96-91a9-291c27357f83" />
+    <resource>
+      <Immunization>
+        <id value="9910b96a-793b-4e96-91a9-291c27357f83" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Immunization_9910b96a-793b-4e96-91a9-291c27357f83"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Immunization 9910b96a-793b-4e96-91a9-291c27357f83</xhtml:b></xhtml:p><xhtml:a name="9910b96a-793b-4e96-91a9-291c27357f83"> </xhtml:a><xhtml:a name="hc9910b96a-793b-4e96-91a9-291c27357f83"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Completed</xhtml:p><xhtml:p><xhtml:b>vaccineCode</xhtml:b>: <xhtml:span title="Codes:{http://hl7.org/fhir/sid/cvx 208}">COVID-19, mRNA, LNP-S, PF, 30 mcg/0.3 mL dose</xhtml:span></xhtml:p><xhtml:p><xhtml:b>patient</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>occurrence</xhtml:b>: 2021-08-27</xhtml:p><xhtml:p><xhtml:b>lotNumber</xhtml:b>: FE8163-007</xhtml:p><xhtml:p><xhtml:b>site</xhtml:b>: <xhtml:span title="Codes:{http://snomed.info/sct 16217701000119102}">Structure of left deltoid muscle</xhtml:span></xhtml:p><xhtml:p><xhtml:b>route</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration IM}">Injection, intramuscular</xhtml:span></xhtml:p><xhtml:h3>Performers</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Actor</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td><xhtml:a href="Bundle-bundle-ips-all-sections.html#Organization_7a17027f-acc0-4d77-bf84-c0dad8f7c881">Organization NorthCare Pukete Road-Thomas Road</xhtml:a></xhtml:td></xhtml:tr></xhtml:table><xhtml:h3>ProtocolApplieds</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Series</xhtml:b></xhtml:td><xhtml:td><xhtml:b>DoseNumber[x]</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td>12 (At risk, no previous history)</xhtml:td><xhtml:td>2</xhtml:td></xhtml:tr></xhtml:table></xhtml:div>
+        </text>
+        <status value="completed" />
+        <vaccineCode>
+          <coding>
+            <system value="http://hl7.org/fhir/sid/cvx" />
+            <code value="208" />
+            <display value="COVID-19, mRNA, LNP-S, PF, 30 mcg/0.3 mL dose" />
+          </coding>
+        </vaccineCode>
+        <patient>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </patient>
+        <occurrenceDateTime value="2021-08-27" />
+        <lotNumber value="FE8163-007" />
+        <site>
+          <coding>
+            <system value="http://snomed.info/sct" />
+            <code value="16217701000119102" />
+            <display value="Structure of left deltoid muscle" />
+          </coding>
+        </site>
+        <route>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration" />
+            <code value="IM" />
+            <display value="Injection, intramuscular" />
+          </coding>
+        </route>
+        <performer>
+          <actor>
+            <reference value="Organization/7a17027f-acc0-4d77-bf84-c0dad8f7c881" />
+          </actor>
+        </performer>
+        <protocolApplied>
+          <series value="12 (At risk, no previous history)" />
+          <doseNumberPositiveInt value="2" />
+        </protocolApplied>
+      </Immunization>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Immunization/5b028fb0-bd04-4e75-b2bc-6952771173ea" />
+    <resource>
+      <Immunization>
+        <id value="5b028fb0-bd04-4e75-b2bc-6952771173ea" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Immunization_5b028fb0-bd04-4e75-b2bc-6952771173ea"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Immunization 5b028fb0-bd04-4e75-b2bc-6952771173ea</xhtml:b></xhtml:p><xhtml:a name="5b028fb0-bd04-4e75-b2bc-6952771173ea"> </xhtml:a><xhtml:a name="hc5b028fb0-bd04-4e75-b2bc-6952771173ea"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Completed</xhtml:p><xhtml:p><xhtml:b>vaccineCode</xhtml:b>: <xhtml:span title="Codes:{http://hl7.org/fhir/sid/cvx 208}">COVID-19, mRNA, LNP-S, PF, 30 mcg/0.3 mL dose</xhtml:span></xhtml:p><xhtml:p><xhtml:b>patient</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>occurrence</xhtml:b>: 2021-08-05</xhtml:p><xhtml:p><xhtml:b>lotNumber</xhtml:b>: FF8871-001</xhtml:p><xhtml:p><xhtml:b>site</xhtml:b>: <xhtml:span title="Codes:{http://snomed.info/sct 16217701000119102}">Structure of left deltoid muscle</xhtml:span></xhtml:p><xhtml:p><xhtml:b>route</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration IM}">Injection, intramuscular</xhtml:span></xhtml:p><xhtml:h3>Performers</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Actor</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td><xhtml:a href="Bundle-bundle-ips-all-sections.html#Organization_7a17027f-acc0-4d77-bf84-c0dad8f7c881">Organization NorthCare Pukete Road-Thomas Road</xhtml:a></xhtml:td></xhtml:tr></xhtml:table><xhtml:h3>ProtocolApplieds</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Series</xhtml:b></xhtml:td><xhtml:td><xhtml:b>DoseNumber[x]</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td>12 (At risk, no previous history)</xhtml:td><xhtml:td>1</xhtml:td></xhtml:tr></xhtml:table></xhtml:div>
+        </text>
+        <status value="completed" />
+        <vaccineCode>
+          <coding>
+            <system value="http://hl7.org/fhir/sid/cvx" />
+            <code value="208" />
+            <display value="COVID-19, mRNA, LNP-S, PF, 30 mcg/0.3 mL dose" />
+          </coding>
+        </vaccineCode>
+        <patient>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </patient>
+        <occurrenceDateTime value="2021-08-05" />
+        <lotNumber value="FF8871-001" />
+        <site>
+          <coding>
+            <system value="http://snomed.info/sct" />
+            <code value="16217701000119102" />
+            <display value="Structure of left deltoid muscle" />
+          </coding>
+        </site>
+        <route>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration" />
+            <code value="IM" />
+            <display value="Injection, intramuscular" />
+          </coding>
+        </route>
+        <performer>
+          <actor>
+            <reference value="Organization/7a17027f-acc0-4d77-bf84-c0dad8f7c881" />
+          </actor>
+        </performer>
+        <protocolApplied>
+          <series value="12 (At risk, no previous history)" />
+          <doseNumberPositiveInt value="1" />
+        </protocolApplied>
+      </Immunization>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Observation/b0187efd-5f9b-474d-87bc-efebf877449a" />
+    <resource>
+      <Observation>
+        <id value="b0187efd-5f9b-474d-87bc-efebf877449a" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Observation_b0187efd-5f9b-474d-87bc-efebf877449a"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Observation b0187efd-5f9b-474d-87bc-efebf877449a</xhtml:b></xhtml:p><xhtml:a name="b0187efd-5f9b-474d-87bc-efebf877449a"> </xhtml:a><xhtml:a name="hcb0187efd-5f9b-474d-87bc-efebf877449a"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Final</xhtml:p><xhtml:p><xhtml:b>category</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}">Laboratory</xhtml:span></xhtml:p><xhtml:p><xhtml:b>code</xhtml:b>: <xhtml:span title="Codes:{http://loinc.org 70200-1}">Cholesterol.total/Cholesterol in HDL [Molar ratio] in Serum or Plasma</xhtml:span></xhtml:p><xhtml:p><xhtml:b>subject</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>effective</xhtml:b>: 2023-10-31 15:06:00+0000</xhtml:p><xhtml:p><xhtml:b>performer</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743">PractitionerRole Clinical pathologist</xhtml:a></xhtml:p><xhtml:p><xhtml:b>value</xhtml:b>: 4.1</xhtml:p><xhtml:p><xhtml:b>note</xhtml:b>: </xhtml:p><xhtml:blockquote><xhtml:div><xhtml:p>Incr chol 5.7, LDL 3.6, HDL 1.39</xhtml:p>
+</xhtml:div></xhtml:blockquote><xhtml:h3>ReferenceRanges</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Text</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td>NA</xhtml:td></xhtml:tr></xhtml:table></xhtml:div>
+        </text>
+        <status value="final" />
+        <category>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/observation-category" />
+            <code value="laboratory" />
+          </coding>
+        </category>
+        <code>
+          <coding>
+            <system value="http://loinc.org" />
+            <code value="70200-1" />
+            <display value="Cholesterol.total/Cholesterol in HDL [Molar ratio] in Serum or Plasma" />
+          </coding>
+        </code>
+        <subject>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </subject>
+        <effectiveDateTime value="2023-10-31T15:06:00+00:00" />
+        <performer>
+          <reference value="PractitionerRole/75ed6f24-9a7e-4568-9c05-91b6d4786743" />
+        </performer>
+        <valueQuantity>
+          <value value="4.1" />
+          </valueQuantity>
+        <note>
+          <text value="Incr chol 5.7, LDL 3.6, HDL 1.39" />
+        </note>
+        <referenceRange>
+          <text value="NA" />
+        </referenceRange>
+      </Observation>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Observation/f40b9e26-93b4-462b-8811-bdd6943873aa" />
+    <resource>
+      <Observation>
+        <id value="f40b9e26-93b4-462b-8811-bdd6943873aa" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Observation_f40b9e26-93b4-462b-8811-bdd6943873aa"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Observation f40b9e26-93b4-462b-8811-bdd6943873aa</xhtml:b></xhtml:p><xhtml:a name="f40b9e26-93b4-462b-8811-bdd6943873aa"> </xhtml:a><xhtml:a name="hcf40b9e26-93b4-462b-8811-bdd6943873aa"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Final</xhtml:p><xhtml:p><xhtml:b>category</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}">Laboratory</xhtml:span></xhtml:p><xhtml:p><xhtml:b>code</xhtml:b>: <xhtml:span title="Codes:{http://loinc.org 49062-3}">Lipid risk factors [Finding]</xhtml:span></xhtml:p><xhtml:p><xhtml:b>subject</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>effective</xhtml:b>: 2023-10-31 15:06:00+0000</xhtml:p><xhtml:p><xhtml:b>performer</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743">PractitionerRole Clinical pathologist</xhtml:a></xhtml:p><xhtml:p><xhtml:b>value</xhtml:b>: A combined CVD risk of which lipids is one component should be estimated to guide CVD risk management decisions. If lipid modifying medication is considered suggest checking first for treatable secondary causes of dyslipidaemia.</xhtml:p><xhtml:p><xhtml:b>note</xhtml:b>: </xhtml:p><xhtml:blockquote><xhtml:div><xhtml:p>Incr chol 5.7, LDL 3.6, HDL 1.39</xhtml:p>
+</xhtml:div></xhtml:blockquote><xhtml:h3>ReferenceRanges</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Text</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td>NA</xhtml:td></xhtml:tr></xhtml:table></xhtml:div>
+        </text>
+        <status value="final" />
+        <category>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/observation-category" />
+            <code value="laboratory" />
+          </coding>
+        </category>
+        <code>
+          <coding>
+            <system value="http://loinc.org" />
+            <code value="49062-3" />
+            <display value="Lipid risk factors [Finding]" />
+          </coding>
+        </code>
+        <subject>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </subject>
+        <effectiveDateTime value="2023-10-31T15:06:00+00:00" />
+        <performer>
+          <reference value="PractitionerRole/75ed6f24-9a7e-4568-9c05-91b6d4786743" />
+        </performer>
+        <valueString value="A combined CVD risk of which lipids is one component should be estimated to guide CVD risk management decisions. If lipid modifying medication is considered suggest checking first for treatable secondary causes of dyslipidaemia." />
+        <note>
+          <text value="Incr chol 5.7, LDL 3.6, HDL 1.39" />
+        </note>
+        <referenceRange>
+          <text value="NA" />
+        </referenceRange>
+      </Observation>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Observation/612b7e6a-c902-45cb-b45c-d1894458a26b" />
+    <resource>
+      <Observation>
+        <id value="612b7e6a-c902-45cb-b45c-d1894458a26b" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Observation_612b7e6a-c902-45cb-b45c-d1894458a26b"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Observation 612b7e6a-c902-45cb-b45c-d1894458a26b</xhtml:b></xhtml:p><xhtml:a name="612b7e6a-c902-45cb-b45c-d1894458a26b"> </xhtml:a><xhtml:a name="hc612b7e6a-c902-45cb-b45c-d1894458a26b"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Final</xhtml:p><xhtml:p><xhtml:b>category</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}">Laboratory</xhtml:span></xhtml:p><xhtml:p><xhtml:b>code</xhtml:b>: <xhtml:span title="Codes:{http://loinc.org 39469-2}">Cholesterol in LDL [Moles/volume] in Serum or Plasma by calculation</xhtml:span></xhtml:p><xhtml:p><xhtml:b>subject</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>effective</xhtml:b>: 2023-10-31 15:06:00+0000</xhtml:p><xhtml:p><xhtml:b>performer</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743">PractitionerRole Clinical pathologist</xhtml:a></xhtml:p><xhtml:p><xhtml:b>value</xhtml:b>: 3.6 mmol/L<xhtml:span style="background: LightGoldenRodYellow"> (Details: UCUM  codemmol/L = 'mmol/L')</xhtml:span></xhtml:p><xhtml:p><xhtml:b>note</xhtml:b>: </xhtml:p><xhtml:blockquote><xhtml:div><xhtml:p>Incr chol 5.7, LDL 3.6, HDL 1.39</xhtml:p>
+</xhtml:div></xhtml:blockquote><xhtml:h3>ReferenceRanges</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Text</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td>NA</xhtml:td></xhtml:tr></xhtml:table></xhtml:div>
+        </text>
+        <status value="final" />
+        <category>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/observation-category" />
+            <code value="laboratory" />
+          </coding>
+        </category>
+        <code>
+          <coding>
+            <system value="http://loinc.org" />
+            <code value="39469-2" />
+            <display value="Cholesterol in LDL [Moles/volume] in Serum or Plasma by calculation" />
+          </coding>
+        </code>
+        <subject>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </subject>
+        <effectiveDateTime value="2023-10-31T15:06:00+00:00" />
+        <performer>
+          <reference value="PractitionerRole/75ed6f24-9a7e-4568-9c05-91b6d4786743" />
+        </performer>
+        <valueQuantity>
+          <value value="3.6" />
+          <unit value="mmol/L" />
+          <system value="http://unitsofmeasure.org" />
+          <code value="mmol/L" />
+        </valueQuantity>
+        <note>
+          <text value="Incr chol 5.7, LDL 3.6, HDL 1.39" />
+        </note>
+        <referenceRange>
+          <text value="NA" />
+        </referenceRange>
+      </Observation>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Observation/15bd8c0c-fa53-4f5b-994b-487c7db3dc78" />
+    <resource>
+      <Observation>
+        <id value="15bd8c0c-fa53-4f5b-994b-487c7db3dc78" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Observation_15bd8c0c-fa53-4f5b-994b-487c7db3dc78"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Observation 15bd8c0c-fa53-4f5b-994b-487c7db3dc78</xhtml:b></xhtml:p><xhtml:a name="15bd8c0c-fa53-4f5b-994b-487c7db3dc78"> </xhtml:a><xhtml:a name="hc15bd8c0c-fa53-4f5b-994b-487c7db3dc78"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Final</xhtml:p><xhtml:p><xhtml:b>category</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}">Laboratory</xhtml:span></xhtml:p><xhtml:p><xhtml:b>code</xhtml:b>: <xhtml:span title="Codes:{http://loinc.org 14927-8}">Triglyceride [Moles/volume] in Serum or Plasma</xhtml:span></xhtml:p><xhtml:p><xhtml:b>subject</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>effective</xhtml:b>: 2023-10-31 15:06:00+0000</xhtml:p><xhtml:p><xhtml:b>performer</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743">PractitionerRole Clinical pathologist</xhtml:a></xhtml:p><xhtml:p><xhtml:b>value</xhtml:b>: 1.7 mmol/L<xhtml:span style="background: LightGoldenRodYellow"> (Details: UCUM  codemmol/L = 'mmol/L')</xhtml:span></xhtml:p><xhtml:p><xhtml:b>note</xhtml:b>: </xhtml:p><xhtml:blockquote><xhtml:div><xhtml:p>Incr chol 5.7, LDL 3.6, HDL 1.39</xhtml:p>
+</xhtml:div></xhtml:blockquote><xhtml:h3>ReferenceRanges</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Text</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td>NA</xhtml:td></xhtml:tr></xhtml:table></xhtml:div>
+        </text>
+        <status value="final" />
+        <category>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/observation-category" />
+            <code value="laboratory" />
+          </coding>
+        </category>
+        <code>
+          <coding>
+            <system value="http://loinc.org" />
+            <code value="14927-8" />
+            <display value="Triglyceride [Moles/volume] in Serum or Plasma" />
+          </coding>
+        </code>
+        <subject>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </subject>
+        <effectiveDateTime value="2023-10-31T15:06:00+00:00" />
+        <performer>
+          <reference value="PractitionerRole/75ed6f24-9a7e-4568-9c05-91b6d4786743" />
+        </performer>
+        <valueQuantity>
+          <value value="1.7" />
+          <unit value="mmol/L" />
+          <system value="http://unitsofmeasure.org" />
+          <code value="mmol/L" />
+        </valueQuantity>
+        <note>
+          <text value="Incr chol 5.7, LDL 3.6, HDL 1.39" />
+        </note>
+        <referenceRange>
+          <text value="NA" />
+        </referenceRange>
+      </Observation>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Observation/5019909f-097d-4a43-84d9-cc50143b8c82" />
+    <resource>
+      <Observation>
+        <id value="5019909f-097d-4a43-84d9-cc50143b8c82" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Observation_5019909f-097d-4a43-84d9-cc50143b8c82"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Observation 5019909f-097d-4a43-84d9-cc50143b8c82</xhtml:b></xhtml:p><xhtml:a name="5019909f-097d-4a43-84d9-cc50143b8c82"> </xhtml:a><xhtml:a name="hc5019909f-097d-4a43-84d9-cc50143b8c82"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Final</xhtml:p><xhtml:p><xhtml:b>category</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}">Laboratory</xhtml:span></xhtml:p><xhtml:p><xhtml:b>code</xhtml:b>: <xhtml:span title="Codes:{http://loinc.org 14647-2}">Cholesterol [Moles/volume] in Serum or Plasma</xhtml:span></xhtml:p><xhtml:p><xhtml:b>subject</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>effective</xhtml:b>: 2023-10-31 15:06:00+0000</xhtml:p><xhtml:p><xhtml:b>performer</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743">PractitionerRole Clinical pathologist</xhtml:a></xhtml:p><xhtml:p><xhtml:b>value</xhtml:b>: 5.7 mmol/L<xhtml:span style="background: LightGoldenRodYellow"> (Details: UCUM  codemmol/L = 'mmol/L')</xhtml:span></xhtml:p><xhtml:p><xhtml:b>note</xhtml:b>: </xhtml:p><xhtml:blockquote><xhtml:div><xhtml:p>Incr chol 5.7, LDL 3.6, HDL 1.39</xhtml:p>
+</xhtml:div></xhtml:blockquote><xhtml:h3>ReferenceRanges</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Text</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td>NA</xhtml:td></xhtml:tr></xhtml:table></xhtml:div>
+        </text>
+        <status value="final" />
+        <category>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/observation-category" />
+            <code value="laboratory" />
+          </coding>
+        </category>
+        <code>
+          <coding>
+            <system value="http://loinc.org" />
+            <code value="14647-2" />
+            <display value="Cholesterol [Moles/volume] in Serum or Plasma" />
+          </coding>
+        </code>
+        <subject>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </subject>
+        <effectiveDateTime value="2023-10-31T15:06:00+00:00" />
+        <performer>
+          <reference value="PractitionerRole/75ed6f24-9a7e-4568-9c05-91b6d4786743" />
+        </performer>
+        <valueQuantity>
+          <value value="5.7" />
+          <unit value="mmol/L" />
+          <system value="http://unitsofmeasure.org" />
+          <code value="mmol/L" />
+        </valueQuantity>
+        <note>
+          <text value="Incr chol 5.7, LDL 3.6, HDL 1.39" />
+        </note>
+        <referenceRange>
+          <text value="NA" />
+        </referenceRange>
+      </Observation>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Observation/5d269392-79c1-4129-a142-0cdee6b49ea4" />
+    <resource>
+      <Observation>
+        <id value="5d269392-79c1-4129-a142-0cdee6b49ea4" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Observation_5d269392-79c1-4129-a142-0cdee6b49ea4"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Observation 5d269392-79c1-4129-a142-0cdee6b49ea4</xhtml:b></xhtml:p><xhtml:a name="5d269392-79c1-4129-a142-0cdee6b49ea4"> </xhtml:a><xhtml:a name="hc5d269392-79c1-4129-a142-0cdee6b49ea4"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Final</xhtml:p><xhtml:p><xhtml:b>category</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}">Laboratory</xhtml:span></xhtml:p><xhtml:p><xhtml:b>code</xhtml:b>: <xhtml:span title="Codes:{http://loinc.org 14646-4}">Cholesterol in HDL [Moles/volume] in Serum or Plasma</xhtml:span></xhtml:p><xhtml:p><xhtml:b>subject</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>effective</xhtml:b>: 2023-10-31 15:06:00+0000</xhtml:p><xhtml:p><xhtml:b>performer</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743">PractitionerRole Clinical pathologist</xhtml:a></xhtml:p><xhtml:p><xhtml:b>value</xhtml:b>: 1.39 mmol/L<xhtml:span style="background: LightGoldenRodYellow"> (Details: UCUM  codemmol/L = 'mmol/L')</xhtml:span></xhtml:p><xhtml:p><xhtml:b>note</xhtml:b>: </xhtml:p><xhtml:blockquote><xhtml:div><xhtml:p>Incr chol 5.7, LDL 3.6, HDL 1.39</xhtml:p>
+</xhtml:div></xhtml:blockquote><xhtml:h3>ReferenceRanges</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>Text</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td>NA</xhtml:td></xhtml:tr></xhtml:table></xhtml:div>
+        </text>
+        <status value="final" />
+        <category>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/observation-category" />
+            <code value="laboratory" />
+          </coding>
+        </category>
+        <code>
+          <coding>
+            <system value="http://loinc.org" />
+            <code value="14646-4" />
+            <display value="Cholesterol in HDL [Moles/volume] in Serum or Plasma" />
+          </coding>
+        </code>
+        <subject>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </subject>
+        <effectiveDateTime value="2023-10-31T15:06:00+00:00" />
+        <performer>
+          <reference value="PractitionerRole/75ed6f24-9a7e-4568-9c05-91b6d4786743" />
+        </performer>
+        <valueQuantity>
+          <value value="1.39" />
+          <unit value="mmol/L" />
+          <system value="http://unitsofmeasure.org" />
+          <code value="mmol/L" />
+        </valueQuantity>
+        <note>
+          <text value="Incr chol 5.7, LDL 3.6, HDL 1.39" />
+        </note>
+        <referenceRange>
+          <text value="NA" />
+        </referenceRange>
+      </Observation>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Observation/36ff59b8-d5a7-438e-b8c6-cd54af10a4af" />
+    <resource>
+      <Observation>
+        <id value="36ff59b8-d5a7-438e-b8c6-cd54af10a4af" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Observation_36ff59b8-d5a7-438e-b8c6-cd54af10a4af"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Observation 36ff59b8-d5a7-438e-b8c6-cd54af10a4af</xhtml:b></xhtml:p><xhtml:a name="36ff59b8-d5a7-438e-b8c6-cd54af10a4af"> </xhtml:a><xhtml:a name="hc36ff59b8-d5a7-438e-b8c6-cd54af10a4af"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Final</xhtml:p><xhtml:p><xhtml:b>category</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category vital-signs}">Vital Signs</xhtml:span></xhtml:p><xhtml:p><xhtml:b>code</xhtml:b>: <xhtml:span title="Codes:{http://loinc.org 29463-7}">Body weight</xhtml:span></xhtml:p><xhtml:p><xhtml:b>subject</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>effective</xhtml:b>: 2024-04-10 09:58:00+0000</xhtml:p><xhtml:p><xhtml:b>performer</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#PractitionerRole_94d12c8d-a3df-47a7-a0bb-0f29d64bafe2">PractitionerRole Doctor</xhtml:a></xhtml:p><xhtml:p><xhtml:b>value</xhtml:b>: 91.5 kg<xhtml:span style="background: LightGoldenRodYellow"> (Details: UCUM  codekg = 'kg')</xhtml:span></xhtml:p></xhtml:div>
+        </text>
+        <status value="final" />
+        <category>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/observation-category" />
+            <code value="vital-signs" />
+          </coding>
+        </category>
+        <code>
+          <coding>
+            <system value="http://loinc.org" />
+            <code value="29463-7" />
+            <display value="Body weight" />
+          </coding>
+        </code>
+        <subject>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </subject>
+        <effectiveDateTime value="2024-04-10T09:58:00+00:00" />
+        <performer>
+          <reference value="PractitionerRole/94d12c8d-a3df-47a7-a0bb-0f29d64bafe2" />
+        </performer>
+        <valueQuantity>
+          <value value="91.5" />
+          <unit value="kg" />
+          <system value="http://unitsofmeasure.org" />
+          <code value="kg" />
+        </valueQuantity>
+      </Observation>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Observation/96e33a60-dbd8-47ce-b613-be954243939e" />
+    <resource>
+      <Observation>
+        <id value="96e33a60-dbd8-47ce-b613-be954243939e" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Observation_96e33a60-dbd8-47ce-b613-be954243939e"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Observation 96e33a60-dbd8-47ce-b613-be954243939e</xhtml:b></xhtml:p><xhtml:a name="96e33a60-dbd8-47ce-b613-be954243939e"> </xhtml:a><xhtml:a name="hc96e33a60-dbd8-47ce-b613-be954243939e"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Final</xhtml:p><xhtml:p><xhtml:b>category</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category vital-signs}">Vital Signs</xhtml:span></xhtml:p><xhtml:p><xhtml:b>code</xhtml:b>: <xhtml:span title="Codes:{http://loinc.org 39156-5}">Body mass index (BMI) [Ratio]</xhtml:span></xhtml:p><xhtml:p><xhtml:b>subject</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>effective</xhtml:b>: 2024-04-10 09:58:00+0000</xhtml:p><xhtml:p><xhtml:b>performer</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#PractitionerRole_94d12c8d-a3df-47a7-a0bb-0f29d64bafe2">PractitionerRole Doctor</xhtml:a></xhtml:p><xhtml:p><xhtml:b>value</xhtml:b>: 24.56 kg/m2<xhtml:span style="background: LightGoldenRodYellow"> (Details: UCUM  codekg/m2 = 'kg/m2')</xhtml:span></xhtml:p></xhtml:div>
+        </text>
+        <status value="final" />
+        <category>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/observation-category" />
+            <code value="vital-signs" />
+          </coding>
+        </category>
+        <code>
+          <coding>
+            <system value="http://loinc.org" />
+            <code value="39156-5" />
+            <display value="Body mass index (BMI) [Ratio]" />
+          </coding>
+        </code>
+        <subject>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </subject>
+        <effectiveDateTime value="2024-04-10T09:58:00+00:00" />
+        <performer>
+          <reference value="PractitionerRole/94d12c8d-a3df-47a7-a0bb-0f29d64bafe2" />
+        </performer>
+        <valueQuantity>
+          <value value="24.56" />
+          <unit value="kg/m2" />
+          <system value="http://unitsofmeasure.org" />
+          <code value="kg/m2" />
+        </valueQuantity>
+      </Observation>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Observation/4ea539e1-fff9-4f56-964f-650d9e69ce58" />
+    <resource>
+      <Observation>
+        <id value="4ea539e1-fff9-4f56-964f-650d9e69ce58" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Observation_4ea539e1-fff9-4f56-964f-650d9e69ce58"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Observation 4ea539e1-fff9-4f56-964f-650d9e69ce58</xhtml:b></xhtml:p><xhtml:a name="4ea539e1-fff9-4f56-964f-650d9e69ce58"> </xhtml:a><xhtml:a name="hc4ea539e1-fff9-4f56-964f-650d9e69ce58"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Final</xhtml:p><xhtml:p><xhtml:b>category</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category vital-signs}">Vital Signs</xhtml:span></xhtml:p><xhtml:p><xhtml:b>code</xhtml:b>: <xhtml:span title="Codes:{http://loinc.org 85354-9}">Blood pressure panel with all children optional</xhtml:span></xhtml:p><xhtml:p><xhtml:b>subject</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>effective</xhtml:b>: 2024-08-30 08:32:00+0000</xhtml:p><xhtml:p><xhtml:b>performer</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#PractitionerRole_94d12c8d-a3df-47a7-a0bb-0f29d64bafe2">PractitionerRole Doctor</xhtml:a></xhtml:p><xhtml:blockquote><xhtml:p><xhtml:b>component</xhtml:b></xhtml:p><xhtml:p><xhtml:b>code</xhtml:b>: <xhtml:span title="Codes:{http://loinc.org 8480-6}">Systolic blood pressure</xhtml:span></xhtml:p><xhtml:p><xhtml:b>value</xhtml:b>: 140 mmHg<xhtml:span style="background: LightGoldenRodYellow"> (Details: UCUM  codemm[Hg] = 'mm[Hg]')</xhtml:span></xhtml:p></xhtml:blockquote><xhtml:blockquote><xhtml:p><xhtml:b>component</xhtml:b></xhtml:p><xhtml:p><xhtml:b>code</xhtml:b>: <xhtml:span title="Codes:{http://loinc.org 8462-4}">Diastolic blood pressure</xhtml:span></xhtml:p><xhtml:p><xhtml:b>value</xhtml:b>: 80 mmHg<xhtml:span style="background: LightGoldenRodYellow"> (Details: UCUM  codemm[Hg] = 'mm[Hg]')</xhtml:span></xhtml:p></xhtml:blockquote></xhtml:div>
+        </text>
+        <status value="final" />
+        <category>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/observation-category" />
+            <code value="vital-signs" />
+          </coding>
+        </category>
+        <code>
+          <coding>
+            <system value="http://loinc.org" />
+            <code value="85354-9" />
+            <display value="Blood pressure panel with all children optional" />
+          </coding>
+        </code>
+        <subject>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </subject>
+        <effectiveDateTime value="2024-08-30T08:32:00+00:00" />
+        <performer>
+          <reference value="PractitionerRole/94d12c8d-a3df-47a7-a0bb-0f29d64bafe2" />
+        </performer>
+        <component>
+          <code>
+            <coding>
+              <system value="http://loinc.org" />
+              <code value="8480-6" />
+              <display value="Systolic blood pressure" />
+            </coding>
+          </code>
+          <valueQuantity>
+            <value value="140" />
+            <unit value="mmHg" />
+            <system value="http://unitsofmeasure.org" />
+            <code value="mm[Hg]" />
+          </valueQuantity>
+        </component>
+        <component>
+          <code>
+            <coding>
+              <system value="http://loinc.org" />
+              <code value="8462-4" />
+              <display value="Diastolic blood pressure" />
+            </coding>
+          </code>
+          <valueQuantity>
+            <value value="80" />
+            <unit value="mmHg" />
+            <system value="http://unitsofmeasure.org" />
+            <code value="mm[Hg]" />
+          </valueQuantity>
+        </component>
+      </Observation>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Observation/9f906425-8c18-4580-ab30-61a56d7f4c05" />
+    <resource>
+      <Observation>
+        <id value="9f906425-8c18-4580-ab30-61a56d7f4c05" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Observation_9f906425-8c18-4580-ab30-61a56d7f4c05"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Observation 9f906425-8c18-4580-ab30-61a56d7f4c05</xhtml:b></xhtml:p><xhtml:a name="9f906425-8c18-4580-ab30-61a56d7f4c05"> </xhtml:a><xhtml:a name="hc9f906425-8c18-4580-ab30-61a56d7f4c05"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Final</xhtml:p><xhtml:p><xhtml:b>category</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category social-history}">Social History</xhtml:span></xhtml:p><xhtml:p><xhtml:b>code</xhtml:b>: <xhtml:span title="Codes:{http://loinc.org 72166-2}">Tobacco smoking status</xhtml:span></xhtml:p><xhtml:p><xhtml:b>subject</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>effective</xhtml:b>: 2022-10-20</xhtml:p><xhtml:p><xhtml:b>performer</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>value</xhtml:b>: <xhtml:span title="Codes:{http://loinc.org LA18978-9}">Never smoker</xhtml:span></xhtml:p></xhtml:div>
+        </text>
+        <status value="final" />
+        <category>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/observation-category" />
+            <code value="social-history" />
+          </coding>
+        </category>
+        <code>
+          <coding>
+            <system value="http://loinc.org" />
+            <code value="72166-2" />
+            <display value="Tobacco smoking status" />
+          </coding>
+        </code>
+        <subject>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </subject>
+        <effectiveDateTime value="2022-10-20" />
+        <performer>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </performer>
+        <valueCodeableConcept>
+          <coding>
+            <system value="http://loinc.org" />
+            <code value="LA18978-9" />
+            <display value="Never smoker" />
+          </coding>
+        </valueCodeableConcept>
+      </Observation>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Observation/e2e3f8aa-df2a-4357-b01f-a9fba6bb9b41" />
+    <resource>
+      <Observation>
+        <id value="e2e3f8aa-df2a-4357-b01f-a9fba6bb9b41" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Observation_e2e3f8aa-df2a-4357-b01f-a9fba6bb9b41"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Observation e2e3f8aa-df2a-4357-b01f-a9fba6bb9b41</xhtml:b></xhtml:p><xhtml:a name="e2e3f8aa-df2a-4357-b01f-a9fba6bb9b41"> </xhtml:a><xhtml:a name="hce2e3f8aa-df2a-4357-b01f-a9fba6bb9b41"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Final</xhtml:p><xhtml:p><xhtml:b>category</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category social-history}">Social History</xhtml:span></xhtml:p><xhtml:p><xhtml:b>code</xhtml:b>: <xhtml:span title="Codes:{http://loinc.org 74013-4}">Alcoholic drinks per day</xhtml:span></xhtml:p><xhtml:p><xhtml:b>subject</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>effective</xhtml:b>: 2016-06-22</xhtml:p><xhtml:p><xhtml:b>performer</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>value</xhtml:b>: 1 d<xhtml:span style="background: LightGoldenRodYellow"> (Details: UCUM  coded = 'd')</xhtml:span></xhtml:p></xhtml:div>
+        </text>
+        <status value="final" />
+        <category>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/observation-category" />
+            <code value="social-history" />
+          </coding>
+        </category>
+        <code>
+          <coding>
+            <system value="http://loinc.org" />
+            <code value="74013-4" />
+            <display value="Alcoholic drinks per day" />
+          </coding>
+        </code>
+        <subject>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </subject>
+        <effectiveDateTime value="2016-06-22" />
+        <performer>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </performer>
+        <valueQuantity>
+          <value value="1" />
+          <unit value="d" />
+          <system value="http://unitsofmeasure.org" />
+          <code value="d" />
+        </valueQuantity>
+      </Observation>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/PractitionerRole/75ed6f24-9a7e-4568-9c05-91b6d4786743" />
+    <resource>
+      <PractitionerRole>
+        <id value="75ed6f24-9a7e-4568-9c05-91b6d4786743" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: PractitionerRole 75ed6f24-9a7e-4568-9c05-91b6d4786743</xhtml:b></xhtml:p><xhtml:a name="75ed6f24-9a7e-4568-9c05-91b6d4786743"> </xhtml:a><xhtml:a name="hc75ed6f24-9a7e-4568-9c05-91b6d4786743"> </xhtml:a><xhtml:p><xhtml:b>code</xhtml:b>: <xhtml:span title="Codes:{http://snomed.info/sct 81464008}">Clinical pathologist</xhtml:span></xhtml:p></xhtml:div>
+        </text>
+        <code>
+          <coding>
+            <system value="http://snomed.info/sct" />
+            <code value="81464008" />
+            <display value="Clinical pathologist" />
+          </coding>
+        </code>
+      </PractitionerRole>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Flag/e8ae9c4e-8f5a-4270-bfac-02368c567fcf" />
+    <resource>
+      <Flag>
+        <id value="e8ae9c4e-8f5a-4270-bfac-02368c567fcf" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Flag_e8ae9c4e-8f5a-4270-bfac-02368c567fcf"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Flag e8ae9c4e-8f5a-4270-bfac-02368c567fcf</xhtml:b></xhtml:p><xhtml:a name="e8ae9c4e-8f5a-4270-bfac-02368c567fcf"> </xhtml:a><xhtml:a name="hce8ae9c4e-8f5a-4270-bfac-02368c567fcf"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Active</xhtml:p><xhtml:p><xhtml:b>category</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/flag-category diet}">Diet</xhtml:span></xhtml:p><xhtml:p><xhtml:b>code</xhtml:b>: <xhtml:span title="Codes:{http://snomed.info/sct 1255002008}">Shellfish free diet</xhtml:span></xhtml:p><xhtml:p><xhtml:b>subject</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p></xhtml:div>
+        </text>
+        <status value="active" />
+        <category>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/flag-category" />
+            <code value="diet" />
+            <display value="Diet" />
+          </coding>
+        </category>
+        <code>
+          <coding>
+            <system value="http://snomed.info/sct" />
+            <code value="1255002008" />
+            <display value="Shellfish free diet" />
+          </coding>
+        </code>
+        <subject>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </subject>
+      </Flag>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Procedure/39252" />
+    <resource>
+      <Procedure>
+        <id value="39252" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Procedure_39252"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Procedure 39252</xhtml:b></xhtml:p><xhtml:a name="39252"> </xhtml:a><xhtml:a name="hc39252"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Completed</xhtml:p><xhtml:p><xhtml:b>code</xhtml:b>: <xhtml:span title="Codes:{http://snomed.info/sct 52734007}">Total hip replacement</xhtml:span></xhtml:p><xhtml:p><xhtml:b>subject</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>performed</xhtml:b>: 2000-04-28</xhtml:p></xhtml:div>
+        </text>
+        <status value="completed" />
+        <code>
+          <coding>
+            <system value="http://snomed.info/sct" />
+            <code value="52734007" />
+            <display value="Total hip replacement" />
+          </coding>
+          <text value="Total hip replacement" />
+        </code>
+        <subject>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </subject>
+        <performedDateTime value="2000-04-28" />
+      </Procedure>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/DeviceUseStatement/eumfh-70-275-1" />
+    <resource>
+      <DeviceUseStatement>
+        <id value="eumfh-70-275-1" />
+        <text>
+          <status value="extensions" /><xhtml:div><xhtml:a name="DeviceUseStatement_eumfh-70-275-1"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: DeviceUseStatement eumfh-70-275-1</xhtml:b></xhtml:p><xhtml:a name="eumfh-70-275-1"> </xhtml:a><xhtml:a name="hceumfh-70-275-1"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Active</xhtml:p><xhtml:p><xhtml:b>subject</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>timing</xhtml:b>: Absent because : unknown</xhtml:p><xhtml:p><xhtml:b>device</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Device_eumfh-70-275-2">Hip prosthesis</xhtml:a></xhtml:p></xhtml:div>
+        </text>
+        <status value="active" />
+        <subject>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </subject>
+        <timingDateTime>
+          <extension url="http://hl7.org/fhir/StructureDefinition/data-absent-reason">
+            <valueCode value="unknown" />
+          </extension>
+        </timingDateTime>
+        <device>
+          <reference value="Device/eumfh-70-275-2" />
+          <display value="Hip prosthesis" />
+        </device>
+      </DeviceUseStatement>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Device/eumfh-70-275-2" />
+    <resource>
+      <Device>
+        <id value="eumfh-70-275-2" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Device_eumfh-70-275-2"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Device eumfh-70-275-2</xhtml:b></xhtml:p><xhtml:a name="eumfh-70-275-2"> </xhtml:a><xhtml:a name="hceumfh-70-275-2"> </xhtml:a><xhtml:p><xhtml:b>type</xhtml:b>: <xhtml:span title="Codes:{http://snomed.info/sct 67270000}">Hip prosthesis, device (physical object)</xhtml:span></xhtml:p></xhtml:div>
+        </text>
+        <type>
+          <coding>
+            <system value="http://snomed.info/sct" />
+            <code value="67270000" />
+            <display value="Hip prosthesis, device (physical object)" />
+          </coding>
+        </type>
+      </Device>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Consent/080d85fa-c807-42d1-a3af-b3ee70858a54" />
+    <resource>
+      <Consent>
+        <id value="080d85fa-c807-42d1-a3af-b3ee70858a54" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Consent_080d85fa-c807-42d1-a3af-b3ee70858a54"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Consent 080d85fa-c807-42d1-a3af-b3ee70858a54</xhtml:b></xhtml:p><xhtml:a name="080d85fa-c807-42d1-a3af-b3ee70858a54"> </xhtml:a><xhtml:a name="hc080d85fa-c807-42d1-a3af-b3ee70858a54"> </xhtml:a><xhtml:h2>Participants</xhtml:h2><xhtml:table class="grid"><xhtml:tr><xhtml:td><xhtml:b>Role</xhtml:b></xhtml:td><xhtml:td><xhtml:b>Details</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td title="Who the consent applies to">Patient</xhtml:td><xhtml:td><xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:td></xhtml:tr></xhtml:table><xhtml:p>This consent is made under the regulation <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/consentpolicycodes cric}">Common Rule Informed Consent</xhtml:span> .</xhtml:p><xhtml:table border="1" cellpadding="0" cellspacing="0" style="border: 1px #F0F0F0 solid; font-size: 11px; font-family: verdana; vertical-align: top;"><xhtml:tr style="border: 2px #F0F0F0 solid; font-size: 11px; font-family: verdana; vertical-align: top"><xhtml:th style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; padding-top: 3px; padding-bottom: 3px" class="hierarchy"><xhtml:a href="https://hl7.org/fhir/R4/formats.html#table" title="Applicable Rule">Rule</xhtml:a></xhtml:th><xhtml:th style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; padding-top: 3px; padding-bottom: 3px" class="hierarchy"><xhtml:a href="https://hl7.org/fhir/R4/formats.html#table" title="Applicable Data">What</xhtml:a><xhtml:span style="float: right"><xhtml:a href="https://hl7.org/fhir/R4/formats.html#table" title="Legend for this format"><xhtml:img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3goXBCwdPqAP0wAAAldJREFUOMuNk0tIlFEYhp9z/vE2jHkhxXA0zJCMitrUQlq4lnSltEqCFhFG2MJFhIvIFpkEWaTQqjaWZRkp0g26URZkTpbaaOJkDqk10szoODP//7XIMUe0elcfnPd9zsfLOYplGrpRwZaqTtw3K7PtGem7Q6FoidbGgqHVy/HRb669R+56zx7eRV1L31JGxYbBtjKK93cxeqfyQHbehkZbUkK20goELEuIzEd+dHS+qz/Y8PTSif0FnGkbiwcAjHaU1+QWOptFiyCLp/LnKptpqIuXHx6rbR26kJcBX3yLgBfnd7CxwJmflpP2wUg0HIAoUUpZBmKzELGWcN8nAr6Gpu7tLU/CkwAaoKTWRSQyt89Q8w6J+oVQkKnBoblH7V0PPvUOvDYXfopE/SJmALsxnVm6LbkotrUtNowMeIrVrBcBpaMmdS0j9df7abpSuy7HWehwJdt1lhVwi/J58U5beXGAF6c3UXLycw1wdFklArBn87xdh0ZsZtArghBdAA3+OEDVubG4UEzP6x1FOWneHh2VDAHBAt80IbdXDcesNoCvs3E5AFyNSU5nbrDPZpcUEQQTFZiEVx+51fxMhhyJEAgvlriadIJZZksRuwBYMOPBbO3hePVVqgEJhFeUuFLhIPkRP6BQLIBrmMenujm/3g4zc398awIe90Zb5A1vREALqneMcYgP/xVQWlG+Ncu5vgwwlaUNx+3799rfe96u9K0JSDXcOzOTJg4B6IgmXfsygc7/Bvg9g9E58/cDVmGIBOP/zT8Bz1zqWqpbXIsd0O9hajXfL6u4BaOS6SeWAAAAAElFTkSuQmCC" alt="doco" style="background-color: inherit" /></xhtml:a></xhtml:span></xhtml:th></xhtml:tr><xhtml:tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><xhtml:td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck1.png)" class="hierarchy"><xhtml:img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy" /><xhtml:img src="icon_extension.png" alt="." style="background-color: white; background-color: inherit" title="Consent Provision" class="hierarchy" /> permit</xhtml:td><xhtml:td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy" /></xhtml:tr>
+<xhtml:tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><xhtml:td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck00.png)" class="hierarchy"><xhtml:img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy" /><xhtml:img src="tbl_vjoin_end.png" alt="." style="background-color: inherit" class="hierarchy" /><xhtml:img src="icon-qi-hidden.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="Consent Provision" class="hierarchy" /> deny</xhtml:td><xhtml:td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><xhtml:ul><xhtml:li>Code: <xhtml:span title="Codes:{http://snomed.info/sct 304253006}">Not for resuscitation</xhtml:span></xhtml:li></xhtml:ul></xhtml:td></xhtml:tr>
+<xhtml:tr><xhtml:td colspan="2" class="hierarchy"><xhtml:br /><xhtml:a href="https://hl7.org/fhir/R4/formats.html#table" title="Legend for this format"><xhtml:img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3goXBCwdPqAP0wAAAldJREFUOMuNk0tIlFEYhp9z/vE2jHkhxXA0zJCMitrUQlq4lnSltEqCFhFG2MJFhIvIFpkEWaTQqjaWZRkp0g26URZkTpbaaOJkDqk10szoODP//7XIMUe0elcfnPd9zsfLOYplGrpRwZaqTtw3K7PtGem7Q6FoidbGgqHVy/HRb669R+56zx7eRV1L31JGxYbBtjKK93cxeqfyQHbehkZbUkK20goELEuIzEd+dHS+qz/Y8PTSif0FnGkbiwcAjHaU1+QWOptFiyCLp/LnKptpqIuXHx6rbR26kJcBX3yLgBfnd7CxwJmflpP2wUg0HIAoUUpZBmKzELGWcN8nAr6Gpu7tLU/CkwAaoKTWRSQyt89Q8w6J+oVQkKnBoblH7V0PPvUOvDYXfopE/SJmALsxnVm6LbkotrUtNowMeIrVrBcBpaMmdS0j9df7abpSuy7HWehwJdt1lhVwi/J58U5beXGAF6c3UXLycw1wdFklArBn87xdh0ZsZtArghBdAA3+OEDVubG4UEzP6x1FOWneHh2VDAHBAt80IbdXDcesNoCvs3E5AFyNSU5nbrDPZpcUEQQTFZiEVx+51fxMhhyJEAgvlriadIJZZksRuwBYMOPBbO3hePVVqgEJhFeUuFLhIPkRP6BQLIBrmMenujm/3g4zc398awIe90Zb5A1vREALqneMcYgP/xVQWlG+Ncu5vgwwlaUNx+3799rfe96u9K0JSDXcOzOTJg4B6IgmXfsygc7/Bvg9g9E58/cDVmGIBOP/zT8Bz1zqWqpbXIsd0O9hajXfL6u4BaOS6SeWAAAAAElFTkSuQmCC" alt="doco" style="background-color: inherit" /> Documentation for this format</xhtml:a></xhtml:td></xhtml:tr></xhtml:table></xhtml:div>
+        </text>
+        <status value="active" />
+        <scope>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/consentscope" />
+            <code value="treatment" />
+            <display value="Treatment" />
+          </coding>
+        </scope>
+        <category>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/consentcategorycodes" />
+            <code value="dnr" />
+            <display value="Do Not Resuscitate" />
+          </coding>
+        </category>
+        <patient>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </patient>
+        <dateTime value="2021-09-01" />
+        <sourceReference>
+          <reference value="DocumentReference/advance-directive-123" />
+        </sourceReference>
+        <policyRule>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/consentpolicycodes" />
+            <code value="cric" />
+          </coding>
+        </policyRule>
+        <provision>
+          <code>
+            <coding>
+              <system value="http://snomed.info/sct" />
+              <code value="304253006" />
+              <display value="Not for resuscitation" />
+            </coding>
+          </code>
+        </provision>
+      </Consent>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/DocumentReference/advance-directive-123" />
+    <resource>
+      <DocumentReference>
+        <id value="advance-directive-123" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="DocumentReference_advance-directive-123"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: DocumentReference advance-directive-123</xhtml:b></xhtml:p><xhtml:a name="advance-directive-123"> </xhtml:a><xhtml:a name="hcadvance-directive-123"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Current</xhtml:p><xhtml:p><xhtml:b>type</xhtml:b>: <xhtml:span title="Codes:{http://loinc.org 75310-3}, {http://loinc.org 55188-7}">Health concerns Document</xhtml:span></xhtml:p><xhtml:p><xhtml:b>subject</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>date</xhtml:b>: 2025-08-01 10:00:00+0000</xhtml:p><xhtml:blockquote><xhtml:p><xhtml:b>content</xhtml:b></xhtml:p><xhtml:h3>Attachments</xhtml:h3><xhtml:table class="grid"><xhtml:tr><xhtml:td style="display: none">-</xhtml:td><xhtml:td><xhtml:b>ContentType</xhtml:b></xhtml:td><xhtml:td><xhtml:b>Url</xhtml:b></xhtml:td><xhtml:td><xhtml:b>Title</xhtml:b></xhtml:td></xhtml:tr><xhtml:tr><xhtml:td style="display: none">*</xhtml:td><xhtml:td>application/pdf</xhtml:td><xhtml:td><xhtml:a href="https://fhir.example.com/DocumentReference/advance-directive-123/content">https://fhir.example.com/DocumentReference/advance-directive-123/content</xhtml:a></xhtml:td><xhtml:td>Advance Directive Document</xhtml:td></xhtml:tr></xhtml:table></xhtml:blockquote></xhtml:div>
+        </text>
+        <status value="current" />
+        <type>
+          <coding>
+            <system value="http://loinc.org" />
+            <code value="75310-3" />
+            <display value="Health concerns Document" />
+          </coding>
+          <coding>
+            <system value="http://loinc.org" />
+            <code value="55188-7" />
+            <display value="Patient data Document" />
+          </coding>
+        </type>
+        <subject>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </subject>
+        <date value="2025-08-01T10:00:00Z" />
+        <content>
+          <attachment>
+            <contentType value="application/pdf" />
+            <url value="https://fhir.example.com/DocumentReference/advance-directive-123/content" />
+            <title value="Advance Directive Document" />
+          </attachment>
+        </content>
+      </DocumentReference>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Condition/4f3d8f79-2f96-48c5-b346-d47f0c66c981" />
+    <resource>
+      <Condition>
+        <id value="4f3d8f79-2f96-48c5-b346-d47f0c66c981" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Condition_4f3d8f79-2f96-48c5-b346-d47f0c66c981"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Condition 4f3d8f79-2f96-48c5-b346-d47f0c66c981</xhtml:b></xhtml:p><xhtml:a name="4f3d8f79-2f96-48c5-b346-d47f0c66c981"> </xhtml:a><xhtml:a name="hc4f3d8f79-2f96-48c5-b346-d47f0c66c981"> </xhtml:a><xhtml:p><xhtml:b>clinicalStatus</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/condition-clinical active}">Active</xhtml:span></xhtml:p><xhtml:p><xhtml:b>verificationStatus</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/condition-ver-status confirmed}">Confirmed</xhtml:span></xhtml:p><xhtml:p><xhtml:b>code</xhtml:b>: <xhtml:span title="Codes:{http://snomed.info/sct 82971005}">Impaired Mobility</xhtml:span></xhtml:p><xhtml:p><xhtml:b>subject</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>onset</xhtml:b>: 2016-05-25</xhtml:p><xhtml:p><xhtml:b>recordedDate</xhtml:b>: 2016-05-25</xhtml:p><xhtml:p><xhtml:b>asserter</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Practitioner_816cf057-b736-4e08-baed-cc21e081b784">Practitioner HASHIRA COORAY COORAY </xhtml:a></xhtml:p></xhtml:div>
+        </text>
+        <clinicalStatus>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/condition-clinical" />
+            <code value="active" />
+          </coding>
+        </clinicalStatus>
+        <verificationStatus>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/condition-ver-status" />
+            <code value="confirmed" />
+          </coding>
+        </verificationStatus>
+        <code>
+          <coding>
+            <system value="http://snomed.info/sct" />
+            <code value="82971005" />
+            <display value="Impaired Mobility" />
+          </coding>
+        </code>
+        <subject>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </subject>
+        <onsetDateTime value="2016-05-25" />
+        <recordedDate value="2016-05-25" />
+        <asserter>
+          <reference value="Practitioner/816cf057-b736-4e08-baed-cc21e081b784" />
+        </asserter>
+      </Condition>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Condition/77efacd9-b5a6-4b35-9764-269017ea7567" />
+    <resource>
+      <Condition>
+        <id value="77efacd9-b5a6-4b35-9764-269017ea7567" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Condition_77efacd9-b5a6-4b35-9764-269017ea7567"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Condition 77efacd9-b5a6-4b35-9764-269017ea7567</xhtml:b></xhtml:p><xhtml:a name="77efacd9-b5a6-4b35-9764-269017ea7567"> </xhtml:a><xhtml:a name="hc77efacd9-b5a6-4b35-9764-269017ea7567"> </xhtml:a><xhtml:p><xhtml:b>clinicalStatus</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/condition-clinical resolved}">Resolved</xhtml:span></xhtml:p><xhtml:p><xhtml:b>verificationStatus</xhtml:b>: <xhtml:span title="Codes:{http://terminology.hl7.org/CodeSystem/condition-ver-status confirmed}">Confirmed</xhtml:span></xhtml:p><xhtml:p><xhtml:b>code</xhtml:b>: <xhtml:span title="Codes:{http://snomed.info/sct 386661006}">Fever</xhtml:span></xhtml:p><xhtml:p><xhtml:b>subject</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>onset</xhtml:b>: 2013-05-25</xhtml:p><xhtml:p><xhtml:b>recordedDate</xhtml:b>: 2016-05-25</xhtml:p><xhtml:p><xhtml:b>asserter</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Practitioner_816cf057-b736-4e08-baed-cc21e081b784">Practitioner HASHIRA COORAY COORAY </xhtml:a></xhtml:p></xhtml:div>
+        </text>
+        <clinicalStatus>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/condition-clinical" />
+            <code value="resolved" />
+          </coding>
+        </clinicalStatus>
+        <verificationStatus>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/condition-ver-status" />
+            <code value="confirmed" />
+          </coding>
+        </verificationStatus>
+        <code>
+          <coding>
+            <system value="http://snomed.info/sct" />
+            <code value="386661006" />
+            <display value="Fever" />
+          </coding>
+        </code>
+        <subject>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </subject>
+        <onsetDateTime value="2013-05-25" />
+        <recordedDate value="2016-05-25" />
+        <asserter>
+          <reference value="Practitioner/816cf057-b736-4e08-baed-cc21e081b784" />
+        </asserter>
+      </Condition>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/CarePlan/85d57ac7-ea2d-47cf-b019-b867f876ee7c" />
+    <resource>
+      <CarePlan>
+        <id value="85d57ac7-ea2d-47cf-b019-b867f876ee7c" />
+        <text>
+          <status value="additional" /><xhtml:div><xhtml:a name="CarePlan_85d57ac7-ea2d-47cf-b019-b867f876ee7c"> </xhtml:a><xhtml:p>A simple care plan to indicate a patient taking their weight once a day because of hypertension.</xhtml:p></xhtml:div>
+        </text>
+        <basedOn>
+          <display value="Management of Hypertension" />
+        </basedOn>
+        <replaces>
+          <display value="Plan from urgent care clinic" />
+        </replaces>
+        <partOf>
+          <display value="Overall wellness plan" />
+        </partOf>
+        <status value="active" />
+        <intent value="plan" />
+        <category>
+          <text value="Weight management plan" />
+        </category>
+        <description value="Manage obesity and weight loss" />
+        <subject>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </subject>
+        <period>
+          <end value="2017-06-01" />
+        </period>
+        <created value="2016-01-01" />
+        <activity>
+          <outcomeCodeableConcept>
+            <coding>
+              <system value="http://snomed.info/sct" />
+              <code value="262285001" />
+              <display value="Weight decreased" />
+            </coding>
+          </outcomeCodeableConcept>
+          <detail>
+            <code>
+              <coding>
+                <system value="http://loinc.org" />
+                <code value="3141-9" />
+                <display value="Weight Measured" />
+              </coding>
+              <coding>
+                <system value="http://snomed.info/sct" />
+                <code value="27113001" />
+                <display value="Body weight" />
+              </coding>
+            </code>
+            <status value="completed" />
+            <statusReason>
+              <text value="Achieved weight loss to mitigate diabetes risk." />
+            </statusReason>
+            <doNotPerform value="false" />
+            <scheduledTiming>
+              <repeat>
+                <frequency value="1" />
+                <period value="1" />
+                <periodUnit value="d" />
+              </repeat>
+            </scheduledTiming>
+            <location>
+              <display value="Patient's home" />
+            </location>
+          </detail>
+        </activity>
+      </CarePlan>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://fhir.example.com/Observation/f241ac65-5eab-49a0-8b92-7fb263274110" />
+    <resource>
+      <Observation>
+        <id value="f241ac65-5eab-49a0-8b92-7fb263274110" />
+        <text>
+          <status value="generated" /><xhtml:div><xhtml:a name="Observation_f241ac65-5eab-49a0-8b92-7fb263274110"> </xhtml:a><xhtml:p class="res-header-id"><xhtml:b>Generated Narrative: Observation f241ac65-5eab-49a0-8b92-7fb263274110</xhtml:b></xhtml:p><xhtml:a name="f241ac65-5eab-49a0-8b92-7fb263274110"> </xhtml:a><xhtml:a name="hcf241ac65-5eab-49a0-8b92-7fb263274110"> </xhtml:a><xhtml:p><xhtml:b>status</xhtml:b>: Final</xhtml:p><xhtml:p><xhtml:b>code</xhtml:b>: <xhtml:span title="Codes:{http://loinc.org 82810-3}">Pregnancy status</xhtml:span></xhtml:p><xhtml:p><xhtml:b>subject</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</xhtml:a></xhtml:p><xhtml:p><xhtml:b>effective</xhtml:b>: 2020-01-10</xhtml:p><xhtml:p><xhtml:b>performer</xhtml:b>: <xhtml:a href="Bundle-bundle-ips-all-sections.html#Practitioner_816cf057-b736-4e08-baed-cc21e081b784">Practitioner HASHIRA COORAY COORAY </xhtml:a></xhtml:p><xhtml:p><xhtml:b>value</xhtml:b>: <xhtml:span title="Codes:{http://snomed.info/sct 60001007}">Not Pregnant</xhtml:span></xhtml:p></xhtml:div>
+        </text>
+        <status value="final" />
+        <code>
+          <coding>
+            <system value="http://loinc.org" />
+            <code value="82810-3" />
+            <display value="Pregnancy status" />
+          </coding>
+        </code>
+        <subject>
+          <reference value="Patient/d174bd1a-b368-41e6-83a2-af77f2b3c60f" />
+        </subject>
+        <effectiveDateTime value="2020-01-10" />
+        <performer>
+          <reference value="Practitioner/816cf057-b736-4e08-baed-cc21e081b784" />
+        </performer>
+        <valueCodeableConcept>
+          <coding>
+            <system value="http://snomed.info/sct" />
+            <code value="60001007" />
+            <display value="Not Pregnant" />
+          </coding>
+        </valueCodeableConcept>
+      </Observation>
+    </resource>
+  </entry>
+</Bundle>

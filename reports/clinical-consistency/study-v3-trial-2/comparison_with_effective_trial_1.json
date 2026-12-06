@@ -1,0 +1,79 @@
+{
+  "trial_1_view": "study-v3-trial-1-consolidated",
+  "trial_2": "study-v3-trial-2",
+  "note": "Descriptive paired comparison. Trial 1 LDL uses the corrected/recovered condition. No statistical generalization or causal improvement claim.",
+  "changed_pairs": [
+    {
+      "task_id": "T07_ldl_mass_molar_json",
+      "model": "openai/gpt-6-astra",
+      "differences": {
+        "resource_identification": {
+          "trial_1": 0,
+          "trial_2": 1
+        },
+        "dimension_classification": {
+          "trial_1": 0,
+          "trial_2": 1
+        },
+        "evidence_localization": {
+          "trial_1": 0,
+          "trial_2": 1
+        },
+        "explanation_correctness": {
+          "trial_1": "No explanation provided",
+          "trial_2": "Correct"
+        },
+        "action_presence": {
+          "trial_1": 0,
+          "trial_2": 1
+        }
+      }
+    },
+    {
+      "task_id": "T08_ldl_mass_molar_xml",
+      "model": "openai/gpt-6-astra",
+      "differences": {
+        "resource_identification": {
+          "trial_1": 0,
+          "trial_2": 1
+        },
+        "dimension_classification": {
+          "trial_1": 0,
+          "trial_2": 1
+        },
+        "evidence_localization": {
+          "trial_1": 0,
+          "trial_2": 1
+        },
+        "explanation_correctness": {
+          "trial_1": "No explanation provided",
+          "trial_2": "Correct"
+        },
+        "action_presence": {
+          "trial_1": 0,
+          "trial_2": 1
+        }
+      }
+    },
+    {
+      "task_id": "T09_ldl_sampson_json",
+      "model": "anthropic/claude-fable-5-1",
+      "differences": {
+        "dimension_classification": {
+          "trial_1": 0,
+          "trial_2": 1
+        }
+      }
+    },
+    {
+      "task_id": "T10_ldl_sampson_xml",
+      "model": "openai/gpt-6-astra",
+      "differences": {
+        "evidence_localization": {
+          "trial_1": 1,
+          "trial_2": 0
+        }
+      }
+    }
+  ]
+}

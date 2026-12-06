@@ -1,0 +1,20 @@
+{
+  "findings": [
+    {
+      "resource_id": "612b7e6a-c902-45cb-b45c-d1894458a26b",
+      "dimension": "representational",
+      "certainty": "supported",
+      "evidence": [
+        {
+          "path": "f:code[1]/f:coding[1]/f:code[1]/@value",
+          "value": "2089-1"
+        },
+        {
+          "path": "f:valueQuantity[1]/f:unit[1]/@value",
+          "value": "mmol/L"
+        }
+      ],
+      "explanation": "2089-1 represents LDL cholesterol mass concentration, whereas the display and mmol/L unit express substance concentration. The code and recorded quantity representation conflict."
+    }
+  ]
+}

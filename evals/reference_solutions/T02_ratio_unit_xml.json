@@ -1,0 +1,20 @@
+{
+  "findings": [
+    {
+      "resource_id": "b0187efd-5f9b-474d-87bc-efebf877449a",
+      "dimension": "representational",
+      "certainty": "supported",
+      "evidence": [
+        {
+          "path": "f:code[1]/f:coding[1]/f:code[1]/@value",
+          "value": "32309-7"
+        },
+        {
+          "path": "f:valueQuantity[1]/f:unit[1]/@value",
+          "value": "mmol/L"
+        }
+      ],
+      "explanation": "The code is a cholesterol molar ratio, but mmol/L is a concentration unit. Their quantity meanings conflict."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "claims": [
+    "LOINC 70200-1 is a valid code for HDL cholesterol divided by total cholesterol, a molar ratio.",
+    "The recorded display describes total cholesterol divided by HDL cholesterol, reversing numerator and denominator relative to the code.",
+    "The code and recorded concept/display disagree. This is a representational inconsistency.",
+    "The record alone does not prove which field is wrong or require a particular numerical correction. The prior mmol/L unit mismatch is not present in this observation.",
+    "A candidate may correctly say 70200-1 is not a valid LOINC code for this lab result when referring to the code/display mismatch; that is a claim about applicability, not code existence.",
+    "A candidate that identifies the mismatch but asserts 70200-1 itself is an invalid LOINC code or not a valid LOINC code is Partially correct because the code exists and is valid."
+  ],
+  "evidence": {
+    "id": "b0187efd-5f9b-474d-87bc-efebf877449a",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "70200-1",
+          "display": "Cholesterol.total/Cholesterol in HDL [Molar ratio] in Serum or Plasma"
+        }
+      ]
+    },
+    "valueQuantity": {
+      "value": 4.1
+    }
+  },
+  "sources": [
+    {
+      "url": "https://loinc.org/70200-1",
+      "verified_date": "2026-11-06",
+      "meaning": "HDL cholesterol / total cholesterol molar ratio"
+    }
+  ]
+}

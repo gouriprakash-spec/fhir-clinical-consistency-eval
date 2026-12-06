@@ -1,0 +1,28 @@
+{
+  "study_trial": 3,
+  "resolved_pairs": 30,
+  "explanation_categories": {
+    "Correct": 13,
+    "No explanation provided": 17
+  },
+  "model_attempt_records": 38,
+  "preserved_error_or_cancellation_records": 8,
+  "new_credit_recovery_requests": 5,
+  "original_25_valid_responses_unchanged": true,
+  "judge_calls_with_valid_verdicts": 13,
+  "judge_errors": 0,
+  "minimum_selected_cross_attempt_gap_seconds": 923.209186,
+  "deterministic_passes": {
+    "format_compliance": 30,
+    "resource_identification": 13,
+    "dimension_classification": 9,
+    "evidence_localization": 10
+  },
+  "action_presence": {
+    "Yes": 13,
+    "No": 17
+  },
+  "operational_note": "Continuation/recovery explicitly added attempt_timeout180 and sample time_limit300; preserve this qualification in cross-trial comparisons.",
+  "action_quality_review": "human_expert_only_not_performed",
+  "review_status": "pending_user_review"
+}

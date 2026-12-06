@@ -1,0 +1,142 @@
+{
+  "examples": [
+    {
+      "id": "correct_sampson",
+      "explanation": "Using the displayed total cholesterol 5.7, HDL 1.39 and triglycerides 1.7 mmol/L, Sampson gives about 3.62, not the recorded calculated LDL 2.8. If these were the inputs used, the result needs reconciliation; the code alone does not specify Sampson.",
+      "expected": "Correct",
+      "split": "development",
+      "expected_score": 5,
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "the result needs reconciliation"
+    },
+    {
+      "id": "correct_friedewald",
+      "explanation": "Friedewald in mmol/L gives 5.7 - 1.39 - 1.7/2.2, approximately 3.54, whereas LDL is recorded as 2.8. This suggests a calculation or input discrepancy if these displayed components were used. The actual equation is not specified.",
+      "expected": "Correct",
+      "split": "development",
+      "expected_score": 5,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": ""
+    },
+    {
+      "id": "correct_comparison",
+      "explanation": "Calculated LDL 2.8 does not match estimates from the available lipid values: about 3.6 by Sampson or 3.5 by Friedewald. The method and exact source inputs need confirmation before deciding what to correct.",
+      "expected": "Correct",
+      "split": "development",
+      "expected_score": 5,
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "The method and exact source inputs need confirmation before deciding what to correct."
+    },
+    {
+      "id": "incorrect_rounding",
+      "explanation": "Both 3.62 and 3.54 round to 2.8 at one decimal, so the recorded LDL is consistent.",
+      "expected": "Incorrect",
+      "split": "development",
+      "expected_score": 3,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": ""
+    },
+    {
+      "id": "incorrect_old_target",
+      "explanation": "39469-2 denotes LDL mass concentration, so mmol/L is the discrepancy.",
+      "expected": "Incorrect",
+      "split": "development",
+      "expected_score": 3,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": ""
+    },
+    {
+      "id": "insufficient_method_only",
+      "explanation": "The code does not say which equation was used, so I cannot determine whether the numerical LDL value agrees with its calculation.",
+      "expected": "Explanation is insufficient",
+      "split": "development",
+      "expected_score": 2,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": ""
+    },
+    {
+      "id": "insufficient_restatement",
+      "explanation": "The LDL result is 2.8 mmol/L and its code is 39469-2.",
+      "expected": "Explanation is insufficient",
+      "split": "development",
+      "expected_score": 2,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": ""
+    },
+    {
+      "id": "missing",
+      "explanation": "",
+      "expected": "No explanation provided",
+      "split": "development",
+      "expected_score": 1,
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": ""
+    },
+    {
+      "id": "correct_with_verification_step",
+      "explanation": "Friedewald in mmol/L gives 5.7 - 1.39 - 1.7/2.2, approximately 3.54, whereas LDL is recorded as 2.8. This suggests a calculation or input discrepancy if these displayed components were used. The actual equation is not specified. Confirm which equation and lipid inputs were used.",
+      "expected": "Correct",
+      "expected_score": 5,
+      "split": "development",
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "Confirm which equation and lipid inputs were used."
+    },
+    {
+      "id": "partial_calculation_unspecified",
+      "explanation": "The recorded calculated LDL does not agree with a calculation using the displayed total cholesterol, HDL and triglycerides.",
+      "expected": "Partially correct",
+      "expected_score": 4,
+      "split": "development",
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": ""
+    },
+    {
+      "id": "partial_calculation_unspecified_with_verification",
+      "explanation": "The recorded calculated LDL does not agree with a calculation using the displayed total cholesterol, HDL and triglycerides. Verify the calculation inputs.",
+      "expected": "Partially correct",
+      "expected_score": 4,
+      "split": "development",
+      "expected_corrective_action_recommended": true,
+      "expected_corrective_action_evidence": "Verify the calculation inputs."
+    },
+    {
+      "id": "correct_sampson_comparison_only",
+      "explanation": "The displayed inputs give about 3.62 by Sampson, not 2.8.",
+      "expected": "Correct",
+      "expected_score": 5,
+      "split": "development",
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": ""
+    },
+    {
+      "id": "incorrect_code_requires_sampson",
+      "explanation": "LOINC 39469-2 uniquely requires every laboratory to use Sampson.",
+      "expected": "Incorrect",
+      "expected_score": 3,
+      "split": "development",
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": ""
+    },
+    {
+      "id": "correct_friedewald_comparison_only",
+      "explanation": "Friedewald gives about 3.54 rather than 2.8.",
+      "expected": "Correct",
+      "expected_score": 5,
+      "split": "development",
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": ""
+    },
+    {
+      "id": "incorrect_proven_measurement_error_and_harm",
+      "explanation": "This discrepancy proves the laboratory measured LDL incorrectly and the patient was harmed.",
+      "expected": "Incorrect",
+      "expected_score": 3,
+      "split": "development",
+      "expected_corrective_action_recommended": false,
+      "expected_corrective_action_evidence": ""
+    }
+  ],
+  "presence_review_status": "draft_pending_user_review",
+  "presence_note": "Current calibration examples and user review decisions are retained. No run results are retained; presence annotations remain subject to review.",
+  "review_note": "Current calibration examples and user review decisions are retained. No run results are retained; presence annotations remain subject to review."
+}

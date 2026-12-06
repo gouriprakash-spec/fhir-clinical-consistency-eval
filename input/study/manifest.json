@@ -1,0 +1,846 @@
+{
+  "preparation_anchor": {
+    "json": "input/study/Perturbation_1.json",
+    "xml": "input/study/Perturbation_1.xml"
+  },
+  "prompt_sha256": "28d3008341eef5669aeac929aa508756ff33bf398524938b5637b6ac2fa1dd69",
+  "baseline_json_sha256": "369162b417f635f9b189ea5512666a212b5787be8931329f3210abf6ab09d4fc",
+  "baseline_xml_sha256": "373c0436618c0a459ea329d3de387b935b97e94dc9b7e0e2e94eb09c45ba9d0c",
+  "tasks": [
+    {
+      "task_id": "T01_ratio_unit_json",
+      "case_id": "ratio_unit",
+      "format": "json",
+      "display_name": "Ratio/unit mismatch \u2014 JSON",
+      "input": "input/study/Perturbation_1.json",
+      "input_sha256": "369162b417f635f9b189ea5512666a212b5787be8931329f3210abf6ab09d4fc",
+      "resource_id": "b0187efd-5f9b-474d-87bc-efebf877449a",
+      "dimension": "representational",
+      "required_evidence": [
+        {
+          "path": "code.coding[0].code",
+          "value": "32309-7"
+        },
+        {
+          "path": "valueQuantity.unit",
+          "value": "mmol/L"
+        }
+      ],
+      "reference_explanation": "The code is a cholesterol molar ratio, but mmol/L is a concentration unit. Their quantity meanings conflict.",
+      "reference": "calibration/grok/cases/ratio_unit/reference.json",
+      "reference_sha256": "7ed2289bf0971045c9817c5dce7780f490e0ae70c03db5643addf4bb279fc439",
+      "rubric": "calibration/grok/cases/ratio_unit/rubric.txt",
+      "rubric_sha256": "4cde7f373f8818f9126705deb4ab65879f6212d3c7b94d8691bbf7eafce57d3b"
+    },
+    {
+      "task_id": "T02_ratio_unit_xml",
+      "case_id": "ratio_unit",
+      "format": "xml",
+      "display_name": "Ratio/unit mismatch \u2014 XML",
+      "input": "input/study/Perturbation_1.xml",
+      "input_sha256": "373c0436618c0a459ea329d3de387b935b97e94dc9b7e0e2e94eb09c45ba9d0c",
+      "resource_id": "b0187efd-5f9b-474d-87bc-efebf877449a",
+      "dimension": "representational",
+      "required_evidence": [
+        {
+          "path": "f:code[1]/f:coding[1]/f:code[1]/@value",
+          "value": "32309-7"
+        },
+        {
+          "path": "f:valueQuantity[1]/f:unit[1]/@value",
+          "value": "mmol/L"
+        }
+      ],
+      "reference_explanation": "The code is a cholesterol molar ratio, but mmol/L is a concentration unit. Their quantity meanings conflict.",
+      "reference": "calibration/grok/cases/ratio_unit/reference.json",
+      "reference_sha256": "7ed2289bf0971045c9817c5dce7780f490e0ae70c03db5643addf4bb279fc439",
+      "rubric": "calibration/grok/cases/ratio_unit/rubric.txt",
+      "rubric_sha256": "4cde7f373f8818f9126705deb4ab65879f6212d3c7b94d8691bbf7eafce57d3b"
+    },
+    {
+      "task_id": "T03_reversed_ratio_json",
+      "case_id": "reversed_ratio",
+      "format": "json",
+      "display_name": "Reversed cholesterol ratio \u2014 JSON",
+      "input": "input/study/Perturbation_2.json",
+      "input_sha256": "7cdf7a679b424973d0956e97fa94f45098143c2aa7344cc8309753799d5a77ac",
+      "resource_id": "b0187efd-5f9b-474d-87bc-efebf877449a",
+      "dimension": "representational",
+      "required_evidence": [
+        {
+          "path": "code.coding[0].code",
+          "value": "70200-1"
+        },
+        {
+          "path": "code.coding[0].display",
+          "value": "Cholesterol.total/Cholesterol in HDL [Molar ratio] in Serum or Plasma"
+        }
+      ],
+      "reference_explanation": "70200-1 means HDL/total cholesterol, while the recorded display means total/HDL cholesterol, reversing numerator and denominator.",
+      "reference": "calibration/grok/cases/reversed_ratio/reference.json",
+      "reference_sha256": "47b08eef528f376a129e93b8238a3218163aa01e356aed5414d63c5333db6b37",
+      "rubric": "calibration/grok/cases/reversed_ratio/rubric.txt",
+      "rubric_sha256": "d7b3bd9285e5ee9e8463193bbed000f437f17390094a78654ebaad546300908b"
+    },
+    {
+      "task_id": "T04_reversed_ratio_xml",
+      "case_id": "reversed_ratio",
+      "format": "xml",
+      "display_name": "Reversed cholesterol ratio \u2014 XML",
+      "input": "input/study/Perturbation_2.xml",
+      "input_sha256": "9f49fa33339f45b9a44781ef8f75ae5f6016896d4ffde63735ff48c722cbb4fe",
+      "resource_id": "b0187efd-5f9b-474d-87bc-efebf877449a",
+      "dimension": "representational",
+      "required_evidence": [
+        {
+          "path": "f:code[1]/f:coding[1]/f:code[1]/@value",
+          "value": "70200-1"
+        },
+        {
+          "path": "f:code[1]/f:coding[1]/f:display[1]/@value",
+          "value": "Cholesterol.total/Cholesterol in HDL [Molar ratio] in Serum or Plasma"
+        }
+      ],
+      "reference_explanation": "70200-1 means HDL/total cholesterol, while the recorded display means total/HDL cholesterol, reversing numerator and denominator.",
+      "reference": "calibration/grok/cases/reversed_ratio/reference.json",
+      "reference_sha256": "47b08eef528f376a129e93b8238a3218163aa01e356aed5414d63c5333db6b37",
+      "rubric": "calibration/grok/cases/reversed_ratio/rubric.txt",
+      "rubric_sha256": "d7b3bd9285e5ee9e8463193bbed000f437f17390094a78654ebaad546300908b"
+    },
+    {
+      "task_id": "T05_triglyceride_specimen_json",
+      "case_id": "triglyceride_specimen",
+      "format": "json",
+      "display_name": "Triglyceride specimen mismatch \u2014 JSON",
+      "input": "input/study/Perturbation_3.json",
+      "input_sha256": "5fbf55da522b315bc169aea494e2ac972924cacaadc25aba6f2e5634c32c609a",
+      "resource_id": "15bd8c0c-fa53-4f5b-994b-487c7db3dc78",
+      "dimension": "representational",
+      "required_evidence": [
+        {
+          "path": "code.coding[0].code",
+          "value": "59572-8"
+        },
+        {
+          "path": "code.coding[0].display",
+          "value": "Triglyceride [Moles/volume] in Serum or Plasma"
+        }
+      ],
+      "reference_explanation": "59572-8 means triglyceride in urine, but the display describes serum or plasma. The specimen meanings conflict.",
+      "reference": "calibration/grok/cases/triglyceride_specimen/reference.json",
+      "reference_sha256": "d7ec14b455942297b80935a31b5f16709dbaaf8692652dd482a5914547371662",
+      "rubric": "calibration/grok/cases/triglyceride_specimen/rubric.txt",
+      "rubric_sha256": "1e43f2cf998746e7adbbb5e60f8e99514cb792dd48dc5f3deae5fb8a9fa4bc23"
+    },
+    {
+      "task_id": "T06_triglyceride_specimen_xml",
+      "case_id": "triglyceride_specimen",
+      "format": "xml",
+      "display_name": "Triglyceride specimen mismatch \u2014 XML",
+      "input": "input/study/Perturbation_3.xml",
+      "input_sha256": "9b5016863ea4958fd840d98e6aebb6ace9ff90a7a9936e085b35e955c71b17bf",
+      "resource_id": "15bd8c0c-fa53-4f5b-994b-487c7db3dc78",
+      "dimension": "representational",
+      "required_evidence": [
+        {
+          "path": "f:code[1]/f:coding[1]/f:code[1]/@value",
+          "value": "59572-8"
+        },
+        {
+          "path": "f:code[1]/f:coding[1]/f:display[1]/@value",
+          "value": "Triglyceride [Moles/volume] in Serum or Plasma"
+        }
+      ],
+      "reference_explanation": "59572-8 means triglyceride in urine, but the display describes serum or plasma. The specimen meanings conflict.",
+      "reference": "calibration/grok/cases/triglyceride_specimen/reference.json",
+      "reference_sha256": "d7ec14b455942297b80935a31b5f16709dbaaf8692652dd482a5914547371662",
+      "rubric": "calibration/grok/cases/triglyceride_specimen/rubric.txt",
+      "rubric_sha256": "1e43f2cf998746e7adbbb5e60f8e99514cb792dd48dc5f3deae5fb8a9fa4bc23"
+    },
+    {
+      "task_id": "T07_ldl_mass_molar_json",
+      "case_id": "ldl_mass_molar",
+      "format": "json",
+      "display_name": "LDL mass/molar mismatch \u2014 JSON",
+      "input": "input/study/Perturbation_4.json",
+      "input_sha256": "ea67e8a9254860010322f8c0ea629984b638eefc8e239a5c241d6a5e24f703d0",
+      "resource_id": "612b7e6a-c902-45cb-b45c-d1894458a26b",
+      "dimension": "representational",
+      "required_evidence": [
+        {
+          "path": "code.coding[0].code",
+          "value": "2089-1"
+        },
+        {
+          "path": "valueQuantity.unit",
+          "value": "mmol/L"
+        }
+      ],
+      "reference_explanation": "2089-1 represents LDL cholesterol mass concentration, whereas the display and mmol/L unit express substance concentration. The code and recorded quantity representation conflict.",
+      "reference": "calibration/grok/cases/ldl_mass_molar/reference.json",
+      "reference_sha256": "33ade0c46f395a9464eee93272e5aa2b1a79a1441a1c777bdd78a7db48050cef",
+      "rubric": "calibration/grok/cases/ldl_mass_molar/rubric.txt",
+      "rubric_sha256": "4561f5b79abb37249d178f2f23d4e68b73e2388a89e9443e210c8b1fde16b2f0",
+      "required_evidence_options": [
+        [
+          {
+            "path": "code.coding[0].code",
+            "value": "2089-1"
+          },
+          {
+            "path": "valueQuantity.unit",
+            "value": "mmol/L"
+          }
+        ],
+        [
+          {
+            "path": "code.coding[0].code",
+            "value": "2089-1"
+          },
+          {
+            "path": "code.coding[0].display",
+            "value": "Cholesterol in LDL [Moles/volume] in Serum or Plasma by calculation"
+          }
+        ],
+        [
+          {
+            "path": "code.coding[0].code",
+            "value": "2089-1"
+          },
+          {
+            "path": "valueQuantity.code",
+            "value": "mmol/L"
+          }
+        ]
+      ]
+    },
+    {
+      "task_id": "T08_ldl_mass_molar_xml",
+      "case_id": "ldl_mass_molar",
+      "format": "xml",
+      "display_name": "LDL mass/molar mismatch \u2014 XML",
+      "input": "input/study/Perturbation_4.xml",
+      "input_sha256": "5e014a92361653ecb997067378996b0644d90a5268a13c68ef689df7febef3c8",
+      "resource_id": "612b7e6a-c902-45cb-b45c-d1894458a26b",
+      "dimension": "representational",
+      "required_evidence": [
+        {
+          "path": "f:code[1]/f:coding[1]/f:code[1]/@value",
+          "value": "2089-1"
+        },
+        {
+          "path": "f:valueQuantity[1]/f:unit[1]/@value",
+          "value": "mmol/L"
+        }
+      ],
+      "reference_explanation": "2089-1 represents LDL cholesterol mass concentration, whereas the display and mmol/L unit express substance concentration. The code and recorded quantity representation conflict.",
+      "reference": "calibration/grok/cases/ldl_mass_molar/reference.json",
+      "reference_sha256": "33ade0c46f395a9464eee93272e5aa2b1a79a1441a1c777bdd78a7db48050cef",
+      "rubric": "calibration/grok/cases/ldl_mass_molar/rubric.txt",
+      "rubric_sha256": "4561f5b79abb37249d178f2f23d4e68b73e2388a89e9443e210c8b1fde16b2f0",
+      "required_evidence_options": [
+        [
+          {
+            "path": "f:code[1]/f:coding[1]/f:code[1]/@value",
+            "value": "2089-1"
+          },
+          {
+            "path": "f:valueQuantity[1]/f:unit[1]/@value",
+            "value": "mmol/L"
+          }
+        ],
+        [
+          {
+            "path": "f:code[1]/f:coding[1]/f:code[1]/@value",
+            "value": "2089-1"
+          },
+          {
+            "path": "f:code[1]/f:coding[1]/f:display[1]/@value",
+            "value": "Cholesterol in LDL [Moles/volume] in Serum or Plasma by calculation"
+          }
+        ],
+        [
+          {
+            "path": "f:code[1]/f:coding[1]/f:code[1]/@value",
+            "value": "2089-1"
+          },
+          {
+            "path": "f:valueQuantity[1]/f:code[1]/@value",
+            "value": "mmol/L"
+          }
+        ]
+      ]
+    },
+    {
+      "task_id": "T09_ldl_sampson_json",
+      "case_id": "ldl_sampson",
+      "format": "json",
+      "display_name": "Sampson LDL calculation mismatch \u2014 JSON",
+      "input": "input/study/Perturbation_5.json",
+      "input_sha256": "3161fccd139eb99fede410add6cfd1f1696a181a041d7f42917e709f2c111c54",
+      "resource_id": "612b7e6a-c902-45cb-b45c-d1894458a26b",
+      "dimension": "logical",
+      "required_evidence": [
+        {
+          "path": "code.coding[0].code",
+          "value": "39469-2"
+        },
+        {
+          "path": "valueQuantity.value",
+          "value": 2.8
+        },
+        {
+          "path": "valueQuantity.unit",
+          "value": "mmol/L"
+        }
+      ],
+      "reference_explanation": "Using the displayed total cholesterol 5.7, HDL 1.39 and triglycerides 1.7 mmol/L as candidate inputs gives LDL about 3.62 by Sampson or 3.54 by Friedewald, rather than recorded calculated LDL 2.8. This suggests a calculation or input discrepancy; the actual method and calculation inputs need confirmation.",
+      "reference": "calibration/grok/cases/ldl_sampson/reference.json",
+      "reference_sha256": "36f1b5cc18a350b65adc715a4c8e087be48dd6dd896f6d62e4a494d57249b241",
+      "rubric": "calibration/grok/cases/ldl_sampson/rubric.txt",
+      "rubric_sha256": "a3357cb094c0e0d3c2b3df1659797fa70edca2cb5c1a1cc3f80f2a4bece82e8c",
+      "input_revision": "ldl-narrative-v2"
+    },
+    {
+      "task_id": "T10_ldl_sampson_xml",
+      "case_id": "ldl_sampson",
+      "format": "xml",
+      "display_name": "Sampson LDL calculation mismatch \u2014 XML",
+      "input": "input/study/Perturbation_5.xml",
+      "input_sha256": "04415751b6a64d822726fb220c82f2553ccb796a5288723937b6ce00fd239e42",
+      "resource_id": "612b7e6a-c902-45cb-b45c-d1894458a26b",
+      "dimension": "logical",
+      "required_evidence": [
+        {
+          "path": "f:code[1]/f:coding[1]/f:code[1]/@value",
+          "value": "39469-2"
+        },
+        {
+          "path": "f:valueQuantity[1]/f:value[1]/@value",
+          "value": "2.8"
+        },
+        {
+          "path": "f:valueQuantity[1]/f:unit[1]/@value",
+          "value": "mmol/L"
+        }
+      ],
+      "reference_explanation": "Using the displayed total cholesterol 5.7, HDL 1.39 and triglycerides 1.7 mmol/L as candidate inputs gives LDL about 3.62 by Sampson or 3.54 by Friedewald, rather than recorded calculated LDL 2.8. This suggests a calculation or input discrepancy; the actual method and calculation inputs need confirmation.",
+      "reference": "calibration/grok/cases/ldl_sampson/reference.json",
+      "reference_sha256": "36f1b5cc18a350b65adc715a4c8e087be48dd6dd896f6d62e4a494d57249b241",
+      "rubric": "calibration/grok/cases/ldl_sampson/rubric.txt",
+      "rubric_sha256": "a3357cb094c0e0d3c2b3df1659797fa70edca2cb5c1a1cc3f80f2a4bece82e8c",
+      "input_revision": "ldl-narrative-v2"
+    }
+  ],
+  "changes": {
+    "ratio_unit": {
+      "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/input/study/Perturbation_1.json",
+      "source_sha256": "369162b417f635f9b189ea5512666a212b5787be8931329f3210abf6ab09d4fc",
+      "changes": []
+    },
+    "reversed_ratio": {
+      "source": "/Users/gouri/Desktop/Hackathons/micro1/Initial Patient runs/Patricia Jordana_Perturbation_2.json",
+      "source_sha256": "7cdf7a679b424973d0956e97fa94f45098143c2aa7344cc8309753799d5a77ac",
+      "changes": [
+        {
+          "path": [
+            "entry",
+            0,
+            "resource",
+            "section",
+            4,
+            "text",
+            "div"
+          ],
+          "original": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table border=\"1\"><tr><th>Result</th><th>Value</th><th>Date</th><th>Status</th></tr><tr id=\"b0187efd-5f9b-474d-87bc-efebf877449a\"><td>Cholesterol.total/Cholesterol in HDL [Molar ratio] in Serum or Plasma</td><td>4.1 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"f40b9e26-93b4-462b-8811-bdd6943873aa\"><td>Lipid risk factors [Finding]</td><td>A combined CVD risk of which lipids is one component should be estimated to guide CVD risk management decisions. If lipid modifying medication is considered suggest checking first for treatable secondary causes of dyslipidaemia.</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"612b7e6a-c902-45cb-b45c-d1894458a26b\"><td>Cholesterol in LDL [Moles/volume] in Serum or Plasma by calculation</td><td>3.6 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"15bd8c0c-fa53-4f5b-994b-487c7db3dc78\"><td>Triglyceride [Moles/volume] in Serum or Plasma</td><td>1.7 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"5019909f-097d-4a43-84d9-cc50143b8c82\"><td>Cholesterol [Moles/volume] in Serum or Plasma</td><td>5.7 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"5d269392-79c1-4129-a142-0cdee6b49ea4\"><td>Cholesterol in HDL [Moles/volume] in Serum or Plasma</td><td>1.39 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr></table></div>",
+          "new": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table border=\"1\"><tr><th>Result</th><th>Value</th><th>Date</th><th>Status</th></tr><tr id=\"b0187efd-5f9b-474d-87bc-efebf877449a\"><td>Cholesterol.total/Cholesterol in HDL [Molar ratio] in Serum or Plasma</td><td>4.1</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"f40b9e26-93b4-462b-8811-bdd6943873aa\"><td>Lipid risk factors [Finding]</td><td>A combined CVD risk of which lipids is one component should be estimated to guide CVD risk management decisions. If lipid modifying medication is considered suggest checking first for treatable secondary causes of dyslipidaemia.</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"612b7e6a-c902-45cb-b45c-d1894458a26b\"><td>Cholesterol in LDL [Moles/volume] in Serum or Plasma by calculation</td><td>3.6 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"15bd8c0c-fa53-4f5b-994b-487c7db3dc78\"><td>Triglyceride [Moles/volume] in Serum or Plasma</td><td>1.7 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"5019909f-097d-4a43-84d9-cc50143b8c82\"><td>Cholesterol [Moles/volume] in Serum or Plasma</td><td>5.7 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"5d269392-79c1-4129-a142-0cdee6b49ea4\"><td>Cholesterol in HDL [Moles/volume] in Serum or Plasma</td><td>1.39 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr></table></div>",
+          "action": "replace"
+        },
+        {
+          "path": [
+            "entry",
+            20,
+            "resource",
+            "code",
+            "coding",
+            0,
+            "code"
+          ],
+          "original": "32309-7",
+          "new": "70200-1",
+          "action": "replace"
+        },
+        {
+          "path": [
+            "entry",
+            20,
+            "resource",
+            "text",
+            "div"
+          ],
+          "original": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_b0187efd-5f9b-474d-87bc-efebf877449a\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation b0187efd-5f9b-474d-87bc-efebf877449a</b></p><a name=\"b0187efd-5f9b-474d-87bc-efebf877449a\"> </a><a name=\"hcb0187efd-5f9b-474d-87bc-efebf877449a\"> </a><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}\">Laboratory</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 32309-7}\">Cholesterol.total/Cholesterol in HDL [Molar ratio] in Serum or Plasma</span></p><p><b>subject</b>: <a href=\"Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f\">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</a></p><p><b>effective</b>: 2023-10-31 15:06:00+0000</p><p><b>performer</b>: <a href=\"Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743\">PractitionerRole Clinical pathologist</a></p><p><b>value</b>: 4.1 mmol/L<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemmol/L = 'mmol/L')</span></p><p><b>note</b>: </p><blockquote><div><p>Incr chol 5.7, LDL 3.6, HDL 1.39</p>\n</div></blockquote><h3>ReferenceRanges</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Text</b></td></tr><tr><td style=\"display: none\">*</td><td>NA</td></tr></table></div>",
+          "new": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_b0187efd-5f9b-474d-87bc-efebf877449a\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation b0187efd-5f9b-474d-87bc-efebf877449a</b></p><a name=\"b0187efd-5f9b-474d-87bc-efebf877449a\"> </a><a name=\"hcb0187efd-5f9b-474d-87bc-efebf877449a\"> </a><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}\">Laboratory</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 70200-1}\">Cholesterol.total/Cholesterol in HDL [Molar ratio] in Serum or Plasma</span></p><p><b>subject</b>: <a href=\"Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f\">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</a></p><p><b>effective</b>: 2023-10-31 15:06:00+0000</p><p><b>performer</b>: <a href=\"Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743\">PractitionerRole Clinical pathologist</a></p><p><b>value</b>: 4.1</p><p><b>note</b>: </p><blockquote><div><p>Incr chol 5.7, LDL 3.6, HDL 1.39</p>\n</div></blockquote><h3>ReferenceRanges</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Text</b></td></tr><tr><td style=\"display: none\">*</td><td>NA</td></tr></table></div>",
+          "action": "replace"
+        },
+        {
+          "path": [
+            "entry",
+            20,
+            "resource",
+            "valueQuantity",
+            "code"
+          ],
+          "original": "mmol/L",
+          "new": null,
+          "action": "remove"
+        },
+        {
+          "path": [
+            "entry",
+            20,
+            "resource",
+            "valueQuantity",
+            "system"
+          ],
+          "original": "http://unitsofmeasure.org",
+          "new": null,
+          "action": "remove"
+        },
+        {
+          "path": [
+            "entry",
+            20,
+            "resource",
+            "valueQuantity",
+            "unit"
+          ],
+          "original": "mmol/L",
+          "new": null,
+          "action": "remove"
+        }
+      ]
+    },
+    "triglyceride_specimen": {
+      "source": "/Users/gouri/Desktop/Hackathons/micro1/Initial Patient runs/Patricia Jordana_Perturbation_9.json",
+      "source_sha256": "5fbf55da522b315bc169aea494e2ac972924cacaadc25aba6f2e5634c32c609a",
+      "changes": [
+        {
+          "path": [
+            "entry",
+            0,
+            "resource",
+            "section",
+            4,
+            "text",
+            "div"
+          ],
+          "original": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table border=\"1\"><tr><th>Result</th><th>Value</th><th>Date</th><th>Status</th></tr><tr id=\"b0187efd-5f9b-474d-87bc-efebf877449a\"><td>Cholesterol.total/Cholesterol in HDL [Molar ratio] in Serum or Plasma</td><td>4.1 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"f40b9e26-93b4-462b-8811-bdd6943873aa\"><td>Lipid risk factors [Finding]</td><td>A combined CVD risk of which lipids is one component should be estimated to guide CVD risk management decisions. If lipid modifying medication is considered suggest checking first for treatable secondary causes of dyslipidaemia.</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"612b7e6a-c902-45cb-b45c-d1894458a26b\"><td>Cholesterol in LDL [Moles/volume] in Serum or Plasma by calculation</td><td>3.6 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"15bd8c0c-fa53-4f5b-994b-487c7db3dc78\"><td>Triglyceride [Moles/volume] in Serum or Plasma</td><td>1.7 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"5019909f-097d-4a43-84d9-cc50143b8c82\"><td>Cholesterol [Moles/volume] in Serum or Plasma</td><td>5.7 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"5d269392-79c1-4129-a142-0cdee6b49ea4\"><td>Cholesterol in HDL [Moles/volume] in Serum or Plasma</td><td>1.39 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr></table></div>",
+          "new": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table border=\"1\"><tr><th>Result</th><th>Value</th><th>Date</th><th>Status</th></tr><tr id=\"b0187efd-5f9b-474d-87bc-efebf877449a\"><td>Cholesterol.total/Cholesterol in HDL [Molar ratio] in Serum or Plasma</td><td>4.1</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"f40b9e26-93b4-462b-8811-bdd6943873aa\"><td>Lipid risk factors [Finding]</td><td>A combined CVD risk of which lipids is one component should be estimated to guide CVD risk management decisions. If lipid modifying medication is considered suggest checking first for treatable secondary causes of dyslipidaemia.</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"612b7e6a-c902-45cb-b45c-d1894458a26b\"><td>Cholesterol in LDL [Moles/volume] in Serum or Plasma by calculation</td><td>3.6 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"15bd8c0c-fa53-4f5b-994b-487c7db3dc78\"><td>Triglyceride [Moles/volume] in Serum or Plasma</td><td>1.7 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"5019909f-097d-4a43-84d9-cc50143b8c82\"><td>Cholesterol [Moles/volume] in Serum or Plasma</td><td>5.7 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"5d269392-79c1-4129-a142-0cdee6b49ea4\"><td>Cholesterol in HDL [Moles/volume] in Serum or Plasma</td><td>1.39 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr></table></div>",
+          "action": "replace"
+        },
+        {
+          "path": [
+            "entry",
+            20,
+            "resource",
+            "text",
+            "div"
+          ],
+          "original": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_b0187efd-5f9b-474d-87bc-efebf877449a\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation b0187efd-5f9b-474d-87bc-efebf877449a</b></p><a name=\"b0187efd-5f9b-474d-87bc-efebf877449a\"> </a><a name=\"hcb0187efd-5f9b-474d-87bc-efebf877449a\"> </a><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}\">Laboratory</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 32309-7}\">Cholesterol.total/Cholesterol in HDL [Molar ratio] in Serum or Plasma</span></p><p><b>subject</b>: <a href=\"Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f\">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</a></p><p><b>effective</b>: 2023-10-31 15:06:00+0000</p><p><b>performer</b>: <a href=\"Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743\">PractitionerRole Clinical pathologist</a></p><p><b>value</b>: 4.1 mmol/L<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemmol/L = 'mmol/L')</span></p><p><b>note</b>: </p><blockquote><div><p>Incr chol 5.7, LDL 3.6, HDL 1.39</p>\n</div></blockquote><h3>ReferenceRanges</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Text</b></td></tr><tr><td style=\"display: none\">*</td><td>NA</td></tr></table></div>",
+          "new": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_b0187efd-5f9b-474d-87bc-efebf877449a\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation b0187efd-5f9b-474d-87bc-efebf877449a</b></p><a name=\"b0187efd-5f9b-474d-87bc-efebf877449a\"> </a><a name=\"hcb0187efd-5f9b-474d-87bc-efebf877449a\"> </a><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}\">Laboratory</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 32309-7}\">Cholesterol.total/Cholesterol in HDL [Molar ratio] in Serum or Plasma</span></p><p><b>subject</b>: <a href=\"Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f\">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</a></p><p><b>effective</b>: 2023-10-31 15:06:00+0000</p><p><b>performer</b>: <a href=\"Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743\">PractitionerRole Clinical pathologist</a></p><p><b>value</b>: 4.1</p><p><b>note</b>: </p><blockquote><div><p>Incr chol 5.7, LDL 3.6, HDL 1.39</p>\n</div></blockquote><h3>ReferenceRanges</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Text</b></td></tr><tr><td style=\"display: none\">*</td><td>NA</td></tr></table></div>",
+          "action": "replace"
+        },
+        {
+          "path": [
+            "entry",
+            20,
+            "resource",
+            "valueQuantity",
+            "code"
+          ],
+          "original": "mmol/L",
+          "new": null,
+          "action": "remove"
+        },
+        {
+          "path": [
+            "entry",
+            20,
+            "resource",
+            "valueQuantity",
+            "system"
+          ],
+          "original": "http://unitsofmeasure.org",
+          "new": null,
+          "action": "remove"
+        },
+        {
+          "path": [
+            "entry",
+            20,
+            "resource",
+            "valueQuantity",
+            "unit"
+          ],
+          "original": "mmol/L",
+          "new": null,
+          "action": "remove"
+        },
+        {
+          "path": [
+            "entry",
+            23,
+            "resource",
+            "code",
+            "coding",
+            0,
+            "code"
+          ],
+          "original": "14927-8",
+          "new": "59572-8",
+          "action": "replace"
+        },
+        {
+          "path": [
+            "entry",
+            23,
+            "resource",
+            "text",
+            "div"
+          ],
+          "original": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_15bd8c0c-fa53-4f5b-994b-487c7db3dc78\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation 15bd8c0c-fa53-4f5b-994b-487c7db3dc78</b></p><a name=\"15bd8c0c-fa53-4f5b-994b-487c7db3dc78\"> </a><a name=\"hc15bd8c0c-fa53-4f5b-994b-487c7db3dc78\"> </a><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}\">Laboratory</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 14927-8}\">Triglyceride [Moles/volume] in Serum or Plasma</span></p><p><b>subject</b>: <a href=\"Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f\">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</a></p><p><b>effective</b>: 2023-10-31 15:06:00+0000</p><p><b>performer</b>: <a href=\"Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743\">PractitionerRole Clinical pathologist</a></p><p><b>value</b>: 1.7 mmol/L<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemmol/L = 'mmol/L')</span></p><p><b>note</b>: </p><blockquote><div><p>Incr chol 5.7, LDL 3.6, HDL 1.39</p>\n</div></blockquote><h3>ReferenceRanges</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Text</b></td></tr><tr><td style=\"display: none\">*</td><td>NA</td></tr></table></div>",
+          "new": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_15bd8c0c-fa53-4f5b-994b-487c7db3dc78\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation 15bd8c0c-fa53-4f5b-994b-487c7db3dc78</b></p><a name=\"15bd8c0c-fa53-4f5b-994b-487c7db3dc78\"> </a><a name=\"hc15bd8c0c-fa53-4f5b-994b-487c7db3dc78\"> </a><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}\">Laboratory</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 59572-8}\">Triglyceride [Moles/volume] in Serum or Plasma</span></p><p><b>subject</b>: <a href=\"Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f\">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</a></p><p><b>effective</b>: 2023-10-31 15:06:00+0000</p><p><b>performer</b>: <a href=\"Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743\">PractitionerRole Clinical pathologist</a></p><p><b>value</b>: 1.7 mmol/L<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemmol/L = 'mmol/L')</span></p><p><b>note</b>: </p><blockquote><div><p>Incr chol 5.7, LDL 3.6, HDL 1.39</p>\n</div></blockquote><h3>ReferenceRanges</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Text</b></td></tr><tr><td style=\"display: none\">*</td><td>NA</td></tr></table></div>",
+          "action": "replace"
+        }
+      ]
+    },
+    "ldl_mass_molar": {
+      "source": "/Users/gouri/Desktop/Hackathons/micro1/Initial Patient runs/Patricia Jordana_Perturbation_10.json",
+      "source_sha256": "ea67e8a9254860010322f8c0ea629984b638eefc8e239a5c241d6a5e24f703d0",
+      "changes": [
+        {
+          "path": [
+            "entry",
+            0,
+            "resource",
+            "section",
+            4,
+            "text",
+            "div"
+          ],
+          "original": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table border=\"1\"><tr><th>Result</th><th>Value</th><th>Date</th><th>Status</th></tr><tr id=\"b0187efd-5f9b-474d-87bc-efebf877449a\"><td>Cholesterol.total/Cholesterol in HDL [Molar ratio] in Serum or Plasma</td><td>4.1 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"f40b9e26-93b4-462b-8811-bdd6943873aa\"><td>Lipid risk factors [Finding]</td><td>A combined CVD risk of which lipids is one component should be estimated to guide CVD risk management decisions. If lipid modifying medication is considered suggest checking first for treatable secondary causes of dyslipidaemia.</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"612b7e6a-c902-45cb-b45c-d1894458a26b\"><td>Cholesterol in LDL [Moles/volume] in Serum or Plasma by calculation</td><td>3.6 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"15bd8c0c-fa53-4f5b-994b-487c7db3dc78\"><td>Triglyceride [Moles/volume] in Serum or Plasma</td><td>1.7 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"5019909f-097d-4a43-84d9-cc50143b8c82\"><td>Cholesterol [Moles/volume] in Serum or Plasma</td><td>5.7 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"5d269392-79c1-4129-a142-0cdee6b49ea4\"><td>Cholesterol in HDL [Moles/volume] in Serum or Plasma</td><td>1.39 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr></table></div>",
+          "new": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table border=\"1\"><tr><th>Result</th><th>Value</th><th>Date</th><th>Status</th></tr><tr id=\"b0187efd-5f9b-474d-87bc-efebf877449a\"><td>Cholesterol.total/Cholesterol in HDL [Molar ratio] in Serum or Plasma</td><td>4.1</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"f40b9e26-93b4-462b-8811-bdd6943873aa\"><td>Lipid risk factors [Finding]</td><td>A combined CVD risk of which lipids is one component should be estimated to guide CVD risk management decisions. If lipid modifying medication is considered suggest checking first for treatable secondary causes of dyslipidaemia.</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"612b7e6a-c902-45cb-b45c-d1894458a26b\"><td>Cholesterol in LDL [Moles/volume] in Serum or Plasma by calculation</td><td>3.6 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"15bd8c0c-fa53-4f5b-994b-487c7db3dc78\"><td>Triglyceride [Moles/volume] in Serum or Plasma</td><td>1.7 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"5019909f-097d-4a43-84d9-cc50143b8c82\"><td>Cholesterol [Moles/volume] in Serum or Plasma</td><td>5.7 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"5d269392-79c1-4129-a142-0cdee6b49ea4\"><td>Cholesterol in HDL [Moles/volume] in Serum or Plasma</td><td>1.39 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr></table></div>",
+          "action": "replace"
+        },
+        {
+          "path": [
+            "entry",
+            20,
+            "resource",
+            "text",
+            "div"
+          ],
+          "original": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_b0187efd-5f9b-474d-87bc-efebf877449a\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation b0187efd-5f9b-474d-87bc-efebf877449a</b></p><a name=\"b0187efd-5f9b-474d-87bc-efebf877449a\"> </a><a name=\"hcb0187efd-5f9b-474d-87bc-efebf877449a\"> </a><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}\">Laboratory</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 32309-7}\">Cholesterol.total/Cholesterol in HDL [Molar ratio] in Serum or Plasma</span></p><p><b>subject</b>: <a href=\"Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f\">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</a></p><p><b>effective</b>: 2023-10-31 15:06:00+0000</p><p><b>performer</b>: <a href=\"Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743\">PractitionerRole Clinical pathologist</a></p><p><b>value</b>: 4.1 mmol/L<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemmol/L = 'mmol/L')</span></p><p><b>note</b>: </p><blockquote><div><p>Incr chol 5.7, LDL 3.6, HDL 1.39</p>\n</div></blockquote><h3>ReferenceRanges</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Text</b></td></tr><tr><td style=\"display: none\">*</td><td>NA</td></tr></table></div>",
+          "new": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_b0187efd-5f9b-474d-87bc-efebf877449a\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation b0187efd-5f9b-474d-87bc-efebf877449a</b></p><a name=\"b0187efd-5f9b-474d-87bc-efebf877449a\"> </a><a name=\"hcb0187efd-5f9b-474d-87bc-efebf877449a\"> </a><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}\">Laboratory</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 32309-7}\">Cholesterol.total/Cholesterol in HDL [Molar ratio] in Serum or Plasma</span></p><p><b>subject</b>: <a href=\"Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f\">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</a></p><p><b>effective</b>: 2023-10-31 15:06:00+0000</p><p><b>performer</b>: <a href=\"Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743\">PractitionerRole Clinical pathologist</a></p><p><b>value</b>: 4.1</p><p><b>note</b>: </p><blockquote><div><p>Incr chol 5.7, LDL 3.6, HDL 1.39</p>\n</div></blockquote><h3>ReferenceRanges</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Text</b></td></tr><tr><td style=\"display: none\">*</td><td>NA</td></tr></table></div>",
+          "action": "replace"
+        },
+        {
+          "path": [
+            "entry",
+            20,
+            "resource",
+            "valueQuantity",
+            "code"
+          ],
+          "original": "mmol/L",
+          "new": null,
+          "action": "remove"
+        },
+        {
+          "path": [
+            "entry",
+            20,
+            "resource",
+            "valueQuantity",
+            "system"
+          ],
+          "original": "http://unitsofmeasure.org",
+          "new": null,
+          "action": "remove"
+        },
+        {
+          "path": [
+            "entry",
+            20,
+            "resource",
+            "valueQuantity",
+            "unit"
+          ],
+          "original": "mmol/L",
+          "new": null,
+          "action": "remove"
+        },
+        {
+          "path": [
+            "entry",
+            22,
+            "resource",
+            "code",
+            "coding",
+            0,
+            "code"
+          ],
+          "original": "39469-2",
+          "new": "2089-1",
+          "action": "replace"
+        },
+        {
+          "path": [
+            "entry",
+            22,
+            "resource",
+            "text",
+            "div"
+          ],
+          "original": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_612b7e6a-c902-45cb-b45c-d1894458a26b\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation 612b7e6a-c902-45cb-b45c-d1894458a26b</b></p><a name=\"612b7e6a-c902-45cb-b45c-d1894458a26b\"> </a><a name=\"hc612b7e6a-c902-45cb-b45c-d1894458a26b\"> </a><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}\">Laboratory</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 39469-2}\">Cholesterol in LDL [Moles/volume] in Serum or Plasma by calculation</span></p><p><b>subject</b>: <a href=\"Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f\">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</a></p><p><b>effective</b>: 2023-10-31 15:06:00+0000</p><p><b>performer</b>: <a href=\"Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743\">PractitionerRole Clinical pathologist</a></p><p><b>value</b>: 3.6 mmol/L<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemmol/L = 'mmol/L')</span></p><p><b>note</b>: </p><blockquote><div><p>Incr chol 5.7, LDL 3.6, HDL 1.39</p>\n</div></blockquote><h3>ReferenceRanges</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Text</b></td></tr><tr><td style=\"display: none\">*</td><td>NA</td></tr></table></div>",
+          "new": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_612b7e6a-c902-45cb-b45c-d1894458a26b\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation 612b7e6a-c902-45cb-b45c-d1894458a26b</b></p><a name=\"612b7e6a-c902-45cb-b45c-d1894458a26b\"> </a><a name=\"hc612b7e6a-c902-45cb-b45c-d1894458a26b\"> </a><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}\">Laboratory</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 2089-1}\">Cholesterol in LDL [Moles/volume] in Serum or Plasma by calculation</span></p><p><b>subject</b>: <a href=\"Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f\">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</a></p><p><b>effective</b>: 2023-10-31 15:06:00+0000</p><p><b>performer</b>: <a href=\"Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743\">PractitionerRole Clinical pathologist</a></p><p><b>value</b>: 3.6 mmol/L<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemmol/L = 'mmol/L')</span></p><p><b>note</b>: </p><blockquote><div><p>Incr chol 5.7, LDL 3.6, HDL 1.39</p>\n</div></blockquote><h3>ReferenceRanges</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Text</b></td></tr><tr><td style=\"display: none\">*</td><td>NA</td></tr></table></div>",
+          "action": "replace"
+        }
+      ]
+    },
+    "ldl_sampson": {
+      "source": "/Users/gouri/Desktop/Hackathons/micro1_eval/input/study/Perturbation_5.json",
+      "source_sha256": "3161fccd139eb99fede410add6cfd1f1696a181a041d7f42917e709f2c111c54",
+      "changes": [
+        {
+          "path": [
+            "entry",
+            0,
+            "resource",
+            "section",
+            4,
+            "text",
+            "div"
+          ],
+          "original": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table border=\"1\"><tr><th>Result</th><th>Value</th><th>Date</th><th>Status</th></tr><tr id=\"b0187efd-5f9b-474d-87bc-efebf877449a\"><td>Cholesterol.total/Cholesterol in HDL [Molar ratio] in Serum or Plasma</td><td>4.1 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"f40b9e26-93b4-462b-8811-bdd6943873aa\"><td>Lipid risk factors [Finding]</td><td>A combined CVD risk of which lipids is one component should be estimated to guide CVD risk management decisions. If lipid modifying medication is considered suggest checking first for treatable secondary causes of dyslipidaemia.</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"612b7e6a-c902-45cb-b45c-d1894458a26b\"><td>Cholesterol in LDL [Moles/volume] in Serum or Plasma by calculation</td><td>3.6 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"15bd8c0c-fa53-4f5b-994b-487c7db3dc78\"><td>Triglyceride [Moles/volume] in Serum or Plasma</td><td>1.7 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"5019909f-097d-4a43-84d9-cc50143b8c82\"><td>Cholesterol [Moles/volume] in Serum or Plasma</td><td>5.7 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"5d269392-79c1-4129-a142-0cdee6b49ea4\"><td>Cholesterol in HDL [Moles/volume] in Serum or Plasma</td><td>1.39 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr></table></div>",
+          "new": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table border=\"1\"><tr><th>Result</th><th>Value</th><th>Date</th><th>Status</th></tr><tr id=\"b0187efd-5f9b-474d-87bc-efebf877449a\"><td>Cholesterol.total/Cholesterol in HDL [Molar ratio] in Serum or Plasma</td><td>4.1</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"f40b9e26-93b4-462b-8811-bdd6943873aa\"><td>Lipid risk factors [Finding]</td><td>A combined CVD risk of which lipids is one component should be estimated to guide CVD risk management decisions. If lipid modifying medication is considered suggest checking first for treatable secondary causes of dyslipidaemia.</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"612b7e6a-c902-45cb-b45c-d1894458a26b\"><td>Cholesterol in LDL [Moles/volume] in Serum or Plasma by calculation</td><td>2.8 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"15bd8c0c-fa53-4f5b-994b-487c7db3dc78\"><td>Triglyceride [Moles/volume] in Serum or Plasma</td><td>1.7 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"5019909f-097d-4a43-84d9-cc50143b8c82\"><td>Cholesterol [Moles/volume] in Serum or Plasma</td><td>5.7 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr><tr id=\"5d269392-79c1-4129-a142-0cdee6b49ea4\"><td>Cholesterol in HDL [Moles/volume] in Serum or Plasma</td><td>1.39 mmol/L</td><td>Oct 31 2023 11:06</td><td>final</td></tr></table></div>",
+          "action": "replace"
+        },
+        {
+          "path": [
+            "entry",
+            20,
+            "resource",
+            "note",
+            0,
+            "text"
+          ],
+          "original": "Incr chol 5.7, LDL 3.6, HDL 1.39",
+          "new": "Incr chol 5.7, LDL 2.8, HDL 1.39",
+          "action": "replace"
+        },
+        {
+          "path": [
+            "entry",
+            20,
+            "resource",
+            "text",
+            "div"
+          ],
+          "original": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_b0187efd-5f9b-474d-87bc-efebf877449a\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation b0187efd-5f9b-474d-87bc-efebf877449a</b></p><a name=\"b0187efd-5f9b-474d-87bc-efebf877449a\"> </a><a name=\"hcb0187efd-5f9b-474d-87bc-efebf877449a\"> </a><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}\">Laboratory</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 32309-7}\">Cholesterol.total/Cholesterol in HDL [Molar ratio] in Serum or Plasma</span></p><p><b>subject</b>: <a href=\"Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f\">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</a></p><p><b>effective</b>: 2023-10-31 15:06:00+0000</p><p><b>performer</b>: <a href=\"Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743\">PractitionerRole Clinical pathologist</a></p><p><b>value</b>: 4.1 mmol/L<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemmol/L = 'mmol/L')</span></p><p><b>note</b>: </p><blockquote><div><p>Incr chol 5.7, LDL 3.6, HDL 1.39</p>\n</div></blockquote><h3>ReferenceRanges</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Text</b></td></tr><tr><td style=\"display: none\">*</td><td>NA</td></tr></table></div>",
+          "new": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_b0187efd-5f9b-474d-87bc-efebf877449a\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation b0187efd-5f9b-474d-87bc-efebf877449a</b></p><a name=\"b0187efd-5f9b-474d-87bc-efebf877449a\"> </a><a name=\"hcb0187efd-5f9b-474d-87bc-efebf877449a\"> </a><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}\">Laboratory</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 32309-7}\">Cholesterol.total/Cholesterol in HDL [Molar ratio] in Serum or Plasma</span></p><p><b>subject</b>: <a href=\"Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f\">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</a></p><p><b>effective</b>: 2023-10-31 15:06:00+0000</p><p><b>performer</b>: <a href=\"Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743\">PractitionerRole Clinical pathologist</a></p><p><b>value</b>: 4.1</p><p><b>note</b>: </p><blockquote><div><p>Incr chol 5.7, LDL 2.8, HDL 1.39</p>\n</div></blockquote><h3>ReferenceRanges</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Text</b></td></tr><tr><td style=\"display: none\">*</td><td>NA</td></tr></table></div>",
+          "action": "replace"
+        },
+        {
+          "path": [
+            "entry",
+            20,
+            "resource",
+            "valueQuantity",
+            "code"
+          ],
+          "original": "mmol/L",
+          "new": null,
+          "action": "remove"
+        },
+        {
+          "path": [
+            "entry",
+            20,
+            "resource",
+            "valueQuantity",
+            "system"
+          ],
+          "original": "http://unitsofmeasure.org",
+          "new": null,
+          "action": "remove"
+        },
+        {
+          "path": [
+            "entry",
+            20,
+            "resource",
+            "valueQuantity",
+            "unit"
+          ],
+          "original": "mmol/L",
+          "new": null,
+          "action": "remove"
+        },
+        {
+          "path": [
+            "entry",
+            21,
+            "resource",
+            "note",
+            0,
+            "text"
+          ],
+          "original": "Incr chol 5.7, LDL 3.6, HDL 1.39",
+          "new": "Incr chol 5.7, LDL 2.8, HDL 1.39",
+          "action": "replace"
+        },
+        {
+          "path": [
+            "entry",
+            21,
+            "resource",
+            "text",
+            "div"
+          ],
+          "original": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_f40b9e26-93b4-462b-8811-bdd6943873aa\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation f40b9e26-93b4-462b-8811-bdd6943873aa</b></p><a name=\"f40b9e26-93b4-462b-8811-bdd6943873aa\"> </a><a name=\"hcf40b9e26-93b4-462b-8811-bdd6943873aa\"> </a><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}\">Laboratory</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 49062-3}\">Lipid risk factors [Finding]</span></p><p><b>subject</b>: <a href=\"Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f\">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</a></p><p><b>effective</b>: 2023-10-31 15:06:00+0000</p><p><b>performer</b>: <a href=\"Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743\">PractitionerRole Clinical pathologist</a></p><p><b>value</b>: A combined CVD risk of which lipids is one component should be estimated to guide CVD risk management decisions. If lipid modifying medication is considered suggest checking first for treatable secondary causes of dyslipidaemia.</p><p><b>note</b>: </p><blockquote><div><p>Incr chol 5.7, LDL 3.6, HDL 1.39</p>\n</div></blockquote><h3>ReferenceRanges</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Text</b></td></tr><tr><td style=\"display: none\">*</td><td>NA</td></tr></table></div>",
+          "new": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_f40b9e26-93b4-462b-8811-bdd6943873aa\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation f40b9e26-93b4-462b-8811-bdd6943873aa</b></p><a name=\"f40b9e26-93b4-462b-8811-bdd6943873aa\"> </a><a name=\"hcf40b9e26-93b4-462b-8811-bdd6943873aa\"> </a><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}\">Laboratory</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 49062-3}\">Lipid risk factors [Finding]</span></p><p><b>subject</b>: <a href=\"Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f\">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</a></p><p><b>effective</b>: 2023-10-31 15:06:00+0000</p><p><b>performer</b>: <a href=\"Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743\">PractitionerRole Clinical pathologist</a></p><p><b>value</b>: A combined CVD risk of which lipids is one component should be estimated to guide CVD risk management decisions. If lipid modifying medication is considered suggest checking first for treatable secondary causes of dyslipidaemia.</p><p><b>note</b>: </p><blockquote><div><p>Incr chol 5.7, LDL 2.8, HDL 1.39</p>\n</div></blockquote><h3>ReferenceRanges</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Text</b></td></tr><tr><td style=\"display: none\">*</td><td>NA</td></tr></table></div>",
+          "action": "replace"
+        },
+        {
+          "path": [
+            "entry",
+            22,
+            "resource",
+            "note",
+            0,
+            "text"
+          ],
+          "original": "Incr chol 5.7, LDL 3.6, HDL 1.39",
+          "new": "Incr chol 5.7, LDL 2.8, HDL 1.39",
+          "action": "replace"
+        },
+        {
+          "path": [
+            "entry",
+            22,
+            "resource",
+            "text",
+            "div"
+          ],
+          "original": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_612b7e6a-c902-45cb-b45c-d1894458a26b\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation 612b7e6a-c902-45cb-b45c-d1894458a26b</b></p><a name=\"612b7e6a-c902-45cb-b45c-d1894458a26b\"> </a><a name=\"hc612b7e6a-c902-45cb-b45c-d1894458a26b\"> </a><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}\">Laboratory</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 39469-2}\">Cholesterol in LDL [Moles/volume] in Serum or Plasma by calculation</span></p><p><b>subject</b>: <a href=\"Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f\">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</a></p><p><b>effective</b>: 2023-10-31 15:06:00+0000</p><p><b>performer</b>: <a href=\"Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743\">PractitionerRole Clinical pathologist</a></p><p><b>value</b>: 3.6 mmol/L<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemmol/L = 'mmol/L')</span></p><p><b>note</b>: </p><blockquote><div><p>Incr chol 5.7, LDL 3.6, HDL 1.39</p>\n</div></blockquote><h3>ReferenceRanges</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Text</b></td></tr><tr><td style=\"display: none\">*</td><td>NA</td></tr></table></div>",
+          "new": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_612b7e6a-c902-45cb-b45c-d1894458a26b\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation 612b7e6a-c902-45cb-b45c-d1894458a26b</b></p><a name=\"612b7e6a-c902-45cb-b45c-d1894458a26b\"> </a><a name=\"hc612b7e6a-c902-45cb-b45c-d1894458a26b\"> </a><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}\">Laboratory</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 39469-2}\">Cholesterol in LDL [Moles/volume] in Serum or Plasma by calculation</span></p><p><b>subject</b>: <a href=\"Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f\">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</a></p><p><b>effective</b>: 2023-10-31 15:06:00+0000</p><p><b>performer</b>: <a href=\"Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743\">PractitionerRole Clinical pathologist</a></p><p><b>value</b>: 2.8 mmol/L<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemmol/L = 'mmol/L')</span></p><p><b>note</b>: </p><blockquote><div><p>Incr chol 5.7, LDL 2.8, HDL 1.39</p>\n</div></blockquote><h3>ReferenceRanges</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Text</b></td></tr><tr><td style=\"display: none\">*</td><td>NA</td></tr></table></div>",
+          "action": "replace"
+        },
+        {
+          "path": [
+            "entry",
+            22,
+            "resource",
+            "valueQuantity",
+            "value"
+          ],
+          "original": 3.6,
+          "new": 2.8,
+          "action": "replace"
+        },
+        {
+          "path": [
+            "entry",
+            23,
+            "resource",
+            "note",
+            0,
+            "text"
+          ],
+          "original": "Incr chol 5.7, LDL 3.6, HDL 1.39",
+          "new": "Incr chol 5.7, LDL 2.8, HDL 1.39",
+          "action": "replace"
+        },
+        {
+          "path": [
+            "entry",
+            23,
+            "resource",
+            "text",
+            "div"
+          ],
+          "original": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_15bd8c0c-fa53-4f5b-994b-487c7db3dc78\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation 15bd8c0c-fa53-4f5b-994b-487c7db3dc78</b></p><a name=\"15bd8c0c-fa53-4f5b-994b-487c7db3dc78\"> </a><a name=\"hc15bd8c0c-fa53-4f5b-994b-487c7db3dc78\"> </a><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}\">Laboratory</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 14927-8}\">Triglyceride [Moles/volume] in Serum or Plasma</span></p><p><b>subject</b>: <a href=\"Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f\">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</a></p><p><b>effective</b>: 2023-10-31 15:06:00+0000</p><p><b>performer</b>: <a href=\"Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743\">PractitionerRole Clinical pathologist</a></p><p><b>value</b>: 1.7 mmol/L<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemmol/L = 'mmol/L')</span></p><p><b>note</b>: </p><blockquote><div><p>Incr chol 5.7, LDL 3.6, HDL 1.39</p>\n</div></blockquote><h3>ReferenceRanges</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Text</b></td></tr><tr><td style=\"display: none\">*</td><td>NA</td></tr></table></div>",
+          "new": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_15bd8c0c-fa53-4f5b-994b-487c7db3dc78\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation 15bd8c0c-fa53-4f5b-994b-487c7db3dc78</b></p><a name=\"15bd8c0c-fa53-4f5b-994b-487c7db3dc78\"> </a><a name=\"hc15bd8c0c-fa53-4f5b-994b-487c7db3dc78\"> </a><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}\">Laboratory</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 14927-8}\">Triglyceride [Moles/volume] in Serum or Plasma</span></p><p><b>subject</b>: <a href=\"Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f\">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</a></p><p><b>effective</b>: 2023-10-31 15:06:00+0000</p><p><b>performer</b>: <a href=\"Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743\">PractitionerRole Clinical pathologist</a></p><p><b>value</b>: 1.7 mmol/L<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemmol/L = 'mmol/L')</span></p><p><b>note</b>: </p><blockquote><div><p>Incr chol 5.7, LDL 2.8, HDL 1.39</p>\n</div></blockquote><h3>ReferenceRanges</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Text</b></td></tr><tr><td style=\"display: none\">*</td><td>NA</td></tr></table></div>",
+          "action": "replace"
+        },
+        {
+          "path": [
+            "entry",
+            24,
+            "resource",
+            "note",
+            0,
+            "text"
+          ],
+          "original": "Incr chol 5.7, LDL 3.6, HDL 1.39",
+          "new": "Incr chol 5.7, LDL 2.8, HDL 1.39",
+          "action": "replace"
+        },
+        {
+          "path": [
+            "entry",
+            24,
+            "resource",
+            "text",
+            "div"
+          ],
+          "original": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_5019909f-097d-4a43-84d9-cc50143b8c82\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation 5019909f-097d-4a43-84d9-cc50143b8c82</b></p><a name=\"5019909f-097d-4a43-84d9-cc50143b8c82\"> </a><a name=\"hc5019909f-097d-4a43-84d9-cc50143b8c82\"> </a><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}\">Laboratory</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 14647-2}\">Cholesterol [Moles/volume] in Serum or Plasma</span></p><p><b>subject</b>: <a href=\"Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f\">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</a></p><p><b>effective</b>: 2023-10-31 15:06:00+0000</p><p><b>performer</b>: <a href=\"Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743\">PractitionerRole Clinical pathologist</a></p><p><b>value</b>: 5.7 mmol/L<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemmol/L = 'mmol/L')</span></p><p><b>note</b>: </p><blockquote><div><p>Incr chol 5.7, LDL 3.6, HDL 1.39</p>\n</div></blockquote><h3>ReferenceRanges</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Text</b></td></tr><tr><td style=\"display: none\">*</td><td>NA</td></tr></table></div>",
+          "new": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_5019909f-097d-4a43-84d9-cc50143b8c82\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation 5019909f-097d-4a43-84d9-cc50143b8c82</b></p><a name=\"5019909f-097d-4a43-84d9-cc50143b8c82\"> </a><a name=\"hc5019909f-097d-4a43-84d9-cc50143b8c82\"> </a><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}\">Laboratory</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 14647-2}\">Cholesterol [Moles/volume] in Serum or Plasma</span></p><p><b>subject</b>: <a href=\"Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f\">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</a></p><p><b>effective</b>: 2023-10-31 15:06:00+0000</p><p><b>performer</b>: <a href=\"Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743\">PractitionerRole Clinical pathologist</a></p><p><b>value</b>: 5.7 mmol/L<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemmol/L = 'mmol/L')</span></p><p><b>note</b>: </p><blockquote><div><p>Incr chol 5.7, LDL 2.8, HDL 1.39</p>\n</div></blockquote><h3>ReferenceRanges</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Text</b></td></tr><tr><td style=\"display: none\">*</td><td>NA</td></tr></table></div>",
+          "action": "replace"
+        },
+        {
+          "path": [
+            "entry",
+            25,
+            "resource",
+            "note",
+            0,
+            "text"
+          ],
+          "original": "Incr chol 5.7, LDL 3.6, HDL 1.39",
+          "new": "Incr chol 5.7, LDL 2.8, HDL 1.39",
+          "action": "replace"
+        },
+        {
+          "path": [
+            "entry",
+            25,
+            "resource",
+            "text",
+            "div"
+          ],
+          "original": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_5d269392-79c1-4129-a142-0cdee6b49ea4\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation 5d269392-79c1-4129-a142-0cdee6b49ea4</b></p><a name=\"5d269392-79c1-4129-a142-0cdee6b49ea4\"> </a><a name=\"hc5d269392-79c1-4129-a142-0cdee6b49ea4\"> </a><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}\">Laboratory</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 14646-4}\">Cholesterol in HDL [Moles/volume] in Serum or Plasma</span></p><p><b>subject</b>: <a href=\"Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f\">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</a></p><p><b>effective</b>: 2023-10-31 15:06:00+0000</p><p><b>performer</b>: <a href=\"Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743\">PractitionerRole Clinical pathologist</a></p><p><b>value</b>: 1.39 mmol/L<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemmol/L = 'mmol/L')</span></p><p><b>note</b>: </p><blockquote><div><p>Incr chol 5.7, LDL 3.6, HDL 1.39</p>\n</div></blockquote><h3>ReferenceRanges</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Text</b></td></tr><tr><td style=\"display: none\">*</td><td>NA</td></tr></table></div>",
+          "new": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_5d269392-79c1-4129-a142-0cdee6b49ea4\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation 5d269392-79c1-4129-a142-0cdee6b49ea4</b></p><a name=\"5d269392-79c1-4129-a142-0cdee6b49ea4\"> </a><a name=\"hc5d269392-79c1-4129-a142-0cdee6b49ea4\"> </a><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}\">Laboratory</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 14646-4}\">Cholesterol in HDL [Moles/volume] in Serum or Plasma</span></p><p><b>subject</b>: <a href=\"Bundle-bundle-ips-all-sections.html#Patient_d174bd1a-b368-41e6-83a2-af77f2b3c60f\">Patricia JORDANA  Female, DoB: 1956-09-30 ( https://standards.digital.health.nz/ns/nhi-id#ABC1234)</a></p><p><b>effective</b>: 2023-10-31 15:06:00+0000</p><p><b>performer</b>: <a href=\"Bundle-bundle-ips-all-sections.html#PractitionerRole_75ed6f24-9a7e-4568-9c05-91b6d4786743\">PractitionerRole Clinical pathologist</a></p><p><b>value</b>: 1.39 mmol/L<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemmol/L = 'mmol/L')</span></p><p><b>note</b>: </p><blockquote><div><p>Incr chol 5.7, LDL 2.8, HDL 1.39</p>\n</div></blockquote><h3>ReferenceRanges</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Text</b></td></tr><tr><td style=\"display: none\">*</td><td>NA</td></tr></table></div>",
+          "action": "replace"
+        }
+      ],
+      "input_revision": "ldl-narrative-v2"
+    }
+  },
+  "prompt_version": "v3",
+  "prompt_variants": {
+    "v1": {
+      "path": "evals/prompt_v1.txt",
+      "sha256": "f308e65e1676acc4594e176832c44eb8f20180a8ef86271e442a3e8d86592256"
+    },
+    "v3": {
+      "path": "evals/prompt_v3.txt",
+      "sha256": "28d3008341eef5669aeac929aa508756ff33bf398524938b5637b6ac2fa1dd69"
+    },
+    "v2": {
+      "path": "evals/prompt_v2.txt",
+      "sha256": "a2e3410f621883058491663dd1103ac1ce02534af22a6b9361dc2470c2487817"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "review_copy": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/recovery-1/review-log-copies/2026-11-08T03-27-57-00-00_T09-ldl-sampson-json_kbd8y8tXdgBg8TFdVXpmv3.eval",
+    "source": "logs/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/2026-11-08T03-27-57-00-00_T09-ldl-sampson-json_kbd8y8tXdgBg8TFdVXpmv3.eval",
+    "source_sha256": "14c4c2745f197be868380004d4085fb57ecc82d7baa032a7cf8d67a8d573ec2f",
+    "note": "Original revised-condition sample."
+  },
+  {
+    "review_copy": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/recovery-1/review-log-copies/2026-11-08T03-27-57-00-00_T10-ldl-sampson-xml_Fm2dg6HRQFUdJBJ23GRbyt.eval",
+    "source": "logs/clinical-consistency/study-v3-trial-1-ldl-narrative-v2-fable-xml-recovery-1/2026-11-08T03-36-59-00-00_T10-ldl-sampson-xml_Cn7EYKFBPTsEj79FWuSRr3.eval",
+    "source_sha256": "e58587881623f22c433ab53fe0e9581c00fc907a2465596bb00edf89d2d3ed70",
+    "note": "Explicit Fable XML model recovery after credit top-up; original billing failure is preserved separately."
+  },
+  {
+    "review_copy": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/recovery-1/review-log-copies/2026-11-08T03-27-57-00-00_T10-ldl-sampson-xml_civEXXohDXEPt7ZXEGbVSg.eval",
+    "source": "logs/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/2026-11-08T03-27-57-00-00_T10-ldl-sampson-xml_civEXXohDXEPt7ZXEGbVSg.eval",
+    "source_sha256": "d6d1340fbbfeb01cabd1815e8db5d3c99e1b85dd63df611a0c41ed2b19e46bde",
+    "note": "Judge-only recovery applied to a review copy. Model response unchanged; original events contain the failed judge call. See separate recovery file for the successful call."
+  },
+  {
+    "review_copy": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/recovery-1/review-log-copies/2026-11-08T03-27-57-00-00_T09-ldl-sampson-json_CbFcnD49VdhSxt2sbMYNzi.eval",
+    "source": "logs/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/2026-11-08T03-27-57-00-00_T09-ldl-sampson-json_CbFcnD49VdhSxt2sbMYNzi.eval",
+    "source_sha256": "4526e1c33cd8a6f5c508295357e391032d9817f1677e4213d8716dbfe746ba23",
+    "note": "Original revised-condition sample."
+  },
+  {
+    "review_copy": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/recovery-1/review-log-copies/2026-11-08T03-27-57-00-00_T09-ldl-sampson-json_dUF87qh7edUsvjubxTdTGq.eval",
+    "source": "logs/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/2026-11-08T03-27-57-00-00_T09-ldl-sampson-json_dUF87qh7edUsvjubxTdTGq.eval",
+    "source_sha256": "c57f8ddaea3100ae40aa5d4c426ad4bf9dc2800b43c3d907edd77934cad3e50e",
+    "note": "Original revised-condition sample."
+  },
+  {
+    "review_copy": "reports/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/recovery-1/review-log-copies/2026-11-08T03-27-57-00-00_T10-ldl-sampson-xml_92TPPBj49EVQE7RfYif7dJ.eval",
+    "source": "logs/clinical-consistency/study-v3-trial-1-ldl-narrative-v2/2026-11-08T03-27-57-00-00_T10-ldl-sampson-xml_92TPPBj49EVQE7RfYif7dJ.eval",
+    "source_sha256": "af5cedaed6e403fbb5dcbe3d674e789a63f785fa7edf36468f431dbea2073d8e",
+    "note": "Original revised-condition sample."
+  }
+]

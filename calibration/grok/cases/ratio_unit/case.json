@@ -1,0 +1,44 @@
+{
+  "case_id": "ratio_unit",
+  "dimension": "representational",
+  "status": "current_v3_materials_calibrated_single_pass",
+  "reference": "reference.json",
+  "examples": "examples.json",
+  "rubric": "rubric.txt",
+  "note": "New v3 calibration evidence is retained at the separate-action assessment. Legacy v2 calibration remains pending after cleanup.",
+  "full_source_calibration": {
+    "version": "full_source_presence_v2",
+    "status": "pending_review",
+    "formats": [],
+    "note": "Run evidence and prior execution approval removed during user-requested cleanup. Current case materials remain; new calibration is required before live evaluation."
+  },
+  "separate_action_calibration": {
+    "version": "full_source_separate_action_v3",
+    "status": "calibrated",
+    "formats": [
+      "json",
+      "xml"
+    ],
+    "authorized_scope": {
+      "formats": [
+        "json",
+        "xml"
+      ],
+      "split": "development",
+      "trials_per_example": 1,
+      "planned_llm_calls": 20
+    },
+    "note": "Single user-reviewed v3 development pass; all expected labels/presence matched. Action quality unassessed; no repeat-stability claim.",
+    "reference_sha256": "7ed2289bf0971045c9817c5dce7780f490e0ae70c03db5643addf4bb279fc439",
+    "rubric_sha256": "4cde7f373f8818f9126705deb4ab65879f6212d3c7b94d8691bbf7eafce57d3b",
+    "judge_instructions_sha256": "c3a382817ff498c749628a8d1db05dffa4fbc6967433ef657f0bf45635457295",
+    "examples_sha256": "9432202656a4f6625a88cf2ed554d1af02e5d5311c795a47231b5ac4d083a715",
+    "input_sha256_by_format": {
+      "json": "369162b417f635f9b189ea5512666a212b5787be8931329f3210abf6ab09d4fc",
+      "xml": "373c0436618c0a459ea329d3de387b935b97e94dc9b7e0e2e94eb09c45ba9d0c"
+    },
+    "assessment": "calibration/grok/results/ratio_unit/v3-reviewed-pass-1/assessment.md",
+    "results_directory": "calibration/grok/results/ratio_unit/v3-reviewed-pass-1",
+    "completed_at_utc": "2026-11-07T23:42:34.716220+00:00"
+  }
+}

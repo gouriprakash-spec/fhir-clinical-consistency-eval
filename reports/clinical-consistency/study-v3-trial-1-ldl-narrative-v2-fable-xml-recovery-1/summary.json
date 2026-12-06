@@ -1,0 +1,47 @@
+[
+  {
+    "task_id": "T10_ldl_sampson_xml",
+    "model": "anthropic/claude-fable-5-1",
+    "attempts": 1,
+    "criteria": {
+      "resource_identification": {
+        "assessed": 1,
+        "passes": 1,
+        "rate": 1.0
+      },
+      "dimension_classification": {
+        "assessed": 1,
+        "passes": 0,
+        "rate": 0.0
+      },
+      "evidence_localization": {
+        "assessed": 1,
+        "passes": 0,
+        "rate": 0.0
+      },
+      "format_compliance": {
+        "assessed": 1,
+        "passes": 1,
+        "rate": 1.0
+      }
+    },
+    "explanation_categories": {
+      "Correct": 1
+    },
+    "explanation_score_counts": {
+      "5": 1,
+      "4": 0,
+      "3": 0,
+      "2": 0,
+      "1": 0
+    },
+    "explanation_unscored": 0,
+    "corrective_action_presence": {
+      "assessed": 1,
+      "yes": 1,
+      "no": 0,
+      "unassessed": 0,
+      "rate": 1.0
+    }
+  }
+]
